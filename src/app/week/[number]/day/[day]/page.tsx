@@ -4,6 +4,7 @@ import { getStudyDay, dailyStudyHref, isStudyRestDay } from "@/lib/cfm-study-pla
 import { StudyRestDay } from "@/components/learning/study-rest-day";
 import { GuestGate } from "@/components/account";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 export default async function Page({
   params,
   searchParams,
@@ -22,10 +23,14 @@ export default async function Page({
   const day = Number(p.day);
   const rest = isStudyRestDay(week, day);
   const track = query.track === "family" ? "family" : "adult";
-  if (rest && query.view !== "notes")
-    return <StudyRestDay week={week} track={track} />;
+  if (rest) {
+    // Older reading links used view=notes when a day had no assigned readings.
+    if (query.view === "notes") redirect(dailyStudyHref(week, day, track));
+    if (query.view !== "reflection")
+      return <StudyRestDay week={week} track={track} />;
+  }
   const allocated = getStudyDay(week, day);
-  if (allocated && query.view !== "notes")
+  if (allocated && query.view !== "notes" && query.view !== "reflection")
     return (
       <StudyReader
         week={week}
@@ -41,7 +46,7 @@ export default async function Page({
   return allocated || rest ? (
     <GuestGate>
       <Link className="back-link" href={dailyStudyHref(week, day, track)}>
-        ← 원문 읽기 · Official reader
+        {rest ? "← 이어 읽기 · Catch up" : "← 원문 읽기 · Official reader"}
       </Link>
       {legacy}
     </GuestGate>

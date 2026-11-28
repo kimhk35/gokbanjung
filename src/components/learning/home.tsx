@@ -55,12 +55,14 @@ export function HomePage() {
         </p>
       )}
       <div className="button-row">
-        {allocated && (
+        {(allocated || restDay) && (
           <Link className="button secondary" href={studyHref}>
-            {t(
-              "이번 주 · 원문으로 매일 학습하기",
-              "This week · Study the official sources each day",
-            )}
+            {restDay
+              ? t("일요일 · 휴식과 이어 읽기", "Sunday · Rest and catch up")
+              : t(
+                  "이번 주 · 원문으로 매일 학습하기",
+                  "This week · Study the official sources each day",
+                )}
           </Link>
         )}
         {nextWeek && getStudyDay(nextWeek.number, 1) && (
