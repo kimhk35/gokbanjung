@@ -3,6 +3,7 @@ import week44 from "@/data/cfm-2026-week-44.json";
 import week46 from "@/data/cfm-2026-week-46.json";
 import week47 from "@/data/cfm-2026-week-47.json";
 import week48 from "@/data/cfm-2026-week-48.json";
+import week49 from "@/data/cfm-2026-week-49.json";
 import type { UiLang } from "./i18n";
 import { churchLangCode } from "./i18n";
 import { verifiedEnglishSource } from "./study-source-editions";
@@ -53,6 +54,7 @@ const plans: Readonly<Record<number, StudyPlan>> = {
   46: week46,
   47: week47,
   48: week48,
+  49: week49,
 };
 export const getStudyPlan = (week: number): StudyPlan | undefined =>
   plans[week];

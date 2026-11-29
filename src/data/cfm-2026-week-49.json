@@ -1,0 +1,6471 @@
+{
+  "version": 1,
+  "week": 49,
+  "dates": "2026-11-30/2026-12-06",
+  "days": [
+    {
+      "day": 1,
+      "shortTitle": "심판 속에 주시는 소망",
+      "shortTitleEn": "Hope amid warnings",
+      "question": "선지자의 경고 속에서 주님이 주시는 소망을 어디에서 찾을까요?",
+      "familyTitle": "베들레헴의 약속",
+      "familyTitleEn": "The promise of Bethlehem",
+      "familyQuestion": "예수님의 탄생이 왜 기쁜 소식인가요?",
+      "familyActivity": "동방 박사의 이야기를 가족과 재연해요.",
+      "adultTasks": [
+        {
+          "id": "w49-t001",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 도입과 네 선지자",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure1_p1",
+          "endAnchor": "p3",
+          "units": [
+            "manual#reference1",
+            "manual#short_reference1",
+            "manual#figure1_p1",
+            "manual#title_number1",
+            "manual#title1",
+            "manual#p1",
+            "manual#p2",
+            "manual#p3"
+          ],
+          "sourceIds": [
+            "reference1",
+            "short_reference1",
+            "figure1_p1",
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "figure1_p1",
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t029",
+            "w49-t058"
+          ]
+        },
+        {
+          "id": "w49-t002",
+          "sourceId": "gs-micah",
+          "kind": "reading",
+          "label": "경전 안내서 · 미가",
+          "path": "/study/scriptures/gs/micah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p2",
+          "units": [
+            "gs-micah#title1",
+            "gs-micah#p1",
+            "gs-micah#title2",
+            "gs-micah#p2"
+          ],
+          "sourceIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "selectedIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t003",
+          "sourceId": "gs-nahum",
+          "kind": "reading",
+          "label": "경전 안내서 · 나훔",
+          "path": "/study/scriptures/gs/nahum",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p2",
+          "units": [
+            "gs-nahum#title1",
+            "gs-nahum#p1",
+            "gs-nahum#title2",
+            "gs-nahum#p2"
+          ],
+          "sourceIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "selectedIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t004",
+          "sourceId": "gs-habakkuk",
+          "kind": "reading",
+          "label": "경전 안내서 · 하박국",
+          "path": "/study/scriptures/gs/habakkuk",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p2",
+          "units": [
+            "gs-habakkuk#title1",
+            "gs-habakkuk#p1",
+            "gs-habakkuk#title2",
+            "gs-habakkuk#p2"
+          ],
+          "sourceIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "selectedIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t005",
+          "sourceId": "gs-zephaniah",
+          "kind": "reading",
+          "label": "경전 안내서 · 스바냐",
+          "path": "/study/scriptures/gs/zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p2",
+          "units": [
+            "gs-zephaniah#title1",
+            "gs-zephaniah#p1",
+            "gs-zephaniah#title2",
+            "gs-zephaniah#p2"
+          ],
+          "sourceIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "selectedIds": [
+            "title1",
+            "p1",
+            "title2",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t006",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 교재 배경과 미가 개관",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_rjbxG",
+          "endAnchor": "p_wvYhn",
+          "units": [
+            "helps#p_rjbxG",
+            "helps#p_v8X7Y",
+            "helps#p_aMSD7",
+            "helps#p_m6u7D",
+            "helps#p_caU4b",
+            "helps#p_pallo",
+            "helps#p_tFocu",
+            "helps#p_zN52C",
+            "helps#p_z2z5r",
+            "helps#p_z7aUv",
+            "helps#p_tMEeX",
+            "helps#p_n8wbl",
+            "helps#p_z5JpO",
+            "helps#p_vPX1N",
+            "helps#p_fQr2l",
+            "helps#p_wvYhn",
+            "helps#p_r9hUT",
+            "helps#p_d6jHH",
+            "helps#p_dOK99",
+            "helps#p_nWnbn",
+            "helps#p_n8xcC",
+            "helps#p_hdW8L",
+            "helps#p_c7XfF"
+          ],
+          "sourceIds": [
+            "p_rjbxG",
+            "p_v8X7Y",
+            "p_aMSD7",
+            "p_m6u7D",
+            "p_caU4b",
+            "p_pallo",
+            "p_tFocu",
+            "p_zN52C",
+            "p_z2z5r",
+            "p_z7aUv",
+            "p_tMEeX",
+            "p_n8wbl",
+            "p_z5JpO",
+            "p_vPX1N",
+            "p_fQr2l",
+            "p_wvYhn",
+            "p_r9hUT",
+            "p_d6jHH",
+            "p_dOK99",
+            "p_nWnbn",
+            "p_n8xcC",
+            "p_hdW8L",
+            "p_c7XfF"
+          ],
+          "selectedIds": [
+            "p_rjbxG",
+            "p_v8X7Y",
+            "p_aMSD7",
+            "p_m6u7D",
+            "p_caU4b",
+            "p_pallo",
+            "p_tFocu",
+            "p_zN52C",
+            "p_z2z5r",
+            "p_z7aUv",
+            "p_tMEeX",
+            "p_n8wbl",
+            "p_z5JpO",
+            "p_vPX1N",
+            "p_fQr2l",
+            "p_wvYhn"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_d6jHH",
+              "owner": "p_tMEeX"
+            },
+            {
+              "note": "p_dOK99",
+              "owner": "p_tMEeX"
+            },
+            {
+              "note": "p_nWnbn",
+              "owner": "p_tMEeX"
+            },
+            {
+              "note": "p_n8xcC",
+              "owner": "p_tMEeX"
+            },
+            {
+              "note": "p_hdW8L",
+              "owner": "p_n8wbl"
+            },
+            {
+              "note": "p_c7XfF",
+              "owner": "p_n8wbl"
+            }
+          ]
+        },
+        {
+          "id": "w49-t007",
+          "sourceId": "micah1",
+          "kind": "scripture",
+          "label": "미가 1장",
+          "path": "/study/scriptures/ot/micah/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p16",
+          "units": [
+            "micah1#title1",
+            "micah1#title_number1",
+            "micah1#p1",
+            "micah1#title2",
+            "micah1#p2",
+            "micah1#p3",
+            "micah1#p4",
+            "micah1#p5",
+            "micah1#p6",
+            "micah1#p7",
+            "micah1#title3",
+            "micah1#p8",
+            "micah1#p9",
+            "micah1#p10",
+            "micah1#p11",
+            "micah1#p12",
+            "micah1#p13",
+            "micah1#p14",
+            "micah1#p15",
+            "micah1#p16",
+            "micah1#note1_p1"
+          ],
+          "sourceIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "title3",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "title3",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p5"
+            }
+          ]
+        },
+        {
+          "id": "w49-t008",
+          "sourceId": "micah2",
+          "kind": "scripture",
+          "label": "미가 2장",
+          "path": "/study/scriptures/ot/micah/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p13",
+          "units": [
+            "micah2#title_number1",
+            "micah2#title1",
+            "micah2#p1",
+            "micah2#p2",
+            "micah2#p3",
+            "micah2#p4",
+            "micah2#p5",
+            "micah2#p6",
+            "micah2#p7",
+            "micah2#p8",
+            "micah2#p9",
+            "micah2#p10",
+            "micah2#p11",
+            "micah2#p12",
+            "micah2#p13",
+            "micah2#note1_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p4"
+            }
+          ]
+        },
+        {
+          "id": "w49-t009",
+          "sourceId": "micah3",
+          "kind": "scripture",
+          "label": "미가 3장",
+          "path": "/study/scriptures/ot/micah/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p12",
+          "units": [
+            "micah3#title_number1",
+            "micah3#title1",
+            "micah3#p1",
+            "micah3#p2",
+            "micah3#p3",
+            "micah3#p4",
+            "micah3#p5",
+            "micah3#p6",
+            "micah3#p7",
+            "micah3#p8",
+            "micah3#p9",
+            "micah3#p10",
+            "micah3#p11",
+            "micah3#p12"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t010",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 여호와의 전의 산",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_uA4Jl",
+          "endAnchor": "p_vkGou",
+          "units": [
+            "helps#p_uA4Jl",
+            "helps#p_ipzRs",
+            "helps#p_vkGou"
+          ],
+          "sourceIds": [
+            "p_uA4Jl",
+            "p_ipzRs",
+            "p_vkGou"
+          ],
+          "selectedIds": [
+            "p_uA4Jl",
+            "p_ipzRs",
+            "p_vkGou"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t011",
+          "sourceId": "micah4",
+          "kind": "scripture",
+          "label": "미가 4:1~3 · 주님의 산",
+          "path": "/study/scriptures/ot/micah/4",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p3",
+          "units": [
+            "micah4#p1",
+            "micah4#p2",
+            "micah4#p3"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t012",
+          "sourceId": "isa2",
+          "kind": "scripture",
+          "label": "이사야 2:1~4",
+          "path": "/study/scriptures/ot/isa/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p4",
+          "units": [
+            "isa2#p1",
+            "isa2#p2",
+            "isa2#p3",
+            "isa2#p4",
+            "isa2#note1_p1"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p3"
+            }
+          ]
+        },
+        {
+          "id": "w49-t013",
+          "sourceId": "helps-isaiah",
+          "kind": "reading",
+          "label": "경전 도움말 · 여호와의 전의 산과 시온에서 나오는 율법",
+          "path": "/study/manual/scripture-helps-old-testament/36-isaiah-1-12",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_qy19i",
+          "endAnchor": "p_jxTYl",
+          "units": [
+            "helps-isaiah#p_qy19i",
+            "helps-isaiah#p_uySSF",
+            "helps-isaiah#p_vMyeK",
+            "helps-isaiah#p_hE54d",
+            "helps-isaiah#p_zw0Eq",
+            "helps-isaiah#p_bsnhT",
+            "helps-isaiah#p_jxTYl",
+            "helps-isaiah#p_bZSvS",
+            "helps-isaiah#p_s3SMN",
+            "helps-isaiah#p_yUyNy",
+            "helps-isaiah#p_cMxiH",
+            "helps-isaiah#p_eZGyJ"
+          ],
+          "sourceIds": [
+            "p_qy19i",
+            "p_uySSF",
+            "p_vMyeK",
+            "p_hE54d",
+            "p_zw0Eq",
+            "p_bsnhT",
+            "p_jxTYl",
+            "p_bZSvS",
+            "p_s3SMN",
+            "p_yUyNy",
+            "p_cMxiH",
+            "p_eZGyJ"
+          ],
+          "selectedIds": [
+            "p_qy19i",
+            "p_uySSF",
+            "p_vMyeK",
+            "p_hE54d",
+            "p_zw0Eq",
+            "p_bsnhT",
+            "p_jxTYl"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_bZSvS",
+              "owner": "p_vMyeK"
+            },
+            {
+              "note": "p_s3SMN",
+              "owner": "p_vMyeK"
+            },
+            {
+              "note": "p_yUyNy",
+              "owner": "p_bsnhT"
+            },
+            {
+              "note": "p_cMxiH",
+              "owner": "p_jxTYl"
+            },
+            {
+              "note": "p_eZGyJ",
+              "owner": "p_jxTYl"
+            }
+          ]
+        },
+        {
+          "id": "w49-t014",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 타작마당에 모인 곡식 단",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_ic0ya",
+          "endAnchor": "p_aB88D",
+          "units": [
+            "helps#p_ic0ya",
+            "helps#p_htzuC",
+            "helps#p_oau0s",
+            "helps#p_z7NBM",
+            "helps#p_hiGGE",
+            "helps#p_aB88D",
+            "helps#p_f7lBE",
+            "helps#p_dnYHx",
+            "helps#p_sFBHQ",
+            "helps#p_remmk",
+            "helps#p_dmzeX",
+            "helps#p_ne0Na"
+          ],
+          "sourceIds": [
+            "p_ic0ya",
+            "p_htzuC",
+            "p_oau0s",
+            "p_z7NBM",
+            "p_hiGGE",
+            "p_aB88D",
+            "p_f7lBE",
+            "p_dnYHx",
+            "p_sFBHQ",
+            "p_remmk",
+            "p_dmzeX",
+            "p_ne0Na"
+          ],
+          "selectedIds": [
+            "p_ic0ya",
+            "p_htzuC",
+            "p_oau0s",
+            "p_z7NBM",
+            "p_hiGGE",
+            "p_aB88D"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_f7lBE",
+              "owner": "p_oau0s"
+            },
+            {
+              "note": "p_dnYHx",
+              "owner": "p_oau0s"
+            },
+            {
+              "note": "p_sFBHQ",
+              "owner": "p_z7NBM"
+            },
+            {
+              "note": "p_remmk",
+              "owner": "p_z7NBM"
+            },
+            {
+              "note": "p_dmzeX",
+              "owner": "p_hiGGE"
+            },
+            {
+              "note": "p_ne0Na",
+              "owner": "p_hiGGE"
+            }
+          ]
+        },
+        {
+          "id": "w49-t015",
+          "sourceId": "micah4",
+          "kind": "scripture",
+          "label": "미가 4:11~13 · 타작마당",
+          "path": "/study/scriptures/ot/micah/4",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p11",
+          "endAnchor": "p13",
+          "units": [
+            "micah4#p11",
+            "micah4#p12",
+            "micah4#p13"
+          ],
+          "sourceIds": [
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "selectedIds": [
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t016",
+          "sourceId": "micah4",
+          "kind": "scripture",
+          "label": "미가 4장 · 평화와 회복의 나머지 범위",
+          "path": "/study/scriptures/ot/micah/4",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p10",
+          "units": [
+            "micah4#title_number1",
+            "micah4#title1",
+            "micah4#p4",
+            "micah4#p5",
+            "micah4#title2",
+            "micah4#p6",
+            "micah4#p7",
+            "micah4#p8",
+            "micah4#p9",
+            "micah4#p10"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p4",
+            "p5",
+            "title2",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p4",
+            "p5",
+            "title2",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10"
+          ],
+          "noteLinks": []
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t080",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 베들레헴에서 태어나실 예수님",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title8",
+          "endAnchor": "p13",
+          "units": [
+            "manual#title8",
+            "manual#scripture_title6",
+            "manual#title9",
+            "manual#p13"
+          ],
+          "sourceIds": [
+            "title8",
+            "scripture_title6",
+            "title9",
+            "p13"
+          ],
+          "selectedIds": [
+            "title8",
+            "scripture_title6",
+            "title9",
+            "p13"
+          ],
+          "noteLinks": [],
+          "readingNote": "먼저 미가의 예언도 함께 보려면 연결된 미가 5:2를 여세요.",
+          "relatedTaskIds": [
+            "w49-t022"
+          ]
+        },
+        {
+          "id": "w49-t081",
+          "sourceId": "matt2",
+          "kind": "scripture",
+          "label": "마태복음 2:1~6",
+          "path": "/study/scriptures/nt/matt/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p6",
+          "units": [
+            "matt2#p1",
+            "matt2#p2",
+            "matt2#p3",
+            "matt2#p4",
+            "matt2#p5",
+            "matt2#p6",
+            "matt2#note1_p1",
+            "matt2#note1a_p1",
+            "matt2#note2_p1"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "note1_p1",
+            "note1a_p1",
+            "note2_p1"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p1"
+            },
+            {
+              "note": "note1a_p1",
+              "owner": "p6"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p6"
+            }
+          ]
+        },
+        {
+          "id": "w49-t082",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 한 주 안내와 사무엘의 노래",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_mAuZ8",
+          "endAnchor": "p_m0lzU",
+          "units": [
+            "children#p_mAuZ8",
+            "children#p_i8MfJ",
+            "children#p_v5Zqo",
+            "children#p_gCtdu",
+            "children#p_cG28a",
+            "children#p_r7v11",
+            "children#p_boBvl",
+            "children#p_m0lzU"
+          ],
+          "sourceIds": [
+            "p_mAuZ8",
+            "p_i8MfJ",
+            "p_v5Zqo",
+            "p_gCtdu",
+            "p_cG28a",
+            "p_r7v11",
+            "p_boBvl",
+            "p_m0lzU"
+          ],
+          "selectedIds": [
+            "p_mAuZ8",
+            "p_i8MfJ",
+            "p_v5Zqo",
+            "p_gCtdu",
+            "p_cG28a",
+            "p_r7v11",
+            "p_boBvl",
+            "p_m0lzU"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t083",
+          "sourceId": "samuel-tells",
+          "kind": "reading",
+          "label": "사무엘이 예언했네 · 영어 원문",
+          "path": "/study/manual/childrens-songbook/samuel-tells-of-the-baby-jesus",
+          "sourceLang": "eng",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p3",
+          "units": [
+            "samuel-tells#song_number1",
+            "samuel-tells#title1",
+            "samuel-tells#figure1_p1",
+            "samuel-tells#figure1_p2",
+            "samuel-tells#figure1_p3",
+            "samuel-tells#figure1_p4",
+            "samuel-tells#figure1_p5",
+            "samuel-tells#figure1_p6",
+            "samuel-tells#figure1_p7",
+            "samuel-tells#figure1_p8",
+            "samuel-tells#figure1_p9",
+            "samuel-tells#figure1_p10",
+            "samuel-tells#figure1_p11",
+            "samuel-tells#figure1_p12",
+            "samuel-tells#figure1_p13",
+            "samuel-tells#figure1_p14",
+            "samuel-tells#figure1_p15",
+            "samuel-tells#figure1_p16",
+            "samuel-tells#figure1_p17",
+            "samuel-tells#figure1_p18",
+            "samuel-tells#figure1_p19",
+            "samuel-tells#figure1_p20",
+            "samuel-tells#figure1_p21",
+            "samuel-tells#figure1_p22",
+            "samuel-tells#p1",
+            "samuel-tells#p2",
+            "samuel-tells#p3"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t084",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 아기 예수 색칠 활동",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_mzWdH",
+          "endAnchor": "p_mzWdH",
+          "units": [
+            "children#p_mzWdH"
+          ],
+          "sourceIds": [
+            "p_mzWdH"
+          ],
+          "selectedIds": [
+            "p_mzWdH"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t085",
+          "sourceId": "jesus-birth-coloring",
+          "kind": "reading",
+          "label": "예수님의 탄생 · 색칠하기",
+          "path": "/study/manual/scripture-stories-coloring-book-new-testament/jesuss-birth",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "img1",
+          "units": [
+            "jesus-birth-coloring#reference1",
+            "jesus-birth-coloring#short_reference1",
+            "jesus-birth-coloring#title1",
+            "jesus-birth-coloring#subtitle1",
+            "jesus-birth-coloring#img1"
+          ],
+          "sourceIds": [
+            "reference1",
+            "short_reference1",
+            "title1",
+            "subtitle1",
+            "img1"
+          ],
+          "selectedIds": [
+            "title1",
+            "subtitle1",
+            "img1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t089",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 그리스도를 기다리며",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_urfx2",
+          "endAnchor": "p_urfx2",
+          "units": [
+            "children#p_urfx2"
+          ],
+          "sourceIds": [
+            "p_urfx2"
+          ],
+          "selectedIds": [
+            "p_urfx2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t090",
+          "sourceId": "waiting-for-christ",
+          "kind": "reading",
+          "label": "성탄절 프로그램 · 이사야의 예언",
+          "path": "/study/friend/2026/11/14-waiting-for-christ-a-christmas-program",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_wTIj4",
+          "endAnchor": "p_ebZqR",
+          "units": [
+            "waiting-for-christ#p_wTIj4",
+            "waiting-for-christ#p_l8OMc",
+            "waiting-for-christ#p_jKDAY",
+            "waiting-for-christ#p_rhGcl",
+            "waiting-for-christ#p_tes61",
+            "waiting-for-christ#p_w2kqW",
+            "waiting-for-christ#p_aVTnx",
+            "waiting-for-christ#p_irpU3",
+            "waiting-for-christ#p_h6QCj",
+            "waiting-for-christ#p_ludbZ",
+            "waiting-for-christ#p_lcXRL",
+            "waiting-for-christ#p_w1ZS8",
+            "waiting-for-christ#p_ebZqR",
+            "waiting-for-christ#p_uvCBS"
+          ],
+          "sourceIds": [
+            "p_wTIj4",
+            "p_l8OMc",
+            "p_jKDAY",
+            "p_rhGcl",
+            "p_tes61",
+            "p_w2kqW",
+            "p_aVTnx",
+            "p_irpU3",
+            "p_h6QCj",
+            "p_ludbZ",
+            "p_lcXRL",
+            "p_w1ZS8",
+            "p_ebZqR",
+            "p_uvCBS"
+          ],
+          "selectedIds": [
+            "p_wTIj4",
+            "p_l8OMc",
+            "p_jKDAY",
+            "p_rhGcl",
+            "p_tes61",
+            "p_w2kqW",
+            "p_aVTnx",
+            "p_irpU3",
+            "p_h6QCj",
+            "p_ludbZ",
+            "p_lcXRL",
+            "p_w1ZS8",
+            "p_ebZqR"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_uvCBS",
+              "owner": "p_w1ZS8"
+            }
+          ]
+        },
+        {
+          "id": "w49-t091",
+          "sourceId": "isa9",
+          "kind": "scripture",
+          "label": "이사야 9:2, 6~7",
+          "path": "/study/scriptures/ot/isa/9",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p2",
+          "endAnchor": "p7",
+          "units": [
+            "isa9#p2",
+            "isa9#p6",
+            "isa9#p7"
+          ],
+          "sourceIds": [
+            "p2",
+            "p6",
+            "p7"
+          ],
+          "selectedIds": [
+            "p2",
+            "p6",
+            "p7"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t092",
+          "sourceId": "waiting-for-christ",
+          "kind": "reading",
+          "label": "성탄절 프로그램 · 별빛의 노래",
+          "path": "/study/friend/2026/11/14-waiting-for-christ-a-christmas-program",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_kHJdW",
+          "endAnchor": "p_vxH7o",
+          "units": [
+            "waiting-for-christ#p_kHJdW",
+            "waiting-for-christ#p_vxH7o",
+            "waiting-for-christ#p_zNqBO"
+          ],
+          "sourceIds": [
+            "p_kHJdW",
+            "p_vxH7o",
+            "p_zNqBO"
+          ],
+          "selectedIds": [
+            "p_kHJdW",
+            "p_vxH7o"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_zNqBO",
+              "owner": "p_kHJdW"
+            }
+          ]
+        },
+        {
+          "id": "w49-t093",
+          "sourceId": "stars-were-gleaming",
+          "kind": "reading",
+          "label": "빛난 별들",
+          "path": "/study/manual/childrens-songbook/stars-were-gleaming",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p2",
+          "units": [
+            "stars-were-gleaming#song_number1",
+            "stars-were-gleaming#title1",
+            "stars-were-gleaming#figure1_p1",
+            "stars-were-gleaming#figure1_p2",
+            "stars-were-gleaming#figure1_p3",
+            "stars-were-gleaming#figure1_p4",
+            "stars-were-gleaming#figure1_p5",
+            "stars-were-gleaming#figure1_p6",
+            "stars-were-gleaming#figure1_p7",
+            "stars-were-gleaming#figure1_p8",
+            "stars-were-gleaming#figure1_p9",
+            "stars-were-gleaming#figure1_p10",
+            "stars-were-gleaming#figure1_p11",
+            "stars-were-gleaming#figure1_p12",
+            "stars-were-gleaming#p1",
+            "stars-were-gleaming#p2"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "p1",
+            "p2"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "p1",
+            "p2"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "shortTitle": "정의와 자비를 실천하기",
+      "shortTitleEn": "Act with justice and mercy",
+      "question": "오늘 누구에게 자비를 베풀고 어떻게 겸손히 행할 수 있을까요?",
+      "familyTitle": "성탄의 이야기를 나눠요",
+      "familyTitleEn": "Share the Christmas story",
+      "familyQuestion": "예수님의 탄생을 누구에게 이야기하고 싶나요?",
+      "familyActivity": "성탄 이야기나 노래를 하나 골라 함께 읽거나 불러요.",
+      "adultTasks": [
+        {
+          "id": "w49-t017",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 주님이 우리에게 바라시는 것",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title2",
+          "endAnchor": "p4",
+          "units": [
+            "manual#title2",
+            "manual#scripture_title1",
+            "manual#title3",
+            "manual#p4"
+          ],
+          "sourceIds": [
+            "title2",
+            "scripture_title1",
+            "title3",
+            "p4"
+          ],
+          "selectedIds": [
+            "title2",
+            "scripture_title1",
+            "title3",
+            "p4"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t018",
+          "sourceId": "micah6",
+          "kind": "scripture",
+          "label": "미가 6:1~8 · 정의와 인애",
+          "path": "/study/scriptures/ot/micah/6",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p8",
+          "units": [
+            "micah6#p1",
+            "micah6#p2",
+            "micah6#p3",
+            "micah6#p4",
+            "micah6#p5",
+            "micah6#p6",
+            "micah6#p7",
+            "micah6#p8"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t019",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 렌런드 장로의 말씀",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p5",
+          "endAnchor": "p5",
+          "units": [
+            "manual#p5"
+          ],
+          "sourceIds": [
+            "p5"
+          ],
+          "selectedIds": [
+            "p5"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t020",
+          "sourceId": "renlund",
+          "kind": "reading",
+          "label": "정의를 행하고, 자비를 사랑하며, 겸손하게 하나님과 함께 행하십시오",
+          "path": "/study/general-conference/2020/10/55renlund",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p24",
+          "units": [
+            "renlund#title1",
+            "renlund#author1",
+            "renlund#author2",
+            "renlund#kicker1",
+            "renlund#p1",
+            "renlund#p2",
+            "renlund#p3",
+            "renlund#p4",
+            "renlund#p5",
+            "renlund#p6",
+            "renlund#p7",
+            "renlund#p8",
+            "renlund#p9",
+            "renlund#p10",
+            "renlund#p11",
+            "renlund#p12",
+            "renlund#p13",
+            "renlund#p14",
+            "renlund#p15",
+            "renlund#p16",
+            "renlund#p17",
+            "renlund#p18",
+            "renlund#p19",
+            "renlund#p20",
+            "renlund#p21",
+            "renlund#p22",
+            "renlund#p23",
+            "renlund#p24",
+            "renlund#note_title1",
+            "renlund#note1_p1",
+            "renlund#note2_p1",
+            "renlund#note3_p1",
+            "renlund#note4_p1",
+            "renlund#note5_p1",
+            "renlund#note6_p1",
+            "renlund#note7_p1",
+            "renlund#note8_p1",
+            "renlund#note9_p1",
+            "renlund#note10_p1",
+            "renlund#note11_p1",
+            "renlund#note12_p1",
+            "renlund#note13_p1",
+            "renlund#note14_p1",
+            "renlund#note15_p1",
+            "renlund#note16_p1",
+            "renlund#note17_p1",
+            "renlund#note18_p1",
+            "renlund#note19_p1",
+            "renlund#note20_p1",
+            "renlund#note21_p1",
+            "renlund#note22_p1",
+            "renlund#note23_p1",
+            "renlund#note24_p1",
+            "renlund#note25_p1",
+            "renlund#note26_p1",
+            "renlund#note27_p1",
+            "renlund#note28_p1",
+            "renlund#note29_p1",
+            "renlund#note30_p1",
+            "renlund#note31_p1"
+          ],
+          "sourceIds": [
+            "title1",
+            "author1",
+            "author2",
+            "kicker1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "note_title1",
+            "note1_p1",
+            "note2_p1",
+            "note3_p1",
+            "note4_p1",
+            "note5_p1",
+            "note6_p1",
+            "note7_p1",
+            "note8_p1",
+            "note9_p1",
+            "note10_p1",
+            "note11_p1",
+            "note12_p1",
+            "note13_p1",
+            "note14_p1",
+            "note15_p1",
+            "note16_p1",
+            "note17_p1",
+            "note18_p1",
+            "note19_p1",
+            "note20_p1",
+            "note21_p1",
+            "note22_p1",
+            "note23_p1",
+            "note24_p1",
+            "note25_p1",
+            "note26_p1",
+            "note27_p1",
+            "note28_p1",
+            "note29_p1",
+            "note30_p1",
+            "note31_p1"
+          ],
+          "selectedIds": [
+            "title1",
+            "author1",
+            "author2",
+            "kicker1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p1"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p1"
+            },
+            {
+              "note": "note3_p1",
+              "owner": "p2"
+            },
+            {
+              "note": "note4_p1",
+              "owner": "p2"
+            },
+            {
+              "note": "note5_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note6_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note7_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note8_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note9_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note10_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note11_p1",
+              "owner": "p5"
+            },
+            {
+              "note": "note12_p1",
+              "owner": "p6"
+            },
+            {
+              "note": "note13_p1",
+              "owner": "p7"
+            },
+            {
+              "note": "note14_p1",
+              "owner": "p7"
+            },
+            {
+              "note": "note15_p1",
+              "owner": "p8"
+            },
+            {
+              "note": "note16_p1",
+              "owner": "p9"
+            },
+            {
+              "note": "note17_p1",
+              "owner": "p10"
+            },
+            {
+              "note": "note18_p1",
+              "owner": "p10"
+            },
+            {
+              "note": "note19_p1",
+              "owner": "p15"
+            },
+            {
+              "note": "note20_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note21_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note22_p1",
+              "owner": "p17"
+            },
+            {
+              "note": "note23_p1",
+              "owner": "p17"
+            },
+            {
+              "note": "note24_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note25_p1",
+              "owner": "p20"
+            },
+            {
+              "note": "note26_p1",
+              "owner": "p21"
+            },
+            {
+              "note": "note27_p1",
+              "owner": "p22"
+            },
+            {
+              "note": "note28_p1",
+              "owner": "p23"
+            },
+            {
+              "note": "note29_p1",
+              "owner": "p24"
+            },
+            {
+              "note": "note30_p1",
+              "owner": "p24"
+            },
+            {
+              "note": "note31_p1",
+              "owner": "p24"
+            }
+          ]
+        },
+        {
+          "id": "w49-t021",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 베들레헴에서 나올 다스릴 자",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_gL6zd",
+          "endAnchor": "p_nVDlZ",
+          "units": [
+            "helps#p_gL6zd",
+            "helps#p_xrcv7",
+            "helps#p_tkcVy",
+            "helps#p_nVDlZ",
+            "helps#p_g45Nx",
+            "helps#p_u0han",
+            "helps#p_t6YQE",
+            "helps#p_cd6nr"
+          ],
+          "sourceIds": [
+            "p_gL6zd",
+            "p_xrcv7",
+            "p_tkcVy",
+            "p_nVDlZ",
+            "p_g45Nx",
+            "p_u0han",
+            "p_t6YQE",
+            "p_cd6nr"
+          ],
+          "selectedIds": [
+            "p_gL6zd",
+            "p_xrcv7",
+            "p_tkcVy",
+            "p_nVDlZ"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_g45Nx",
+              "owner": "p_tkcVy"
+            },
+            {
+              "note": "p_u0han",
+              "owner": "p_tkcVy"
+            },
+            {
+              "note": "p_t6YQE",
+              "owner": "p_tkcVy"
+            },
+            {
+              "note": "p_cd6nr",
+              "owner": "p_nVDlZ"
+            }
+          ]
+        },
+        {
+          "id": "w49-t022",
+          "sourceId": "micah5",
+          "kind": "scripture",
+          "label": "미가 5:2 · 베들레헴의 예언",
+          "path": "/study/scriptures/ot/micah/5",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p2",
+          "endAnchor": "p2",
+          "units": [
+            "micah5#p2",
+            "micah5#note1_p1"
+          ],
+          "sourceIds": [
+            "p2",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "p2"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p2"
+            }
+          ]
+        },
+        {
+          "id": "w49-t023",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 야곱의 남은 자",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_iVVQV",
+          "endAnchor": "p_cIjHC",
+          "units": [
+            "helps#p_iVVQV",
+            "helps#p_u7v2g",
+            "helps#p_rjNDa",
+            "helps#p_cIjHC",
+            "helps#p_e4iqg",
+            "helps#p_lUrVt",
+            "helps#p_nBdMP",
+            "helps#p_t1tUB",
+            "helps#p_aSrXV",
+            "helps#p_nrVb3",
+            "helps#p_f8F9z"
+          ],
+          "sourceIds": [
+            "p_iVVQV",
+            "p_u7v2g",
+            "p_rjNDa",
+            "p_cIjHC",
+            "p_e4iqg",
+            "p_lUrVt",
+            "p_nBdMP",
+            "p_t1tUB",
+            "p_aSrXV",
+            "p_nrVb3",
+            "p_f8F9z"
+          ],
+          "selectedIds": [
+            "p_iVVQV",
+            "p_u7v2g",
+            "p_rjNDa",
+            "p_cIjHC"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_e4iqg",
+              "owner": "p_rjNDa"
+            },
+            {
+              "note": "p_lUrVt",
+              "owner": "p_rjNDa"
+            },
+            {
+              "note": "p_nBdMP",
+              "owner": "p_rjNDa"
+            },
+            {
+              "note": "p_t1tUB",
+              "owner": "p_cIjHC"
+            },
+            {
+              "note": "p_aSrXV",
+              "owner": "p_cIjHC"
+            },
+            {
+              "note": "p_nrVb3",
+              "owner": "p_cIjHC"
+            },
+            {
+              "note": "p_f8F9z",
+              "owner": "p_cIjHC"
+            }
+          ]
+        },
+        {
+          "id": "w49-t024",
+          "sourceId": "micah5",
+          "kind": "scripture",
+          "label": "미가 5:7~15 · 야곱의 남은 자",
+          "path": "/study/scriptures/ot/micah/5",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p7",
+          "endAnchor": "p15",
+          "units": [
+            "micah5#p7",
+            "micah5#p8",
+            "micah5#p9",
+            "micah5#p10",
+            "micah5#p11",
+            "micah5#p12",
+            "micah5#p13",
+            "micah5#p14",
+            "micah5#p15"
+          ],
+          "sourceIds": [
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "selectedIds": [
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t025",
+          "sourceId": "micah5",
+          "kind": "scripture",
+          "label": "미가 5장 · 이스라엘의 다스릴 자와 구원",
+          "path": "/study/scriptures/ot/micah/5",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "title2",
+          "units": [
+            "micah5#title_number1",
+            "micah5#p1",
+            "micah5#title1",
+            "micah5#p3",
+            "micah5#p4",
+            "micah5#p5",
+            "micah5#p6",
+            "micah5#title2"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "p1",
+            "title1",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "title2"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "p1",
+            "title1",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "title2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t026",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 정의와 자비와 겸손",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_tGXo3",
+          "endAnchor": "p_o56IG",
+          "units": [
+            "helps#p_tGXo3",
+            "helps#p_vGzPy",
+            "helps#p_gUQ85",
+            "helps#p_gz0SL",
+            "helps#p_tIAcU",
+            "helps#p_eS3G1",
+            "helps#p_axxXK",
+            "helps#p_o56IG",
+            "helps#p_cUAYC"
+          ],
+          "sourceIds": [
+            "p_tGXo3",
+            "p_vGzPy",
+            "p_gUQ85",
+            "p_gz0SL",
+            "p_tIAcU",
+            "p_eS3G1",
+            "p_axxXK",
+            "p_o56IG",
+            "p_cUAYC"
+          ],
+          "selectedIds": [
+            "p_tGXo3",
+            "p_vGzPy",
+            "p_gUQ85",
+            "p_gz0SL",
+            "p_tIAcU",
+            "p_eS3G1",
+            "p_axxXK",
+            "p_o56IG"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_cUAYC",
+              "owner": "p_o56IG"
+            }
+          ],
+          "relatedTaskIds": [
+            "w49-t018",
+            "w49-t020"
+          ]
+        },
+        {
+          "id": "w49-t027",
+          "sourceId": "matt22",
+          "kind": "scripture",
+          "label": "마태복음 22:35~40",
+          "path": "/study/scriptures/nt/matt/22",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p35",
+          "endAnchor": "p40",
+          "units": [
+            "matt22#p35",
+            "matt22#p36",
+            "matt22#p37",
+            "matt22#p38",
+            "matt22#p39",
+            "matt22#p40",
+            "matt22#note3c_p1",
+            "matt22#note4d_p1"
+          ],
+          "sourceIds": [
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40",
+            "note3c_p1",
+            "note4d_p1"
+          ],
+          "selectedIds": [
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40"
+          ],
+          "noteLinks": [
+            {
+              "note": "note3c_p1",
+              "owner": "p37"
+            },
+            {
+              "note": "note4d_p1",
+              "owner": "p39"
+            }
+          ]
+        },
+        {
+          "id": "w49-t028",
+          "sourceId": "micah6",
+          "kind": "scripture",
+          "label": "미가 6:9~16 · 주님의 경고",
+          "path": "/study/scriptures/ot/micah/6",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p16",
+          "units": [
+            "micah6#title_number1",
+            "micah6#title1",
+            "micah6#title2",
+            "micah6#p9",
+            "micah6#p10",
+            "micah6#p11",
+            "micah6#p12",
+            "micah6#p13",
+            "micah6#p14",
+            "micah6#p15",
+            "micah6#p16"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "title2",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "title2",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t029",
+          "sourceId": "micah7",
+          "kind": "scripture",
+          "label": "미가 7장",
+          "path": "/study/scriptures/ot/micah/7",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p20",
+          "units": [
+            "micah7#title_number1",
+            "micah7#title1",
+            "micah7#p1",
+            "micah7#p2",
+            "micah7#p3",
+            "micah7#p4",
+            "micah7#p5",
+            "micah7#p6",
+            "micah7#title2",
+            "micah7#p7",
+            "micah7#p8",
+            "micah7#p9",
+            "micah7#p10",
+            "micah7#p11",
+            "micah7#p12",
+            "micah7#p13",
+            "micah7#title3",
+            "micah7#p14",
+            "micah7#p15",
+            "micah7#p16",
+            "micah7#p17",
+            "micah7#p18",
+            "micah7#p19",
+            "micah7#p20",
+            "micah7#note1_p1",
+            "micah7#note2_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "title2",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "title3",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "note1_p1",
+            "note2_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "title2",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "title3",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p10"
+            }
+          ]
+        },
+        {
+          "id": "w49-t030",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 더 알아보기 · 정의와 자비",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_nHaLB",
+          "endAnchor": "p_rkCRU",
+          "units": [
+            "helps#p_nHaLB",
+            "helps#p_p33iI",
+            "helps#p_rkCRU"
+          ],
+          "sourceIds": [
+            "p_nHaLB",
+            "p_p33iI",
+            "p_rkCRU"
+          ],
+          "selectedIds": [
+            "p_nHaLB",
+            "p_p33iI",
+            "p_rkCRU"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t020"
+          ]
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t086",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 동방 박사 그림",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure5_p1",
+          "endAnchor": "figure5_p1",
+          "units": [
+            "manual#figure5_p1"
+          ],
+          "sourceIds": [
+            "figure5_p1"
+          ],
+          "selectedIds": [
+            "figure5_p1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t087",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 특별한 성탄절 공연",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_xXtFj",
+          "endAnchor": "p_xXtFj",
+          "units": [
+            "children#p_xXtFj"
+          ],
+          "sourceIds": [
+            "p_xXtFj"
+          ],
+          "selectedIds": [
+            "p_xXtFj"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t088",
+          "sourceId": "special-christmas-show",
+          "kind": "reading",
+          "label": "특별한 성탄절 공연",
+          "path": "/study/friend/2026/11/13-a-special-christmas-show",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_zcIkP",
+          "endAnchor": "p_i7cRx",
+          "units": [
+            "special-christmas-show#p_zcIkP",
+            "special-christmas-show#p_hELAK",
+            "special-christmas-show#p_rukd8",
+            "special-christmas-show#p_ih4ee",
+            "special-christmas-show#p_mbIoJ",
+            "special-christmas-show#p_kzIlQ",
+            "special-christmas-show#p_pFrsO",
+            "special-christmas-show#p_r5wpO",
+            "special-christmas-show#p_i7cRx"
+          ],
+          "sourceIds": [
+            "p_zcIkP",
+            "p_hELAK",
+            "p_rukd8",
+            "p_ih4ee",
+            "p_mbIoJ",
+            "p_kzIlQ",
+            "p_pFrsO",
+            "p_r5wpO",
+            "p_i7cRx"
+          ],
+          "selectedIds": [
+            "p_zcIkP",
+            "p_hELAK",
+            "p_rukd8",
+            "p_ih4ee",
+            "p_mbIoJ",
+            "p_kzIlQ",
+            "p_pFrsO",
+            "p_r5wpO",
+            "p_i7cRx"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t094",
+          "sourceId": "waiting-for-christ",
+          "kind": "reading",
+          "label": "성탄절 프로그램 · 베들레헴에서",
+          "path": "/study/friend/2026/11/14-waiting-for-christ-a-christmas-program",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_hDHO4",
+          "endAnchor": "p_s4e5r",
+          "units": [
+            "waiting-for-christ#p_hDHO4",
+            "waiting-for-christ#p_s4e5r",
+            "waiting-for-christ#p_npcV0"
+          ],
+          "sourceIds": [
+            "p_hDHO4",
+            "p_s4e5r",
+            "p_npcV0"
+          ],
+          "selectedIds": [
+            "p_hDHO4",
+            "p_s4e5r"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_npcV0",
+              "owner": "p_hDHO4"
+            }
+          ],
+          "readingNote": "월요일에 읽은 성탄절 프로그램을 두 번째 부분부터 이어 읽어요."
+        },
+        {
+          "id": "w49-t095",
+          "sourceId": "luke2",
+          "kind": "scripture",
+          "label": "누가복음 2:4~7",
+          "path": "/study/scriptures/nt/luke/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p4",
+          "endAnchor": "p7",
+          "units": [
+            "luke2#p4",
+            "luke2#p5",
+            "luke2#p6",
+            "luke2#p7"
+          ],
+          "sourceIds": [
+            "p4",
+            "p5",
+            "p6",
+            "p7"
+          ],
+          "selectedIds": [
+            "p4",
+            "p5",
+            "p6",
+            "p7"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t096",
+          "sourceId": "waiting-for-christ",
+          "kind": "reading",
+          "label": "성탄절 프로그램 · 베들레헴 찬송",
+          "path": "/study/friend/2026/11/14-waiting-for-christ-a-christmas-program",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_r9lM4",
+          "endAnchor": "p_qYFFW",
+          "units": [
+            "waiting-for-christ#p_r9lM4",
+            "waiting-for-christ#p_qYFFW",
+            "waiting-for-christ#p_cWVMM"
+          ],
+          "sourceIds": [
+            "p_r9lM4",
+            "p_qYFFW",
+            "p_cWVMM"
+          ],
+          "selectedIds": [
+            "p_r9lM4",
+            "p_qYFFW"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_cWVMM",
+              "owner": "p_r9lM4"
+            }
+          ]
+        },
+        {
+          "id": "w49-t097",
+          "sourceId": "o-little-town",
+          "kind": "reading",
+          "label": "오 베들레헴 작은 골",
+          "path": "/study/manual/hymns/o-little-town-of-bethlehem",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p2",
+          "units": [
+            "o-little-town#song_number1",
+            "o-little-town#title1",
+            "o-little-town#figure1_p1",
+            "o-little-town#figure1_p2",
+            "o-little-town#figure1_p3",
+            "o-little-town#figure1_p4",
+            "o-little-town#figure1_p5",
+            "o-little-town#figure1_p6",
+            "o-little-town#figure1_p7",
+            "o-little-town#figure1_p8",
+            "o-little-town#figure1_p9",
+            "o-little-town#figure1_p10",
+            "o-little-town#figure1_p11",
+            "o-little-town#figure1_p12",
+            "o-little-town#figure1_p13",
+            "o-little-town#figure1_p14",
+            "o-little-town#figure1_p15",
+            "o-little-town#figure1_p16",
+            "o-little-town#figure1_p17",
+            "o-little-town#figure1_p18",
+            "o-little-town#figure1_p19",
+            "o-little-town#figure1_p20",
+            "o-little-town#figure1_p21",
+            "o-little-town#figure1_p22",
+            "o-little-town#figure1_p23",
+            "o-little-town#figure1_p24",
+            "o-little-town#figure1_p25",
+            "o-little-town#figure1_p26",
+            "o-little-town#figure1_p27",
+            "o-little-town#p1",
+            "o-little-town#p2"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t098",
+          "sourceId": "waiting-for-christ",
+          "kind": "reading",
+          "label": "성탄절 프로그램 · 마무리",
+          "path": "/study/friend/2026/11/14-waiting-for-christ-a-christmas-program",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_u5Dhk",
+          "endAnchor": "p_f7bkr",
+          "units": [
+            "waiting-for-christ#p_u5Dhk",
+            "waiting-for-christ#p_f7bkr"
+          ],
+          "sourceIds": [
+            "p_u5Dhk",
+            "p_f7bkr"
+          ],
+          "selectedIds": [
+            "p_u5Dhk",
+            "p_f7bkr"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t099",
+          "sourceId": "joy-to-the-world",
+          "kind": "reading",
+          "label": "기쁘다 구주 오셨네",
+          "path": "/study/manual/hymns/joy-to-the-world",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p3",
+          "units": [
+            "joy-to-the-world#song_number1",
+            "joy-to-the-world#title1",
+            "joy-to-the-world#figure1_p1",
+            "joy-to-the-world#figure1_p2",
+            "joy-to-the-world#figure1_p3",
+            "joy-to-the-world#figure1_p4",
+            "joy-to-the-world#figure1_p5",
+            "joy-to-the-world#figure1_p6",
+            "joy-to-the-world#figure1_p7",
+            "joy-to-the-world#figure1_p8",
+            "joy-to-the-world#figure1_p9",
+            "joy-to-the-world#figure1_p10",
+            "joy-to-the-world#figure1_p11",
+            "joy-to-the-world#figure1_p12",
+            "joy-to-the-world#figure1_p13",
+            "joy-to-the-world#figure1_p14",
+            "joy-to-the-world#figure1_p15",
+            "joy-to-the-world#figure1_p16",
+            "joy-to-the-world#figure1_p17",
+            "joy-to-the-world#figure1_p18",
+            "joy-to-the-world#figure1_p19",
+            "joy-to-the-world#figure1_p20",
+            "joy-to-the-world#figure1_p21",
+            "joy-to-the-world#figure1_p22",
+            "joy-to-the-world#figure1_p23",
+            "joy-to-the-world#figure1_p24",
+            "joy-to-the-world#figure1_p25",
+            "joy-to-the-world#figure1_p26",
+            "joy-to-the-world#figure1_p27",
+            "joy-to-the-world#p1",
+            "joy-to-the-world#p2",
+            "joy-to-the-world#p3"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "shortTitle": "환난 날의 피난처",
+      "shortTitleEn": "A refuge in trouble",
+      "question": "힘을 느끼기 어려울 때 주님의 선하심을 어떻게 기억할까요?",
+      "familyTitle": "예수님은 우리의 산성이세요",
+      "familyTitleEn": "Jesus is our refuge",
+      "familyQuestion": "힘든 날에 예수님이 어떻게 도와주시나요?",
+      "familyActivity": "간단한 요새를 그리거나 만들고 구주의 도움을 이야기해요.",
+      "adultTasks": [
+        {
+          "id": "w49-t031",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 주님은 강하고 자비로우시다",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure2_p1",
+          "endAnchor": "p6",
+          "units": [
+            "manual#figure2_p1",
+            "manual#scripture_title2",
+            "manual#title4",
+            "manual#p6"
+          ],
+          "sourceIds": [
+            "figure2_p1",
+            "scripture_title2",
+            "title4",
+            "p6"
+          ],
+          "selectedIds": [
+            "figure2_p1",
+            "scripture_title2",
+            "title4",
+            "p6"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t032",
+          "sourceId": "nahum1",
+          "kind": "scripture",
+          "label": "나훔 1장",
+          "path": "/study/scriptures/ot/nahum/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p15",
+          "units": [
+            "nahum1#title1",
+            "nahum1#title_number1",
+            "nahum1#p1",
+            "nahum1#title2",
+            "nahum1#p2",
+            "nahum1#p3",
+            "nahum1#p4",
+            "nahum1#p5",
+            "nahum1#p6",
+            "nahum1#p7",
+            "nahum1#p8",
+            "nahum1#p9",
+            "nahum1#p10",
+            "nahum1#p11",
+            "nahum1#p12",
+            "nahum1#p13",
+            "nahum1#p14",
+            "nahum1#p15"
+          ],
+          "sourceIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "selectedIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t033",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 니느웨와 나훔의 배경",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_jFePr",
+          "endAnchor": "p_bZuGV",
+          "units": [
+            "helps#p_jFePr",
+            "helps#p_mFWyX",
+            "helps#p_enCJn",
+            "helps#p_msiLs",
+            "helps#p_hjhtW",
+            "helps#p_n3aNV",
+            "helps#p_bZuGV",
+            "helps#p_tAz5n",
+            "helps#p_cZU96",
+            "helps#p_tmnec",
+            "helps#p_ulOvh"
+          ],
+          "sourceIds": [
+            "p_jFePr",
+            "p_mFWyX",
+            "p_enCJn",
+            "p_msiLs",
+            "p_hjhtW",
+            "p_n3aNV",
+            "p_bZuGV",
+            "p_tAz5n",
+            "p_cZU96",
+            "p_tmnec",
+            "p_ulOvh"
+          ],
+          "selectedIds": [
+            "p_jFePr",
+            "p_mFWyX",
+            "p_enCJn",
+            "p_msiLs",
+            "p_hjhtW",
+            "p_n3aNV",
+            "p_bZuGV"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_tAz5n",
+              "owner": "p_mFWyX"
+            },
+            {
+              "note": "p_cZU96",
+              "owner": "p_mFWyX"
+            },
+            {
+              "note": "p_tmnec",
+              "owner": "p_mFWyX"
+            },
+            {
+              "note": "p_ulOvh",
+              "owner": "p_enCJn"
+            }
+          ]
+        },
+        {
+          "id": "w49-t034",
+          "sourceId": "helps-exodus",
+          "kind": "reading",
+          "label": "경전 도움말 · 질투하는 하나님",
+          "path": "/study/manual/scripture-helps-old-testament/15-exodus-19-20-24-31-34",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_jeo56",
+          "endAnchor": "p_yNtvT",
+          "units": [
+            "helps-exodus#p_jeo56",
+            "helps-exodus#p_ljUsN",
+            "helps-exodus#p_yNtvT",
+            "helps-exodus#p_isMdu"
+          ],
+          "sourceIds": [
+            "p_jeo56",
+            "p_ljUsN",
+            "p_yNtvT",
+            "p_isMdu"
+          ],
+          "selectedIds": [
+            "p_jeo56",
+            "p_ljUsN",
+            "p_yNtvT"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_isMdu",
+              "owner": "p_yNtvT"
+            }
+          ]
+        },
+        {
+          "id": "w49-t035",
+          "sourceId": "ex20",
+          "kind": "scripture",
+          "label": "출애굽기 20:4~6",
+          "path": "/study/scriptures/ot/ex/20",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p4",
+          "endAnchor": "p6",
+          "units": [
+            "ex20#p4",
+            "ex20#p5",
+            "ex20#p6"
+          ],
+          "sourceIds": [
+            "p4",
+            "p5",
+            "p6"
+          ],
+          "selectedIds": [
+            "p4",
+            "p5",
+            "p6"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t036",
+          "sourceId": "ex34",
+          "kind": "scripture",
+          "label": "출애굽기 34:14",
+          "path": "/study/scriptures/ot/ex/34",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p14",
+          "endAnchor": "p14",
+          "units": [
+            "ex34#p14"
+          ],
+          "sourceIds": [
+            "p14"
+          ],
+          "selectedIds": [
+            "p14"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t037",
+          "sourceId": "nahum2",
+          "kind": "scripture",
+          "label": "나훔 2장",
+          "path": "/study/scriptures/ot/nahum/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p13",
+          "units": [
+            "nahum2#title_number1",
+            "nahum2#title1",
+            "nahum2#p1",
+            "nahum2#p2",
+            "nahum2#p3",
+            "nahum2#p4",
+            "nahum2#p5",
+            "nahum2#p6",
+            "nahum2#p7",
+            "nahum2#p8",
+            "nahum2#p9",
+            "nahum2#p10",
+            "nahum2#p11",
+            "nahum2#p12",
+            "nahum2#p13"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t038",
+          "sourceId": "nahum3",
+          "kind": "scripture",
+          "label": "나훔 3장",
+          "path": "/study/scriptures/ot/nahum/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p19",
+          "units": [
+            "nahum3#title_number1",
+            "nahum3#p1",
+            "nahum3#p2",
+            "nahum3#p3",
+            "nahum3#p4",
+            "nahum3#p5",
+            "nahum3#p6",
+            "nahum3#p7",
+            "nahum3#p8",
+            "nahum3#p9",
+            "nahum3#p10",
+            "nahum3#p11",
+            "nahum3#p12",
+            "nahum3#p13",
+            "nahum3#p14",
+            "nahum3#p15",
+            "nahum3#p16",
+            "nahum3#p17",
+            "nahum3#p18",
+            "nahum3#p19",
+            "nahum3#note1_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p13"
+            }
+          ]
+        },
+        {
+          "id": "w49-t039",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 더 알아보기 · 두려움 대신 신앙",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_h2McL",
+          "endAnchor": "p_h2McL",
+          "units": [
+            "helps#p_h2McL"
+          ],
+          "sourceIds": [
+            "p_h2McL"
+          ],
+          "selectedIds": [
+            "p_h2McL"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t040",
+          "sourceId": "cook",
+          "kind": "reading",
+          "label": "두려움이 아닌 신앙으로 생활하십시오",
+          "path": "/study/general-conference/2007/10/live-by-faith-and-not-by-fear",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p40",
+          "units": [
+            "cook#title1",
+            "cook#p1",
+            "cook#p2",
+            "cook#kicker1",
+            "cook#p3",
+            "cook#p4",
+            "cook#p5",
+            "cook#p6",
+            "cook#p7",
+            "cook#p8",
+            "cook#p9",
+            "cook#p10",
+            "cook#p11",
+            "cook#p12",
+            "cook#p13",
+            "cook#p14",
+            "cook#p15",
+            "cook#p16",
+            "cook#p17",
+            "cook#p18",
+            "cook#p19",
+            "cook#p20",
+            "cook#p21",
+            "cook#p22",
+            "cook#p23",
+            "cook#p24",
+            "cook#p25",
+            "cook#p26",
+            "cook#p27",
+            "cook#p28",
+            "cook#p29",
+            "cook#p30",
+            "cook#p31",
+            "cook#p32",
+            "cook#p33",
+            "cook#p34",
+            "cook#p35",
+            "cook#p36",
+            "cook#p37",
+            "cook#p38",
+            "cook#p39",
+            "cook#p40"
+          ],
+          "sourceIds": [
+            "title1",
+            "p1",
+            "p2",
+            "kicker1",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40"
+          ],
+          "selectedIds": [
+            "title1",
+            "p1",
+            "p2",
+            "kicker1",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t041",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 미디어 · 베들레헴의 찬송",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_uES7C",
+          "endAnchor": "p_vtO6x",
+          "units": [
+            "helps#p_uES7C",
+            "helps#p_qCzZN",
+            "helps#p_vtO6x"
+          ],
+          "sourceIds": [
+            "p_uES7C",
+            "p_qCzZN",
+            "p_vtO6x"
+          ],
+          "selectedIds": [
+            "p_uES7C",
+            "p_qCzZN",
+            "p_vtO6x"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t097"
+          ]
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t100",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 환난 날의 산성",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title7",
+          "endAnchor": "p14",
+          "units": [
+            "manual#scripture_title7",
+            "manual#title10",
+            "manual#p14"
+          ],
+          "sourceIds": [
+            "scripture_title7",
+            "title10",
+            "p14"
+          ],
+          "selectedIds": [
+            "scripture_title7",
+            "title10",
+            "p14"
+          ],
+          "noteLinks": [],
+          "readingNote": "기본 과정에 한 번 배정한 나훔 1장에서 7절을 함께 읽을 수 있어요.",
+          "relatedTaskIds": [
+            "w49-t032"
+          ]
+        },
+        {
+          "id": "w49-t101",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 구주의 빛을 나누기",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_xn7Pj",
+          "endAnchor": "p_qYNFx",
+          "units": [
+            "children#p_xn7Pj",
+            "children#p_lOpWY",
+            "children#p_qYNFx"
+          ],
+          "sourceIds": [
+            "p_xn7Pj",
+            "p_lOpWY",
+            "p_qYNFx"
+          ],
+          "selectedIds": [
+            "p_xn7Pj",
+            "p_lOpWY",
+            "p_qYNFx"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t102",
+          "sourceId": "sharing-jesus-light",
+          "kind": "reading",
+          "label": "예수 그리스도의 빛을 나누십시오",
+          "path": "/study/friend/2022/12/sharing-the-light-of-jesus-christ",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "series_title1",
+          "endAnchor": "figure1_p1",
+          "units": [
+            "sharing-jesus-light#series_title1",
+            "sharing-jesus-light#title1",
+            "sharing-jesus-light#p1",
+            "sharing-jesus-light#p2",
+            "sharing-jesus-light#p3",
+            "sharing-jesus-light#p4",
+            "sharing-jesus-light#p5",
+            "sharing-jesus-light#p6",
+            "sharing-jesus-light#p7",
+            "sharing-jesus-light#p8",
+            "sharing-jesus-light#title2",
+            "sharing-jesus-light#p9",
+            "sharing-jesus-light#p10",
+            "sharing-jesus-light#p11",
+            "sharing-jesus-light#p12",
+            "sharing-jesus-light#figure1_p1"
+          ],
+          "sourceIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "title2",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "figure1_p1"
+          ],
+          "selectedIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "title2",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "figure1_p1"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "shortTitle": "질문이 있을 때 주님을 신뢰하기",
+      "shortTitleEn": "Trust God with your questions",
+      "question": "답을 기다리는 중에 내가 할 수 있는 것은 무엇일까요?",
+      "familyTitle": "하나님은 약속을 지키세요",
+      "familyTitleEn": "God keeps His promises",
+      "familyQuestion": "하나님의 약속을 기다린 경험이 있나요?",
+      "familyActivity": "기다림이 필요한 좋은 것을 생각하고 하나님의 약속을 나눠요.",
+      "adultTasks": [
+        {
+          "id": "w49-t042",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 하박국이 주님께 드린 질문",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title3",
+          "endAnchor": "p7",
+          "units": [
+            "manual#scripture_title3",
+            "manual#title5",
+            "manual#p7"
+          ],
+          "sourceIds": [
+            "scripture_title3",
+            "title5",
+            "p7"
+          ],
+          "selectedIds": [
+            "scripture_title3",
+            "title5",
+            "p7"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t043",
+          "sourceId": "habakkuk1",
+          "kind": "scripture",
+          "label": "하박국 1:1~4 · 하박국의 질문",
+          "path": "/study/scriptures/ot/hab/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p4",
+          "units": [
+            "habakkuk1#p1",
+            "habakkuk1#p2",
+            "habakkuk1#p3",
+            "habakkuk1#p4"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t044",
+          "sourceId": "mark4",
+          "kind": "scripture",
+          "label": "마가복음 4:37~38 · 폭풍 속에서",
+          "path": "/study/scriptures/nt/mark/4",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p37",
+          "endAnchor": "p38",
+          "units": [
+            "mark4#p37",
+            "mark4#p38"
+          ],
+          "sourceIds": [
+            "p37",
+            "p38"
+          ],
+          "selectedIds": [
+            "p37",
+            "p38"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t045",
+          "sourceId": "dc121",
+          "kind": "scripture",
+          "label": "교리와 성약 121:1~6 · 감옥에서 드린 기도",
+          "path": "/study/scriptures/dc-testament/dc/121",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p6",
+          "units": [
+            "dc121#p1",
+            "dc121#p2",
+            "dc121#p3",
+            "dc121#p4",
+            "dc121#p5",
+            "dc121#p6",
+            "dc121#note1a_p1",
+            "dc121#note2a_p1",
+            "dc121#note3a_p1",
+            "dc121#note4a_p1",
+            "dc121#note4b_p1",
+            "dc121#note5a_p1"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "note1a_p1",
+            "note2a_p1",
+            "note3a_p1",
+            "note4a_p1",
+            "note4b_p1",
+            "note5a_p1"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1a_p1",
+              "owner": "p1"
+            },
+            {
+              "note": "note2a_p1",
+              "owner": "p2"
+            },
+            {
+              "note": "note3a_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note4a_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note4b_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note5a_p1",
+              "owner": "p5"
+            }
+          ]
+        },
+        {
+          "id": "w49-t046",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 주님의 대답과 기다림",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p8",
+          "endAnchor": "p8",
+          "units": [
+            "manual#p8"
+          ],
+          "sourceIds": [
+            "p8"
+          ],
+          "selectedIds": [
+            "p8"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t047",
+          "sourceId": "habakkuk1",
+          "kind": "scripture",
+          "label": "하박국 1:5~11 · 주님의 대답",
+          "path": "/study/scriptures/ot/hab/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p5",
+          "endAnchor": "p11",
+          "units": [
+            "habakkuk1#p5",
+            "habakkuk1#p6",
+            "habakkuk1#p7",
+            "habakkuk1#p8",
+            "habakkuk1#p9",
+            "habakkuk1#p10",
+            "habakkuk1#p11"
+          ],
+          "sourceIds": [
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ],
+          "selectedIds": [
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t048",
+          "sourceId": "habakkuk1",
+          "kind": "scripture",
+          "label": "하박국 1:12~17 · 하박국의 두 번째 질문",
+          "path": "/study/scriptures/ot/hab/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p12",
+          "endAnchor": "p17",
+          "units": [
+            "habakkuk1#p12",
+            "habakkuk1#p13",
+            "habakkuk1#p14",
+            "habakkuk1#p15",
+            "habakkuk1#p16",
+            "habakkuk1#p17"
+          ],
+          "sourceIds": [
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17"
+          ],
+          "selectedIds": [
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t049",
+          "sourceId": "habakkuk2",
+          "kind": "scripture",
+          "label": "하박국 2:1~4 · 기다리라는 약속",
+          "path": "/study/scriptures/ot/hab/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p4",
+          "units": [
+            "habakkuk2#p1",
+            "habakkuk2#p2",
+            "habakkuk2#p3",
+            "habakkuk2#p4",
+            "habakkuk2#note1_p1"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p1"
+            }
+          ]
+        },
+        {
+          "id": "w49-t050",
+          "sourceId": "mark4",
+          "kind": "scripture",
+          "label": "마가복음 4:39~40 · 바람과 바다를 꾸짖으시다",
+          "path": "/study/scriptures/nt/mark/4",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p39",
+          "endAnchor": "p40",
+          "units": [
+            "mark4#p39",
+            "mark4#p40",
+            "mark4#note1_p1"
+          ],
+          "sourceIds": [
+            "p39",
+            "p40",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "p39",
+            "p40"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p40"
+            }
+          ]
+        },
+        {
+          "id": "w49-t051",
+          "sourceId": "dc121",
+          "kind": "scripture",
+          "label": "교리와 성약 121:7~8 · 고난은 잠시뿐",
+          "path": "/study/scriptures/dc-testament/dc/121",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p7",
+          "endAnchor": "p8",
+          "units": [
+            "dc121#p7",
+            "dc121#p8",
+            "dc121#note7a_p1",
+            "dc121#note8a_p1"
+          ],
+          "sourceIds": [
+            "p7",
+            "p8",
+            "note7a_p1",
+            "note8a_p1"
+          ],
+          "selectedIds": [
+            "p7",
+            "p8"
+          ],
+          "noteLinks": [
+            {
+              "note": "note7a_p1",
+              "owner": "p7"
+            },
+            {
+              "note": "note8a_p1",
+              "owner": "p8"
+            }
+          ]
+        },
+        {
+          "id": "w49-t052",
+          "sourceId": "manual",
+          "kind": "video",
+          "label": "영상 · 하나님이 우리를 들어올려 주실 것입니다",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure9",
+          "endAnchor": "figure9",
+          "units": [
+            "manual#figure9"
+          ],
+          "sourceIds": [
+            "figure9"
+          ],
+          "selectedIds": [
+            "figure9"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t053",
+          "sourceId": "habakkuk1",
+          "kind": "reading",
+          "label": "하박국 1장 · 장 요약",
+          "path": "/study/scriptures/ot/hab/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "title4",
+          "units": [
+            "habakkuk1#title1",
+            "habakkuk1#title_number1",
+            "habakkuk1#title2",
+            "habakkuk1#title3",
+            "habakkuk1#title4"
+          ],
+          "sourceIds": [
+            "title1",
+            "title_number1",
+            "title2",
+            "title3",
+            "title4"
+          ],
+          "selectedIds": [
+            "title1",
+            "title_number1",
+            "title2",
+            "title3",
+            "title4"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t054",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 하박국의 배경과 믿음",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_a36n2",
+          "endAnchor": "p_yfunI",
+          "units": [
+            "helps#p_a36n2",
+            "helps#p_vP8ch",
+            "helps#p_akAcN",
+            "helps#p_krTFm",
+            "helps#p_jswnG",
+            "helps#p_yQAvf",
+            "helps#p_nsM7i",
+            "helps#p_yfunI",
+            "helps#p_oXLWC",
+            "helps#p_urGTY",
+            "helps#p_n42u6",
+            "helps#p_zCqVJ",
+            "helps#p_xVtd6",
+            "helps#p_iyF2p",
+            "helps#p_tpcNa",
+            "helps#p_rzHCs",
+            "helps#p_eH8L7",
+            "helps#p_gbGKJ"
+          ],
+          "sourceIds": [
+            "p_a36n2",
+            "p_vP8ch",
+            "p_akAcN",
+            "p_krTFm",
+            "p_jswnG",
+            "p_yQAvf",
+            "p_nsM7i",
+            "p_yfunI",
+            "p_oXLWC",
+            "p_urGTY",
+            "p_n42u6",
+            "p_zCqVJ",
+            "p_xVtd6",
+            "p_iyF2p",
+            "p_tpcNa",
+            "p_rzHCs",
+            "p_eH8L7",
+            "p_gbGKJ"
+          ],
+          "selectedIds": [
+            "p_a36n2",
+            "p_vP8ch",
+            "p_akAcN",
+            "p_krTFm",
+            "p_jswnG",
+            "p_yQAvf",
+            "p_nsM7i",
+            "p_yfunI"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_oXLWC",
+              "owner": "p_vP8ch"
+            },
+            {
+              "note": "p_urGTY",
+              "owner": "p_vP8ch"
+            },
+            {
+              "note": "p_n42u6",
+              "owner": "p_vP8ch"
+            },
+            {
+              "note": "p_zCqVJ",
+              "owner": "p_yQAvf"
+            },
+            {
+              "note": "p_xVtd6",
+              "owner": "p_yQAvf"
+            },
+            {
+              "note": "p_iyF2p",
+              "owner": "p_nsM7i"
+            },
+            {
+              "note": "p_tpcNa",
+              "owner": "p_nsM7i"
+            },
+            {
+              "note": "p_rzHCs",
+              "owner": "p_nsM7i"
+            },
+            {
+              "note": "p_eH8L7",
+              "owner": "p_nsM7i"
+            },
+            {
+              "note": "p_gbGKJ",
+              "owner": "p_yfunI"
+            }
+          ],
+          "relatedTaskIds": [
+            "w49-t043",
+            "w49-t047",
+            "w49-t048",
+            "w49-t049"
+          ]
+        },
+        {
+          "id": "w49-t055",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 더 알아보기 · 믿음으로 살아가기",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_yLEPr",
+          "endAnchor": "p_jIWcN",
+          "units": [
+            "helps#p_yLEPr",
+            "helps#p_jIWcN"
+          ],
+          "sourceIds": [
+            "p_yLEPr",
+            "p_jIWcN"
+          ],
+          "selectedIds": [
+            "p_yLEPr",
+            "p_jIWcN"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t056",
+          "sourceId": "uchtdorf",
+          "kind": "reading",
+          "label": "의인은 믿음으로 말미암아 살리라",
+          "path": "/study/liahona/2017/04/the-just-shall-live-by-faith",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "series_title1",
+          "endAnchor": "title5",
+          "units": [
+            "uchtdorf#series_title1",
+            "uchtdorf#title1",
+            "uchtdorf#p1",
+            "uchtdorf#p2",
+            "uchtdorf#figure1_p1",
+            "uchtdorf#title2",
+            "uchtdorf#p3",
+            "uchtdorf#p4",
+            "uchtdorf#p5",
+            "uchtdorf#p6",
+            "uchtdorf#p7",
+            "uchtdorf#title3",
+            "uchtdorf#p8",
+            "uchtdorf#p9",
+            "uchtdorf#p10",
+            "uchtdorf#p11",
+            "uchtdorf#p12",
+            "uchtdorf#p13",
+            "uchtdorf#p14",
+            "uchtdorf#p15",
+            "uchtdorf#p16",
+            "uchtdorf#p17",
+            "uchtdorf#p18",
+            "uchtdorf#p19",
+            "uchtdorf#p20",
+            "uchtdorf#p21",
+            "uchtdorf#p22",
+            "uchtdorf#p23",
+            "uchtdorf#p24",
+            "uchtdorf#aside1_title1",
+            "uchtdorf#aside1_p1",
+            "uchtdorf#title4",
+            "uchtdorf#title5"
+          ],
+          "sourceIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "figure1_p1",
+            "title2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "title3",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "aside1_title1",
+            "aside1_p1",
+            "title4",
+            "title5"
+          ],
+          "selectedIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "figure1_p1",
+            "title2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "title3",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "aside1_title1",
+            "aside1_p1",
+            "title4",
+            "title5"
+          ],
+          "noteLinks": []
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t103",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 기다림과 하나님의 약속",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title8",
+          "endAnchor": "p15",
+          "units": [
+            "manual#scripture_title8",
+            "manual#title11",
+            "manual#p15"
+          ],
+          "sourceIds": [
+            "scripture_title8",
+            "title11",
+            "p15"
+          ],
+          "selectedIds": [
+            "scripture_title8",
+            "title11",
+            "p15"
+          ],
+          "noteLinks": [],
+          "readingNote": "하박국 2:3은 연결된 기본 과정의 2:1~4에서 열 수 있어요.",
+          "relatedTaskIds": [
+            "w49-t049"
+          ]
+        },
+        {
+          "id": "w49-t104",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 성약이란 무엇인가요?",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_arVm5",
+          "endAnchor": "p_t2YVR",
+          "units": [
+            "children#p_arVm5",
+            "children#p_o7kdv",
+            "children#p_t2YVR"
+          ],
+          "sourceIds": [
+            "p_arVm5",
+            "p_o7kdv",
+            "p_t2YVR"
+          ],
+          "selectedIds": [
+            "p_arVm5",
+            "p_o7kdv",
+            "p_t2YVR"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t105",
+          "sourceId": "what-are-covenants",
+          "kind": "reading",
+          "label": "성약이란 무엇인가요?",
+          "path": "/study/friend/2024/11/13-what-are-covenants",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "series_title1",
+          "endAnchor": "figure1_p1",
+          "units": [
+            "what-are-covenants#reference1",
+            "what-are-covenants#series_title1",
+            "what-are-covenants#title1",
+            "what-are-covenants#author1",
+            "what-are-covenants#author2",
+            "what-are-covenants#p1",
+            "what-are-covenants#p2",
+            "what-are-covenants#p3",
+            "what-are-covenants#p4",
+            "what-are-covenants#p5",
+            "what-are-covenants#aside1_title1",
+            "what-are-covenants#aside1_p1",
+            "what-are-covenants#figure1_p1"
+          ],
+          "sourceIds": [
+            "reference1",
+            "series_title1",
+            "title1",
+            "author1",
+            "author2",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "aside1_title1",
+            "aside1_p1",
+            "figure1_p1"
+          ],
+          "selectedIds": [
+            "series_title1",
+            "title1",
+            "author1",
+            "author2",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "aside1_title1",
+            "aside1_p1",
+            "figure1_p1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t106",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 나의 복음 용어",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_eQH53",
+          "endAnchor": "p_eQH53",
+          "units": [
+            "children#p_eQH53"
+          ],
+          "sourceIds": [
+            "p_eQH53"
+          ],
+          "selectedIds": [
+            "p_eQH53"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t107",
+          "sourceId": "gospel-words",
+          "kind": "reading",
+          "label": "나의 복음 용어",
+          "path": "/study/friend/2025/02/04-my-gospel-words",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "figure1_p1",
+          "units": [
+            "gospel-words#reference1",
+            "gospel-words#title1",
+            "gospel-words#kicker1",
+            "gospel-words#title2",
+            "gospel-words#p1",
+            "gospel-words#title3",
+            "gospel-words#p2",
+            "gospel-words#title4",
+            "gospel-words#p3",
+            "gospel-words#title5",
+            "gospel-words#p4",
+            "gospel-words#title6",
+            "gospel-words#p5",
+            "gospel-words#figure1_p1"
+          ],
+          "sourceIds": [
+            "reference1",
+            "title1",
+            "kicker1",
+            "title2",
+            "p1",
+            "title3",
+            "p2",
+            "title4",
+            "p3",
+            "title5",
+            "p4",
+            "title6",
+            "p5",
+            "figure1_p1"
+          ],
+          "selectedIds": [
+            "title1",
+            "kicker1",
+            "title2",
+            "p1",
+            "title3",
+            "p2",
+            "title4",
+            "p3",
+            "title5",
+            "p4",
+            "title6",
+            "p5",
+            "figure1_p1"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "shortTitle": "어려움 속에서도 기뻐하기",
+      "shortTitleEn": "Rejoice even in hardship",
+      "question": "상황이 달라져도 기억하고 싶은 주님의 축복은 무엇인가요?",
+      "familyTitle": "예수님에 대해 나눠요",
+      "familyTitleEn": "Share what you know about Jesus",
+      "familyQuestion": "누구에게 예수님에 대해 무엇을 나눌 수 있나요?",
+      "familyActivity": "예수님에 대한 그림이나 말씀을 모아 다른 사람에게 전할 것을 골라요.",
+      "adultTasks": [
+        {
+          "id": "w49-t057",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 하박국의 믿음의 기도",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p9",
+          "endAnchor": "p9",
+          "units": [
+            "manual#p9"
+          ],
+          "sourceIds": [
+            "p9"
+          ],
+          "selectedIds": [
+            "p9"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t043",
+            "w49-t047",
+            "w49-t048"
+          ]
+        },
+        {
+          "id": "w49-t058",
+          "sourceId": "habakkuk3",
+          "kind": "scripture",
+          "label": "하박국 3장",
+          "path": "/study/scriptures/ot/hab/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p19",
+          "units": [
+            "habakkuk3#title_number1",
+            "habakkuk3#title1",
+            "habakkuk3#p1",
+            "habakkuk3#p2",
+            "habakkuk3#p3",
+            "habakkuk3#p4",
+            "habakkuk3#p5",
+            "habakkuk3#p6",
+            "habakkuk3#p7",
+            "habakkuk3#p8",
+            "habakkuk3#p9",
+            "habakkuk3#p10",
+            "habakkuk3#p11",
+            "habakkuk3#p12",
+            "habakkuk3#p13",
+            "habakkuk3#p14",
+            "habakkuk3#p15",
+            "habakkuk3#p16",
+            "habakkuk3#p17",
+            "habakkuk3#p18",
+            "habakkuk3#p19",
+            "habakkuk3#note1_p1",
+            "habakkuk3#note2_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "note1_p1",
+            "note2_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p6"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p9"
+            }
+          ]
+        },
+        {
+          "id": "w49-t059",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 어려울 때 읽고 부르는 자료",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p10",
+          "endAnchor": "p10",
+          "units": [
+            "manual#p10"
+          ],
+          "sourceIds": [
+            "p10"
+          ],
+          "selectedIds": [
+            "p10"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t060",
+          "sourceId": "gong",
+          "kind": "reading",
+          "label": "만사는 우리의 유익을 위하여",
+          "path": "/study/general-conference/2024/04/25gong",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p51",
+          "units": [
+            "gong#title1",
+            "gong#author1",
+            "gong#author2",
+            "gong#kicker1",
+            "gong#p1",
+            "gong#p2",
+            "gong#p3",
+            "gong#p4",
+            "gong#p5",
+            "gong#p6",
+            "gong#p7",
+            "gong#p8",
+            "gong#p9",
+            "gong#p10",
+            "gong#p11",
+            "gong#p12",
+            "gong#p13",
+            "gong#p14",
+            "gong#p15",
+            "gong#p16",
+            "gong#p17",
+            "gong#p18",
+            "gong#p19",
+            "gong#p20",
+            "gong#p21",
+            "gong#p22",
+            "gong#p23",
+            "gong#p24",
+            "gong#p25",
+            "gong#p26",
+            "gong#p27",
+            "gong#p28",
+            "gong#p29",
+            "gong#p30",
+            "gong#p31",
+            "gong#p32",
+            "gong#p33",
+            "gong#p34",
+            "gong#p35",
+            "gong#p36",
+            "gong#p37",
+            "gong#p38",
+            "gong#p39",
+            "gong#p40",
+            "gong#p41",
+            "gong#p42",
+            "gong#p43",
+            "gong#p44",
+            "gong#p45",
+            "gong#p46",
+            "gong#p47",
+            "gong#p48",
+            "gong#p49",
+            "gong#p50",
+            "gong#p51",
+            "gong#note_title1",
+            "gong#note1_p1",
+            "gong#note2_p1",
+            "gong#note3_p1",
+            "gong#note4_p1",
+            "gong#note5_p1",
+            "gong#note6_p1",
+            "gong#note7_p1",
+            "gong#note8_p1",
+            "gong#note9_p1",
+            "gong#note10_p1",
+            "gong#note11_p1",
+            "gong#note12_p1",
+            "gong#note13_p1",
+            "gong#note14_p1",
+            "gong#note15_p1",
+            "gong#note16_p1",
+            "gong#note17_p1",
+            "gong#note18_p1",
+            "gong#note19_p1",
+            "gong#note20_p1",
+            "gong#note21_p1",
+            "gong#note21_p2",
+            "gong#note21_p3",
+            "gong#note21_p4",
+            "gong#note21_p5",
+            "gong#note21_p7",
+            "gong#note21_p6",
+            "gong#note22_p1",
+            "gong#note23_p1",
+            "gong#note24_p1"
+          ],
+          "sourceIds": [
+            "title1",
+            "author1",
+            "author2",
+            "kicker1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40",
+            "p41",
+            "p42",
+            "p43",
+            "p44",
+            "p45",
+            "p46",
+            "p47",
+            "p48",
+            "p49",
+            "p50",
+            "p51",
+            "note_title1",
+            "note1_p1",
+            "note2_p1",
+            "note3_p1",
+            "note4_p1",
+            "note5_p1",
+            "note6_p1",
+            "note7_p1",
+            "note8_p1",
+            "note9_p1",
+            "note10_p1",
+            "note11_p1",
+            "note12_p1",
+            "note13_p1",
+            "note14_p1",
+            "note15_p1",
+            "note16_p1",
+            "note17_p1",
+            "note18_p1",
+            "note19_p1",
+            "note20_p1",
+            "note21_p1",
+            "note21_p2",
+            "note21_p3",
+            "note21_p4",
+            "note21_p5",
+            "note21_p7",
+            "note21_p6",
+            "note22_p1",
+            "note23_p1",
+            "note24_p1"
+          ],
+          "selectedIds": [
+            "title1",
+            "author1",
+            "author2",
+            "kicker1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35",
+            "p36",
+            "p37",
+            "p38",
+            "p39",
+            "p40",
+            "p41",
+            "p42",
+            "p43",
+            "p44",
+            "p45",
+            "p46",
+            "p47",
+            "p48",
+            "p49",
+            "p50",
+            "p51"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p11"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p11"
+            },
+            {
+              "note": "note3_p1",
+              "owner": "p11"
+            },
+            {
+              "note": "note4_p1",
+              "owner": "p13"
+            },
+            {
+              "note": "note5_p1",
+              "owner": "p14"
+            },
+            {
+              "note": "note6_p1",
+              "owner": "p14"
+            },
+            {
+              "note": "note7_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note8_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note9_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note10_p1",
+              "owner": "p17"
+            },
+            {
+              "note": "note11_p1",
+              "owner": "p17"
+            },
+            {
+              "note": "note12_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note13_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note14_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note15_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note16_p1",
+              "owner": "p19"
+            },
+            {
+              "note": "note17_p1",
+              "owner": "p21"
+            },
+            {
+              "note": "note18_p1",
+              "owner": "p22"
+            },
+            {
+              "note": "note19_p1",
+              "owner": "p25"
+            },
+            {
+              "note": "note20_p1",
+              "owner": "p37"
+            },
+            {
+              "note": "note21_p1",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p2",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p3",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p4",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p5",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p7",
+              "owner": "p43"
+            },
+            {
+              "note": "note21_p6",
+              "owner": "p43"
+            },
+            {
+              "note": "note22_p1",
+              "owner": "p45"
+            },
+            {
+              "note": "note23_p1",
+              "owner": "p47"
+            },
+            {
+              "note": "note24_p1",
+              "owner": "p48"
+            }
+          ]
+        },
+        {
+          "id": "w49-t061",
+          "sourceId": "hymn",
+          "kind": "reading",
+          "label": "어둠에 싸인 밤에",
+          "path": "/study/manual/hymns/lead-kindly-light",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p2",
+          "units": [
+            "hymn#song_number1",
+            "hymn#title1",
+            "hymn#figure1_p1",
+            "hymn#figure1_p2",
+            "hymn#figure1_p3",
+            "hymn#figure1_p4",
+            "hymn#figure1_p5",
+            "hymn#figure1_p6",
+            "hymn#figure1_p7",
+            "hymn#figure1_p8",
+            "hymn#figure1_p9",
+            "hymn#figure1_p10",
+            "hymn#figure1_p11",
+            "hymn#figure1_p12",
+            "hymn#figure1_p13",
+            "hymn#figure1_p14",
+            "hymn#figure1_p15",
+            "hymn#figure1_p16",
+            "hymn#figure1_p17",
+            "hymn#figure1_p18",
+            "hymn#figure1_p19",
+            "hymn#figure1_p20",
+            "hymn#figure1_p21",
+            "hymn#figure1_p22",
+            "hymn#figure1_p23",
+            "hymn#figure1_p24",
+            "hymn#figure1_p25",
+            "hymn#figure1_p26",
+            "hymn#figure1_p27",
+            "hymn#p1",
+            "hymn#p2"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "p1",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t062",
+          "sourceId": "seeking-answers",
+          "kind": "reading",
+          "label": "질문에 대한 답을 찾음: 소개",
+          "path": "/study/manual/gospel-topics/seeking-answers/01-intro-seeking-answers",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p2",
+          "units": [
+            "seeking-answers#reference1",
+            "seeking-answers#title_number1",
+            "seeking-answers#title1",
+            "seeking-answers#p1",
+            "seeking-answers#p2",
+            "seeking-answers#note_title1",
+            "seeking-answers#note1_p1"
+          ],
+          "sourceIds": [
+            "reference1",
+            "title_number1",
+            "title1",
+            "p1",
+            "p2",
+            "note_title1",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p1",
+            "p2"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p2"
+            }
+          ]
+        },
+        {
+          "id": "w49-t063",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 인내하는 신앙",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure3_p1",
+          "endAnchor": "figure3_p1",
+          "units": [
+            "manual#figure3_p1"
+          ],
+          "sourceIds": [
+            "figure3_p1"
+          ],
+          "selectedIds": [
+            "figure3_p1"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t049"
+          ]
+        },
+        {
+          "id": "w49-t064",
+          "sourceId": "habakkuk2",
+          "kind": "scripture",
+          "label": "하박국 2:5~20 · 온 땅에 가득할 주님의 영광",
+          "path": "/study/scriptures/ot/hab/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p20",
+          "units": [
+            "habakkuk2#title_number1",
+            "habakkuk2#title1",
+            "habakkuk2#p5",
+            "habakkuk2#p6",
+            "habakkuk2#p7",
+            "habakkuk2#p8",
+            "habakkuk2#p9",
+            "habakkuk2#p10",
+            "habakkuk2#p11",
+            "habakkuk2#p12",
+            "habakkuk2#p13",
+            "habakkuk2#p14",
+            "habakkuk2#p15",
+            "habakkuk2#p16",
+            "habakkuk2#p17",
+            "habakkuk2#p18",
+            "habakkuk2#p19",
+            "habakkuk2#p20"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t065",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 이야기를 보여 주는 그림",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_zJSWh",
+          "endAnchor": "p_mzlFn",
+          "units": [
+            "helps#p_zJSWh",
+            "helps#p_lriaF",
+            "helps#p_dI2xm",
+            "helps#p_snk5U",
+            "helps#p_v65VF",
+            "helps#p_mzlFn"
+          ],
+          "sourceIds": [
+            "p_zJSWh",
+            "p_lriaF",
+            "p_dI2xm",
+            "p_snk5U",
+            "p_v65VF",
+            "p_mzlFn"
+          ],
+          "selectedIds": [
+            "p_zJSWh",
+            "p_lriaF",
+            "p_dI2xm",
+            "p_snk5U",
+            "p_v65VF",
+            "p_mzlFn"
+          ],
+          "noteLinks": []
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t108",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 예수님에 대한 지식으로 채우기",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title9",
+          "endAnchor": "p16",
+          "units": [
+            "manual#scripture_title9",
+            "manual#title12",
+            "manual#p16"
+          ],
+          "sourceIds": [
+            "scripture_title9",
+            "title12",
+            "p16"
+          ],
+          "selectedIds": [
+            "scripture_title9",
+            "title12",
+            "p16"
+          ],
+          "noteLinks": [],
+          "readingNote": "하박국 2:14는 같은 날 기본 과정의 관련 항목에서 찾을 수 있어요.",
+          "relatedTaskIds": [
+            "w49-t064"
+          ]
+        },
+        {
+          "id": "w49-t109",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 세계 지도와 복음을 나누는 노래",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p17",
+          "endAnchor": "p17",
+          "units": [
+            "manual#p17"
+          ],
+          "sourceIds": [
+            "p17"
+          ],
+          "selectedIds": [
+            "p17"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t110",
+          "sourceId": "world-map",
+          "kind": "reading",
+          "label": "교회 역사 지도 7 · 세계 지도",
+          "path": "/study/scriptures/history-maps/map-7",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "figure1_img1",
+          "units": [
+            "world-map#title_number1",
+            "world-map#title1",
+            "world-map#figure1_p1",
+            "world-map#figure1_p2",
+            "world-map#figure1_p3",
+            "world-map#figure1_p4",
+            "world-map#figure1_p5",
+            "world-map#figure1_p6",
+            "world-map#figure1_p7",
+            "world-map#figure1_p8",
+            "world-map#figure1_p9",
+            "world-map#figure1_p10",
+            "world-map#figure1_p11",
+            "world-map#figure1_p12",
+            "world-map#figure1_p13",
+            "world-map#figure1_p14",
+            "world-map#figure1_p15",
+            "world-map#figure1_p16",
+            "world-map#figure1_p17",
+            "world-map#figure1_p18",
+            "world-map#figure1_p19",
+            "world-map#figure1_p20",
+            "world-map#figure1_img1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_img1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_img1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t111",
+          "sourceId": "song-army-of-helaman",
+          "kind": "reading",
+          "label": "우리들은 니파이처럼",
+          "path": "/study/manual/childrens-songbook/well-bring-the-world-his-truth-army-of-helaman",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p3",
+          "units": [
+            "song-army-of-helaman#song_number1",
+            "song-army-of-helaman#title1",
+            "song-army-of-helaman#subtitle1",
+            "song-army-of-helaman#figure1_p1",
+            "song-army-of-helaman#figure1_p2",
+            "song-army-of-helaman#figure1_p3",
+            "song-army-of-helaman#figure1_p4",
+            "song-army-of-helaman#figure1_p5",
+            "song-army-of-helaman#figure1_p6",
+            "song-army-of-helaman#figure1_p7",
+            "song-army-of-helaman#figure1_p8",
+            "song-army-of-helaman#figure1_p9",
+            "song-army-of-helaman#figure1_p10",
+            "song-army-of-helaman#figure1_p11",
+            "song-army-of-helaman#figure1_p12",
+            "song-army-of-helaman#figure1_p13",
+            "song-army-of-helaman#figure1_p14",
+            "song-army-of-helaman#figure1_p15",
+            "song-army-of-helaman#figure1_p16",
+            "song-army-of-helaman#figure1_p17",
+            "song-army-of-helaman#figure1_p18",
+            "song-army-of-helaman#figure1_p19",
+            "song-army-of-helaman#figure1_p20",
+            "song-army-of-helaman#p1",
+            "song-army-of-helaman#p2",
+            "song-army-of-helaman#p3"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "subtitle1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "subtitle1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t112",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 주 섬기라",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_usiuZ",
+          "endAnchor": "p_v1MFA",
+          "units": [
+            "children#p_usiuZ",
+            "children#p_eq38e",
+            "children#p_v1MFA"
+          ],
+          "sourceIds": [
+            "p_usiuZ",
+            "p_eq38e",
+            "p_v1MFA"
+          ],
+          "selectedIds": [
+            "p_usiuZ",
+            "p_eq38e",
+            "p_v1MFA"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t113",
+          "sourceId": "called-to-serve",
+          "kind": "reading",
+          "label": "주 섬기라",
+          "path": "/study/manual/childrens-songbook/called-to-serve",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "song_number1",
+          "endAnchor": "p2",
+          "units": [
+            "called-to-serve#song_number1",
+            "called-to-serve#title1",
+            "called-to-serve#figure1_p1",
+            "called-to-serve#figure1_p2",
+            "called-to-serve#figure1_p3",
+            "called-to-serve#figure1_p4",
+            "called-to-serve#figure1_p5",
+            "called-to-serve#figure1_p6",
+            "called-to-serve#figure1_p7",
+            "called-to-serve#figure1_p8",
+            "called-to-serve#figure1_p9",
+            "called-to-serve#figure1_p10",
+            "called-to-serve#figure1_p11",
+            "called-to-serve#figure1_p12",
+            "called-to-serve#figure1_p13",
+            "called-to-serve#figure1_p14",
+            "called-to-serve#figure1_p15",
+            "called-to-serve#figure1_p16",
+            "called-to-serve#figure1_p17",
+            "called-to-serve#figure1_p18",
+            "called-to-serve#figure1_p19",
+            "called-to-serve#figure1_p20",
+            "called-to-serve#figure1_p21",
+            "called-to-serve#figure1_p22",
+            "called-to-serve#figure1_p23",
+            "called-to-serve#figure1_p24",
+            "called-to-serve#figure1_p25",
+            "called-to-serve#figure1_p26",
+            "called-to-serve#figure1_p27",
+            "called-to-serve#figure1_p28",
+            "called-to-serve#figure1_p29",
+            "called-to-serve#figure1_p30",
+            "called-to-serve#p1",
+            "called-to-serve#p2"
+          ],
+          "sourceIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "figure1_p28",
+            "figure1_p29",
+            "figure1_p30",
+            "p1",
+            "p2"
+          ],
+          "selectedIds": [
+            "song_number1",
+            "title1",
+            "figure1_p1",
+            "figure1_p2",
+            "figure1_p3",
+            "figure1_p4",
+            "figure1_p5",
+            "figure1_p6",
+            "figure1_p7",
+            "figure1_p8",
+            "figure1_p9",
+            "figure1_p10",
+            "figure1_p11",
+            "figure1_p12",
+            "figure1_p13",
+            "figure1_p14",
+            "figure1_p15",
+            "figure1_p16",
+            "figure1_p17",
+            "figure1_p18",
+            "figure1_p19",
+            "figure1_p20",
+            "figure1_p21",
+            "figure1_p22",
+            "figure1_p23",
+            "figure1_p24",
+            "figure1_p25",
+            "figure1_p26",
+            "figure1_p27",
+            "figure1_p28",
+            "figure1_p29",
+            "figure1_p30",
+            "p1",
+            "p2"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t114",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 사람을 낚는 어부",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_qY6MY",
+          "endAnchor": "p_qY6MY",
+          "units": [
+            "children#p_qY6MY"
+          ],
+          "sourceIds": [
+            "p_qY6MY"
+          ],
+          "selectedIds": [
+            "p_qY6MY"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t115",
+          "sourceId": "fishers-of-men-coloring",
+          "kind": "reading",
+          "label": "사람을 낚는 어부 · 색칠하기",
+          "path": "/study/manual/scripture-stories-coloring-book-new-testament/fishers-of-men",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "img1",
+          "units": [
+            "fishers-of-men-coloring#reference1",
+            "fishers-of-men-coloring#short_reference1",
+            "fishers-of-men-coloring#title1",
+            "fishers-of-men-coloring#subtitle1",
+            "fishers-of-men-coloring#img1"
+          ],
+          "sourceIds": [
+            "reference1",
+            "short_reference1",
+            "title1",
+            "subtitle1",
+            "img1"
+          ],
+          "selectedIds": [
+            "title1",
+            "subtitle1",
+            "img1"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "shortTitle": "겸손히 주님을 찾고 기뻐하기",
+      "shortTitleEn": "Seek the Lord and rejoice",
+      "question": "주님이 나와 함께 기뻐하신다는 것을 어떻게 느낄 수 있을까요?",
+      "familyTitle": "예수님은 우리와 함께 기뻐하세요",
+      "familyTitleEn": "Jesus rejoices with us",
+      "familyQuestion": "예수님을 따르며 언제 기뻤나요?",
+      "familyActivity": "기쁨을 느낀 경험을 이야기하고 함께 노래하거나 활동 그림을 완성해요.",
+      "adultTasks": [
+        {
+          "id": "w49-t066",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 겸손히 주님을 찾기",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title4",
+          "endAnchor": "p11",
+          "units": [
+            "manual#scripture_title4",
+            "manual#title6",
+            "manual#p11"
+          ],
+          "sourceIds": [
+            "scripture_title4",
+            "title6",
+            "p11"
+          ],
+          "selectedIds": [
+            "scripture_title4",
+            "title6",
+            "p11"
+          ],
+          "noteLinks": [],
+          "readingNote": "스바냐 3:18~19는 같은 날의 ‘스바냐 3:14~20’에서 함께 읽을 수 있어요.",
+          "relatedTaskIds": [
+            "w49-t073"
+          ]
+        },
+        {
+          "id": "w49-t067",
+          "sourceId": "zephaniah1",
+          "kind": "scripture",
+          "label": "스바냐 1:4~6, 12 · 유다에 대한 경고",
+          "path": "/study/scriptures/ot/zeph/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p4",
+          "endAnchor": "p12",
+          "units": [
+            "zephaniah1#p4",
+            "zephaniah1#p5",
+            "zephaniah1#p6",
+            "zephaniah1#p12"
+          ],
+          "sourceIds": [
+            "p4",
+            "p5",
+            "p6",
+            "p12"
+          ],
+          "selectedIds": [
+            "p4",
+            "p5",
+            "p6",
+            "p12"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t068",
+          "sourceId": "zephaniah2",
+          "kind": "scripture",
+          "label": "스바냐 2:8, 10, 15 · 교만한 나라에 대한 경고",
+          "path": "/study/scriptures/ot/zeph/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p8",
+          "endAnchor": "p15",
+          "units": [
+            "zephaniah2#p8",
+            "zephaniah2#p10",
+            "zephaniah2#p15"
+          ],
+          "sourceIds": [
+            "p8",
+            "p10",
+            "p15"
+          ],
+          "selectedIds": [
+            "p8",
+            "p10",
+            "p15"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t069",
+          "sourceId": "zephaniah3",
+          "kind": "scripture",
+          "label": "스바냐 3:1~4 · 예루살렘의 잘못",
+          "path": "/study/scriptures/ot/zeph/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p4",
+          "units": [
+            "zephaniah3#p1",
+            "zephaniah3#p2",
+            "zephaniah3#p3",
+            "zephaniah3#p4"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t070",
+          "sourceId": "zephaniah2",
+          "kind": "scripture",
+          "label": "스바냐 2:1~3 · 겸손히 주님을 찾기",
+          "path": "/study/scriptures/ot/zeph/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p1",
+          "endAnchor": "p3",
+          "units": [
+            "zephaniah2#p1",
+            "zephaniah2#p2",
+            "zephaniah2#p3"
+          ],
+          "sourceIds": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "selectedIds": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t071",
+          "sourceId": "zephaniah3",
+          "kind": "scripture",
+          "label": "스바냐 3:12~13 · 남겨지는 겸손한 백성",
+          "path": "/study/scriptures/ot/zeph/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p12",
+          "endAnchor": "p13",
+          "units": [
+            "zephaniah3#p12",
+            "zephaniah3#p13"
+          ],
+          "sourceIds": [
+            "p12",
+            "p13"
+          ],
+          "selectedIds": [
+            "p12",
+            "p13"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t072",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 주님은 백성과 함께 기뻐하신다",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title5",
+          "endAnchor": "p12",
+          "units": [
+            "manual#scripture_title5",
+            "manual#title7",
+            "manual#p12"
+          ],
+          "sourceIds": [
+            "scripture_title5",
+            "title7",
+            "p12"
+          ],
+          "selectedIds": [
+            "scripture_title5",
+            "title7",
+            "p12"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t073",
+          "sourceId": "zephaniah3",
+          "kind": "scripture",
+          "label": "스바냐 3:14~20 · 기뻐하시는 주님",
+          "path": "/study/scriptures/ot/zeph/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p14",
+          "endAnchor": "p20",
+          "units": [
+            "zephaniah3#p14",
+            "zephaniah3#p15",
+            "zephaniah3#p16",
+            "zephaniah3#p17",
+            "zephaniah3#p18",
+            "zephaniah3#p19",
+            "zephaniah3#p20",
+            "zephaniah3#note3_p1"
+          ],
+          "sourceIds": [
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "note3_p1"
+          ],
+          "selectedIds": [
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "noteLinks": [
+            {
+              "note": "note3_p1",
+              "owner": "p20"
+            }
+          ]
+        },
+        {
+          "id": "w49-t074",
+          "sourceId": "3ne17",
+          "kind": "scripture",
+          "label": "제3니파이 17장",
+          "path": "/study/scriptures/bofm/3-ne/17",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p25",
+          "units": [
+            "3ne17#title_number1",
+            "3ne17#study_summary1",
+            "3ne17#p1",
+            "3ne17#p2",
+            "3ne17#p3",
+            "3ne17#p4",
+            "3ne17#p5",
+            "3ne17#p6",
+            "3ne17#p7",
+            "3ne17#p8",
+            "3ne17#p9",
+            "3ne17#p10",
+            "3ne17#p11",
+            "3ne17#p12",
+            "3ne17#p13",
+            "3ne17#p14",
+            "3ne17#p15",
+            "3ne17#p16",
+            "3ne17#p17",
+            "3ne17#p18",
+            "3ne17#p19",
+            "3ne17#p20",
+            "3ne17#p21",
+            "3ne17#p22",
+            "3ne17#p23",
+            "3ne17#p24",
+            "3ne17#p25",
+            "3ne17#note1a_p1",
+            "3ne17#note2a_p1",
+            "3ne17#note3a_p1",
+            "3ne17#note3b_p1",
+            "3ne17#note3c_p1",
+            "3ne17#note4a_p1",
+            "3ne17#note4b_p1",
+            "3ne17#note4c_p1",
+            "3ne17#note6a_p1",
+            "3ne17#note8a_p1",
+            "3ne17#note8b_p1",
+            "3ne17#note9a_p1",
+            "3ne17#note10a_p1",
+            "3ne17#note11a_p1",
+            "3ne17#note13a_p1",
+            "3ne17#note14a_p1",
+            "3ne17#note16a_p1",
+            "3ne17#note17a_p1",
+            "3ne17#note18a_p1",
+            "3ne17#note21a_p1",
+            "3ne17#note21b_p1",
+            "3ne17#note24a_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "study_summary1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "note1a_p1",
+            "note2a_p1",
+            "note3a_p1",
+            "note3b_p1",
+            "note3c_p1",
+            "note4a_p1",
+            "note4b_p1",
+            "note4c_p1",
+            "note6a_p1",
+            "note8a_p1",
+            "note8b_p1",
+            "note9a_p1",
+            "note10a_p1",
+            "note11a_p1",
+            "note13a_p1",
+            "note14a_p1",
+            "note16a_p1",
+            "note17a_p1",
+            "note18a_p1",
+            "note21a_p1",
+            "note21b_p1",
+            "note24a_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "study_summary1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1a_p1",
+              "owner": "p1"
+            },
+            {
+              "note": "note2a_p1",
+              "owner": "p2"
+            },
+            {
+              "note": "note3a_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note3b_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note3c_p1",
+              "owner": "p3"
+            },
+            {
+              "note": "note4a_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note4b_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note4c_p1",
+              "owner": "p4"
+            },
+            {
+              "note": "note6a_p1",
+              "owner": "p6"
+            },
+            {
+              "note": "note8a_p1",
+              "owner": "p8"
+            },
+            {
+              "note": "note8b_p1",
+              "owner": "p8"
+            },
+            {
+              "note": "note9a_p1",
+              "owner": "p9"
+            },
+            {
+              "note": "note10a_p1",
+              "owner": "p10"
+            },
+            {
+              "note": "note11a_p1",
+              "owner": "p11"
+            },
+            {
+              "note": "note13a_p1",
+              "owner": "p13"
+            },
+            {
+              "note": "note14a_p1",
+              "owner": "p14"
+            },
+            {
+              "note": "note16a_p1",
+              "owner": "p16"
+            },
+            {
+              "note": "note17a_p1",
+              "owner": "p17"
+            },
+            {
+              "note": "note18a_p1",
+              "owner": "p18"
+            },
+            {
+              "note": "note21a_p1",
+              "owner": "p21"
+            },
+            {
+              "note": "note21b_p1",
+              "owner": "p21"
+            },
+            {
+              "note": "note24a_p1",
+              "owner": "p24"
+            }
+          ]
+        },
+        {
+          "id": "w49-t075",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "교재 · 추가 자료와 경전 도움말",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure4_p1",
+          "endAnchor": "p_d4H1k",
+          "units": [
+            "manual#figure4_p1",
+            "manual#p_wBV5i",
+            "manual#p_iCalk",
+            "manual#p_icbSh",
+            "manual#p_xWQOT",
+            "manual#p_d4H1k"
+          ],
+          "sourceIds": [
+            "figure4_p1",
+            "p_wBV5i",
+            "p_iCalk",
+            "p_icbSh",
+            "p_xWQOT",
+            "p_d4H1k"
+          ],
+          "selectedIds": [
+            "figure4_p1",
+            "p_wBV5i",
+            "p_iCalk",
+            "p_icbSh",
+            "p_xWQOT",
+            "p_d4H1k"
+          ],
+          "noteLinks": [],
+          "relatedTaskIds": [
+            "w49-t014",
+            "w49-t023",
+            "w49-t076"
+          ]
+        },
+        {
+          "id": "w49-t076",
+          "sourceId": "helps",
+          "kind": "reading",
+          "label": "경전 도움말 · 스바냐의 배경과 하늘의 별 숭배",
+          "path": "/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_x9JKJ",
+          "endAnchor": "p_ffg9y",
+          "units": [
+            "helps#p_x9JKJ",
+            "helps#p_kkVOd",
+            "helps#p_eKWxY",
+            "helps#p_nmEhC",
+            "helps#p_beRm1",
+            "helps#p_ffg9y",
+            "helps#p_vPsTN",
+            "helps#p_tKWDU",
+            "helps#p_ijtZh",
+            "helps#p_x2yaL",
+            "helps#p_uMrgw"
+          ],
+          "sourceIds": [
+            "p_x9JKJ",
+            "p_kkVOd",
+            "p_eKWxY",
+            "p_nmEhC",
+            "p_beRm1",
+            "p_ffg9y",
+            "p_vPsTN",
+            "p_tKWDU",
+            "p_ijtZh",
+            "p_x2yaL",
+            "p_uMrgw"
+          ],
+          "selectedIds": [
+            "p_x9JKJ",
+            "p_kkVOd",
+            "p_eKWxY",
+            "p_nmEhC",
+            "p_beRm1",
+            "p_ffg9y"
+          ],
+          "noteLinks": [
+            {
+              "note": "p_vPsTN",
+              "owner": "p_kkVOd"
+            },
+            {
+              "note": "p_tKWDU",
+              "owner": "p_kkVOd"
+            },
+            {
+              "note": "p_ijtZh",
+              "owner": "p_eKWxY"
+            },
+            {
+              "note": "p_x2yaL",
+              "owner": "p_ffg9y"
+            },
+            {
+              "note": "p_uMrgw",
+              "owner": "p_ffg9y"
+            }
+          ],
+          "relatedTaskIds": [
+            "w49-t067"
+          ]
+        },
+        {
+          "id": "w49-t077",
+          "sourceId": "zephaniah1",
+          "kind": "scripture",
+          "label": "스바냐 1장 · 주님의 날",
+          "path": "/study/scriptures/ot/zeph/1",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title1",
+          "endAnchor": "p18",
+          "units": [
+            "zephaniah1#title1",
+            "zephaniah1#title_number1",
+            "zephaniah1#p1",
+            "zephaniah1#title2",
+            "zephaniah1#p2",
+            "zephaniah1#p3",
+            "zephaniah1#p7",
+            "zephaniah1#p8",
+            "zephaniah1#p9",
+            "zephaniah1#p10",
+            "zephaniah1#p11",
+            "zephaniah1#p13",
+            "zephaniah1#p14",
+            "zephaniah1#p15",
+            "zephaniah1#p16",
+            "zephaniah1#p17",
+            "zephaniah1#p18",
+            "zephaniah1#note1_p1"
+          ],
+          "sourceIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "note1_p1"
+          ],
+          "selectedIds": [
+            "title1",
+            "title_number1",
+            "p1",
+            "title2",
+            "p2",
+            "p3",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p11"
+            }
+          ]
+        },
+        {
+          "id": "w49-t078",
+          "sourceId": "zephaniah2",
+          "kind": "scripture",
+          "label": "스바냐 2장 · 여러 나라에 대한 경고",
+          "path": "/study/scriptures/ot/zeph/2",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "p14",
+          "units": [
+            "zephaniah2#title_number1",
+            "zephaniah2#title1",
+            "zephaniah2#title2",
+            "zephaniah2#p4",
+            "zephaniah2#p5",
+            "zephaniah2#p6",
+            "zephaniah2#p7",
+            "zephaniah2#p9",
+            "zephaniah2#p11",
+            "zephaniah2#p12",
+            "zephaniah2#p13",
+            "zephaniah2#p14"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "title2",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p9",
+            "p11",
+            "p12",
+            "p13",
+            "p14"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "title2",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p9",
+            "p11",
+            "p12",
+            "p13",
+            "p14"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t079",
+          "sourceId": "zephaniah3",
+          "kind": "scripture",
+          "label": "스바냐 3장 · 심판과 회복의 나머지 범위",
+          "path": "/study/scriptures/ot/zeph/3",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "title_number1",
+          "endAnchor": "title2",
+          "units": [
+            "zephaniah3#title_number1",
+            "zephaniah3#title1",
+            "zephaniah3#p5",
+            "zephaniah3#p6",
+            "zephaniah3#p7",
+            "zephaniah3#p8",
+            "zephaniah3#p9",
+            "zephaniah3#p10",
+            "zephaniah3#p11",
+            "zephaniah3#title2",
+            "zephaniah3#note1_p1",
+            "zephaniah3#note2_p1"
+          ],
+          "sourceIds": [
+            "title_number1",
+            "title1",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "title2",
+            "note1_p1",
+            "note2_p1"
+          ],
+          "selectedIds": [
+            "title_number1",
+            "title1",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "title2"
+          ],
+          "noteLinks": [
+            {
+              "note": "note1_p1",
+              "owner": "p7"
+            },
+            {
+              "note": "note2_p1",
+              "owner": "p8"
+            }
+          ]
+        }
+      ],
+      "familyTasks": [
+        {
+          "id": "w49-t116",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 구주와 함께 기뻐하기",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "scripture_title10",
+          "endAnchor": "figure6_p1",
+          "units": [
+            "manual#scripture_title10",
+            "manual#title13",
+            "manual#p18",
+            "manual#figure6_p1"
+          ],
+          "sourceIds": [
+            "scripture_title10",
+            "title13",
+            "p18",
+            "figure6_p1"
+          ],
+          "selectedIds": [
+            "scripture_title10",
+            "title13",
+            "p18",
+            "figure6_p1"
+          ],
+          "noteLinks": [],
+          "readingNote": "스바냐 3:14~20은 같은 날 기본 과정의 연결된 항목에서 읽을 수 있어요.",
+          "relatedTaskIds": [
+            "w49-t073"
+          ]
+        },
+        {
+          "id": "w49-t117",
+          "sourceId": "children",
+          "kind": "reading",
+          "label": "어린이용 자료 · 사람들을 예수님께 더 가까이",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_l7gY4",
+          "endAnchor": "p_j1CyP",
+          "units": [
+            "children#p_l7gY4",
+            "children#p_xG3TQ",
+            "children#p_j1CyP"
+          ],
+          "sourceIds": [
+            "p_l7gY4",
+            "p_xG3TQ",
+            "p_j1CyP"
+          ],
+          "selectedIds": [
+            "p_l7gY4",
+            "p_xG3TQ",
+            "p_j1CyP"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t118",
+          "sourceId": "bring-others-closer",
+          "kind": "reading",
+          "label": "어떻게 하면 사람들을 예수 그리스도께 더 가까이 나아가게 할 수 있을까요?",
+          "path": "/study/friend/2022/10/how-can-i-bring-others-closer-to-jesus-christ",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "series_title1",
+          "endAnchor": "figure1_p1",
+          "units": [
+            "bring-others-closer#series_title1",
+            "bring-others-closer#title1",
+            "bring-others-closer#p1",
+            "bring-others-closer#p2",
+            "bring-others-closer#p3",
+            "bring-others-closer#p4",
+            "bring-others-closer#p5",
+            "bring-others-closer#p6",
+            "bring-others-closer#p7",
+            "bring-others-closer#figure1_p1"
+          ],
+          "sourceIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "figure1_p1"
+          ],
+          "selectedIds": [
+            "series_title1",
+            "title1",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "figure1_p1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t119",
+          "sourceId": "children",
+          "kind": "video",
+          "label": "영상 · 예수 그리스도를 따름",
+          "path": "/study/manual/games-stories-activities/2026/november/49-micah-nahum-habakkuk-zephaniah",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "p_skUIO",
+          "endAnchor": "p_skUIO",
+          "units": [
+            "children#p_skUIO"
+          ],
+          "sourceIds": [
+            "p_skUIO"
+          ],
+          "selectedIds": [
+            "p_skUIO"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t120",
+          "sourceId": "manual",
+          "kind": "manual",
+          "label": "가족 교재 · 예수님과 어린이 그림",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure7_figure1_p1",
+          "endAnchor": "figure7_figure1_p1",
+          "units": [
+            "manual#figure7_figure1_p1"
+          ],
+          "sourceIds": [
+            "figure7_figure1_p1"
+          ],
+          "selectedIds": [
+            "figure7_figure1_p1"
+          ],
+          "noteLinks": []
+        },
+        {
+          "id": "w49-t121",
+          "sourceId": "manual",
+          "kind": "activity",
+          "label": "활동지 · 너희는 여호와를 찾으라",
+          "path": "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49",
+          "sourceLang": "kor",
+          "sourceLanguageLocked": true,
+          "anchor": "figure7_img2",
+          "endAnchor": "figure7_img2",
+          "units": [
+            "manual#figure7_img2"
+          ],
+          "sourceIds": [
+            "figure7_img2"
+          ],
+          "selectedIds": [
+            "figure7_img2"
+          ],
+          "noteLinks": []
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "shortTitle": "휴식과 밀린 분량 읽기",
+      "shortTitleEn": "Rest and catch up",
+      "question": "",
+      "familyTitle": "휴식과 밀린 분량 읽기",
+      "familyTitleEn": "Rest and catch up",
+      "familyQuestion": "",
+      "familyActivity": "",
+      "adultTasks": [],
+      "familyTasks": [],
+      "restDay": true
+    }
+  ]
+}
