@@ -13,7 +13,8 @@
       "codex/study-learning-points": false,
       "claude/reconnect-neon-url": false,
       "claude/security-updates": false,
-      "codex/sunday-study-routing": false
+      "codex/sunday-study-routing": false,
+      "codex/week-49-study-distribution": false
     }
   },
   "framework": "nextjs",

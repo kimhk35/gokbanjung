@@ -25,6 +25,7 @@ import {
 import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { canManageRecords } from "@/lib/access";
+import { UI_LANGS } from "@/lib/i18n";
 import type { StudyPointTotals } from "@/lib/study-points";
 import {
   getStudyPlan,
@@ -548,6 +549,7 @@ function Reader({
         <select
           ref={daySelect}
           id="study-day"
+          className="study-day-select"
           data-study-guide="day"
           value={selectedDay}
           disabled={busy}
@@ -589,6 +591,18 @@ function Reader({
               );
             },
           )}
+        </select>
+        <select
+          className="study-language-select"
+          aria-label={t("표시 언어", "Display language")}
+          value={uiLang}
+          onChange={(e) => setLang(e.target.value as typeof uiLang)}
+        >
+          {UI_LANGS.map(({ id, label }) => (
+            <option key={id} value={id}>
+              {label}
+            </option>
+          ))}
         </select>
         <span className="study-focus-title study-mobile-control">
           <span>{materialLabel}</span>
@@ -805,47 +819,6 @@ function Reader({
             >
               {t("인쇄본 {pages}쪽 읽기 (PDF) ↗", "Read pages {pages} in the print edition (PDF) ↗", { pages: edition.printEdition.pages })}
             </a>
-          )}
-          {positionReady && (edition.readingNote || related.length > 0) && (
-            <details key={task.id} className="study-related-reading">
-              <summary>{t("연결해서 읽기", "Read in context")}</summary>
-              <div>
-                {edition.readingNote && <p>{edition.readingNote}</p>}
-                {related.length > 0 && (
-                  <ul>
-                    {related.map((item) => (
-                      <li key={item.task.id}>
-                        <Link
-                          href={item.href}
-                          onNavigate={() => {
-                            // Preserve Next's history state and let Link push
-                            // normally. Back must restore this material, not
-                            // the linked task's newer same-day saved cursor.
-                            window.history.replaceState(
-                              window.history.state,
-                              "",
-                              studyReaderReturnHref({
-                                week,
-                                day: selectedDay,
-                                track,
-                                task,
-                                boundary,
-                              }),
-                            );
-                          }}
-                        >
-                          {t("{day}일차", "Day {day}", { day: item.day })} ·{" "}
-                          {item.track === "adult"
-                            ? t("기본", "Basic")
-                            : t("어린이·가족", "Children · family")}{" "}
-                          · {studySourceEdition(item.task, uiLang).label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </details>
           )}
           {positionReady ? (
             <StudySourceFrame
@@ -1109,25 +1082,50 @@ function Reader({
         onOpenChange={setMaterialsOpen}
         onCloseAutoFocus={returnToReader}
       >
-        <label className="field">
-          {t("표시 언어", "Display language")}
-          <select
-            aria-label={t("표시 언어", "Display language")}
-            value={uiLang}
-            onChange={(e) => setLang(e.target.value as typeof uiLang)}
-          >
-            <option value="ko">한국어</option>
-            <option value="en">English</option>
-            <option value="es">Español</option>
-            <option value="fil">Filipino</option>
-          </select>
-        </label>
         <p>
           {t(
             "파란 선은 현재 자료의 읽을 범위입니다. 경전과 연결 말씀은 각각의 원문 전체 또는 지정 범위로 이어집니다.",
             "Blue lines mark the current material’s range. Scriptures and linked messages open their complete text or assigned portion.",
           )}
         </p>
+        {positionReady && (edition.readingNote || related.length > 0) && (
+          <section className="study-materials-related">
+            <h3>{t("연결 자료", "Related reading")}</h3>
+            {edition.readingNote && <p>{edition.readingNote}</p>}
+            {related.length > 0 && (
+              <ul>
+                {related.map((item) => (
+                  <li key={item.task.id}>
+                    <Link
+                      href={item.href}
+                      onNavigate={() => {
+                        // Pin the origin so Back restores this specific reading.
+                        window.history.replaceState(
+                          window.history.state,
+                          "",
+                          studyReaderReturnHref({
+                            week,
+                            day: selectedDay,
+                            track,
+                            task,
+                            boundary,
+                          }),
+                        );
+                        setMaterialsOpen(false);
+                      }}
+                    >
+                      {t("{day}일차", "Day {day}", { day: item.day })} ·{" "}
+                      {item.track === "adult"
+                        ? t("기본", "Basic")
+                        : t("어린이·가족", "Children · family")}{" "}
+                      · {studySourceEdition(item.task, uiLang).label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        )}
         <ol className="study-materials-list">
           {tasks.map((item, i) => {
             const material = studySourceEdition(item, uiLang);

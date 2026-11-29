@@ -3,6 +3,7 @@ import week44 from "@/data/cfm-2026-week-44-english.json";
 import week46 from "@/data/cfm-2026-week-46-english.json";
 import week47 from "@/data/cfm-2026-week-47-english.json";
 import week48 from "@/data/cfm-2026-week-48-english.json";
+import week49 from "@/data/cfm-2026-week-49-english.json";
 
 type OriginalRange = Pick<
   StudyTask,
@@ -26,6 +27,7 @@ const englishEditions: Readonly<Record<string, EnglishStudyEdition>> = {
   ...week46.tasks,
   ...week47.tasks,
   ...week48.tasks,
+  ...week49.tasks,
 };
 
 export function verifiedEnglishSource(

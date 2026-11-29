@@ -55,6 +55,7 @@ test("daily cards describe the allocated day's materials and question, including
     ["2026-11-15", "다니엘 7"],
     ["2026-11-16", "호세아 1"],
     ["2026-11-22", "요엘 3"],
+    ["2026-11-30", "미가 1"],
   ]) {
     const card = autoInsight(date)!;
     const day = getStudyDay(card.week, card.day)!;
@@ -73,7 +74,7 @@ test("daily cards describe the allocated day's materials and question, including
 });
 
 test("unallocated dates keep their own legacy reading and question", () => {
-  for (const date of ["2026-11-08", "2026-11-30"]) {
+  for (const date of ["2026-11-08", "2026-12-07"]) {
     const week = currentWeek(date)!;
     const day = dayIndex(week, date);
     const card = autoInsight(date)!;
@@ -89,12 +90,14 @@ test("unallocated dates keep their own legacy reading and question", () => {
 });
 
 test("the Sunday catch-up card offers earlier readings without setting another assignment", () => {
-  const card = autoInsight("2026-11-29")!;
-  assert.equal(card.week, 48);
-  assert.equal(card.day, 7);
-  assert.equal(card.ko.topic, "");
-  assert.match(card.ko.question, /밀린 분량/);
-  assert.match(card.en.question, /earlier day/);
+  for (const [date, week] of [["2026-11-29", 48], ["2026-12-06", 49]] as const) {
+    const card = autoInsight(date)!;
+    assert.equal(card.week, week);
+    assert.equal(card.day, 7);
+    assert.equal(card.ko.topic, "");
+    assert.match(card.ko.question, /밀린 분량/);
+    assert.match(card.en.question, /earlier day/);
+  }
 });
 
 async function make(role: Actor["role"]): Promise<Actor> {

@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { randomBytes, createHash } from "node:crypto";
 import { NextResponse } from "next/server";
-import { databaseAuthClient } from "./database-auth";
+import { authConfigured, databaseAuthClient } from "./database-auth";
 import { privileged, type DB } from "./db";
 import type { Actor } from "./types";
 import { AppError } from "./errors";
@@ -56,7 +56,11 @@ export async function resolveAuthActor(
 }
 export async function actor(): Promise<Actor> {
   const store = await cookies();
-  if (store.getAll().some((c) => c.name.includes("ggc_auth.session_token"))) {
+  // A browser can carry an account cookie from another local instance.
+  if (
+    authConfigured() &&
+    store.getAll().some((c) => c.name.includes("ggc_auth.session_token"))
+  ) {
     const client = await authClient();
     const {
       data: { user },
