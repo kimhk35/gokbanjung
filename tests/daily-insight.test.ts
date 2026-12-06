@@ -56,6 +56,7 @@ test("daily cards describe the allocated day's materials and question, including
     ["2026-11-16", "호세아 1"],
     ["2026-11-22", "요엘 3"],
     ["2026-11-30", "미가 1"],
+    ["2026-12-07", "학개 1"],
   ]) {
     const card = autoInsight(date)!;
     const day = getStudyDay(card.week, card.day)!;
@@ -74,7 +75,7 @@ test("daily cards describe the allocated day's materials and question, including
 });
 
 test("unallocated dates keep their own legacy reading and question", () => {
-  for (const date of ["2026-11-08", "2026-12-07"]) {
+  for (const date of ["2026-11-08", "2026-12-14"]) {
     const week = currentWeek(date)!;
     const day = dayIndex(week, date);
     const card = autoInsight(date)!;
@@ -90,7 +91,11 @@ test("unallocated dates keep their own legacy reading and question", () => {
 });
 
 test("the Sunday catch-up card offers earlier readings without setting another assignment", () => {
-  for (const [date, week] of [["2026-11-29", 48], ["2026-12-06", 49]] as const) {
+  for (const [date, week] of [
+    ["2026-11-29", 48],
+    ["2026-12-06", 49],
+    ["2026-12-13", 50],
+  ] as const) {
     const card = autoInsight(date)!;
     assert.equal(card.week, week);
     assert.equal(card.day, 7);

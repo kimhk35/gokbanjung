@@ -197,7 +197,7 @@ test("daily entry uses the allocation when ready and the existing lesson otherwi
       );
     }
   }
-  for (const week of [45, 50]) {
+  for (const week of [45, 51]) {
     assert.equal(getStudyDay(week, 7), undefined);
     assert.equal(dailyStudyHref(week, 7), `/week/${week}/day/7?view=notes`);
   }
@@ -218,7 +218,7 @@ test("a scheduled rest Sunday opens catch-up instead of the unallocated lesson",
     );
   }
   assert.equal(isStudyRestDay(47, 7), false);
-  assert.equal(isStudyRestDay(50, 7), false);
+  assert.equal(isStudyRestDay(51, 7), false);
 });
 
 test("partly allocated weeks resolve by day number and fall back for missing or empty days", () => {
