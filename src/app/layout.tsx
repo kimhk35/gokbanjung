@@ -7,6 +7,8 @@ import "./study-reader.css";
 import "./visuals.css";
 import "./effects.css";
 import "./scene.css";
+import "./menu.css";
+import "./depth.css";
 import { Provider } from "@/components/provider";
 import { Shell } from "@/components/shell";
 export const viewport: Viewport = {

@@ -1,0 +1,475 @@
+/* Depth for page content: keys that press, panels with an edge, week cards that
+   look like books and medal-like portraits. Uses the tokens from menu.css. */
+
+/* 1. Bigger, thicker top menu whose icon floats above the slab */
+html .desktop-nav a {
+  min-height: 84px;
+  transform-style: preserve-3d;
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 5px 0 var(--edge),
+    0 10px 0 color-mix(in srgb, var(--edge), #000 14%),
+    0 20px 26px var(--cast);
+}
+html .desktop-nav a:hover,
+html[data-effects="on"] .desktop-nav a[data-tilt]:not(:active) {
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 7px 0 var(--edge),
+    0 14px 0 color-mix(in srgb, var(--edge), #000 14%),
+    0 32px 36px var(--cast);
+}
+html .desktop-nav a[aria-current="page"],
+html[data-effects="on"] .desktop-nav a[data-tilt][aria-current="page"] {
+  transform: translateY(7px);
+  box-shadow:
+    inset 0 4px 9px #0000004d,
+    0 3px 0 var(--navy-edge),
+    0 7px 12px var(--cast);
+}
+html .desktop-nav a:active {
+  transform: translateY(10px);
+  box-shadow: inset 0 3px 7px #00000033;
+}
+html .desktop-nav a .nav-symbol {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  transform: translateZ(34px);
+  transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.6, 1);
+}
+html .desktop-nav a:hover .nav-symbol {
+  transform: translateZ(34px) translateY(-5px) rotate(-6deg) scale(1.08);
+}
+html .desktop-nav a .nav-copy {
+  transform: translateZ(18px);
+}
+.desktop-nav {
+  gap: 22px 16px;
+  padding-bottom: 12px;
+}
+
+/* 2. Keys: buttons, tabs, chips, calendar days, week blocks */
+html
+  main
+  :is(
+    .button:not(.primary),
+    .share-tabs a,
+    .chip,
+    .ward-nav-button,
+    .study-view-tabs button,
+    .chip-row button,
+    .weekly-feature > a,
+    .days a,
+    .day-row,
+    .month-cell:not(.blank)
+  ) {
+  border: 1px solid var(--edge);
+  background: linear-gradient(180deg, var(--surface), var(--soft));
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 5px 0 var(--edge),
+    0 10px 15px var(--cast);
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+html[data-theme="dark"]
+  main
+  :is(
+    .button:not(.primary),
+    .share-tabs a,
+    .chip,
+    .ward-nav-button,
+    .study-view-tabs button,
+    .weekly-feature > a,
+    .days a,
+    .day-row,
+    .month-cell:not(.blank)
+  ) {
+  background: linear-gradient(180deg, #2b4a47, var(--soft));
+  border-color: var(--line);
+}
+html main .button.primary {
+  box-shadow:
+    inset 0 2px 0 #ffffff66,
+    0 6px 0 var(--navy-edge),
+    0 14px 20px var(--cast);
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+html main .hero .button.primary {
+  box-shadow:
+    inset 0 2px 0 #ffffffb3,
+    0 6px 0 #a8721f,
+    0 16px 26px #00000080;
+}
+/* Selected keys stay pressed in (also over the dark key colour) */
+html[data-theme]
+  main
+  :is(
+    .share-tabs a[aria-current="page"],
+    .chip[aria-pressed="true"],
+    .study-view-tabs button.active,
+    .month-cell[aria-pressed="true"]
+  ),
+html[data-theme] main .days a.done {
+  color: var(--on-navy);
+  border-color: var(--navy-edge);
+  background: var(--navy);
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 3px 7px #00000047,
+    0 2px 0 var(--navy-edge);
+}
+html main .month-cell[aria-current="date"] {
+  border: 2px solid var(--gold);
+}
+html main .segmented {
+  overflow: visible;
+  box-shadow:
+    0 5px 0 var(--edge),
+    0 10px 15px var(--cast);
+}
+html main .segmented button[aria-pressed="true"] {
+  box-shadow: inset 0 3px 7px #00000047;
+}
+html main .days a.done :is(span, strong) {
+  color: inherit;
+}
+html
+  main
+  :is(
+    .button,
+    .share-tabs a,
+    .chip,
+    .ward-nav-button,
+    .study-view-tabs button,
+    .weekly-feature > a,
+    .days a,
+    .day-row,
+    .month-cell:not(.blank)
+  ):active {
+  transform: translateY(5px);
+  box-shadow: inset 0 3px 6px #0000002e;
+}
+@media (hover: hover) {
+  html
+    main
+    :is(
+      .days a,
+      .day-row,
+      .month-cell:not(.blank),
+      .weekly-feature > a
+    ):hover:not(:active) {
+    transform: translateY(-3px);
+    box-shadow:
+      inset 0 2px 0 var(--lip),
+      0 8px 0 var(--edge),
+      0 18px 22px var(--cast);
+  }
+}
+html main .days a,
+html main .day-row {
+  border-radius: 16px;
+}
+html main .days {
+  gap: 10px;
+  padding-bottom: 10px;
+}
+html main .stack:has(> .day-row) {
+  display: grid;
+  gap: 15px;
+}
+html main .stack > .day-row {
+  margin: 0;
+}
+.day-row > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(160deg, #22807b, #0f625f 60%);
+  box-shadow:
+    inset 0 1.5px 0 #ffffff80,
+    0 4px 0 #0b4a48,
+    0 8px 12px var(--cast);
+}
+.day-row:nth-child(7n) > span {
+  background: linear-gradient(160deg, #96611c, #7a490a 60%);
+  box-shadow:
+    inset 0 1.5px 0 #ffffff80,
+    0 4px 0 #5e3805,
+    0 8px 12px var(--cast);
+}
+html main .month-grid {
+  row-gap: 13px;
+}
+
+/* 3. Panels: a sheet lying on a thick board */
+html
+  main
+  :is(
+    .page-title,
+    .weekly-feature,
+    .panel,
+    .rhythm,
+    .home-card,
+    .week-question,
+    .source-card,
+    .year-map,
+    .study-browser,
+    .day-path,
+    .people-map,
+    .story-line,
+    .aid-principles > article,
+    .daily-insight
+  ) {
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 6px 0 var(--edge),
+    0 22px 34px var(--cast);
+}
+html main .hero {
+  box-shadow:
+    inset 0 2px 0 #ffffff40,
+    0 9px 0 #050b26,
+    0 34px 48px #10183f59;
+}
+html main .source-card {
+  border-radius: 18px;
+}
+html main :is(input, select, textarea) {
+  box-shadow: inset 0 3px 6px var(--cast);
+}
+
+/* 4. "Small discoveries" cards with a glossy icon */
+html main .feature-card,
+html[data-effects="on"] main .feature-card[data-tilt] {
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 5px 0 var(--edge),
+    0 10px 0 color-mix(in srgb, var(--edge), #000 14%),
+    0 26px 34px var(--cast);
+}
+.feature-card:nth-child(1) {
+  --tile: #17918c;
+  --tile-edge: #0b5451;
+}
+.feature-card:nth-child(2) {
+  --tile: #d98a1f;
+  --tile-edge: #8f560b;
+}
+.feature-card:nth-child(3) {
+  --tile: #d2653f;
+  --tile-edge: #873719;
+}
+.feature-card:nth-child(4) {
+  --tile: #8562b5;
+  --tile-edge: #523579;
+}
+html main .feature-card > div:first-child > svg {
+  box-sizing: border-box;
+  width: 52px;
+  height: 52px;
+  padding: 13px;
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--tile), #fff 30%),
+    var(--tile) 55%
+  );
+  box-shadow:
+    inset 0 2px 0 #ffffff80,
+    inset 0 -3px 6px #00000026,
+    0 5px 0 var(--tile-edge),
+    0 12px 16px var(--cast);
+}
+
+/* 5. Week cards are books: spine on the left, page edges underneath */
+html main .week-grid {
+  gap: 30px 24px;
+}
+.week-card {
+  --cover: #12706d;
+}
+.week-card:nth-child(4n + 2) {
+  --cover: #a8671a;
+}
+.week-card:nth-child(4n + 3) {
+  --cover: #3f68ad;
+}
+.week-card:nth-child(4n) {
+  --cover: #74529f;
+}
+html main .week-card {
+  border: 1px solid var(--edge);
+  border-left: 13px solid var(--cover);
+  border-radius: 7px 14px 14px 7px;
+  box-shadow:
+    inset 5px 0 7px -3px #00000040,
+    0 2px 0 #fffdf6,
+    0 3px 0 #cdbfa5,
+    0 5px 0 #fffdf6,
+    0 6px 0 #cdbfa5,
+    0 8px 0 #fffdf6,
+    0 12px 0 var(--cover),
+    0 26px 30px var(--cast);
+}
+html main .week-card:hover,
+html[data-effects="on"] main .week-card[data-tilt] {
+  box-shadow:
+    inset 5px 0 7px -3px #00000040,
+    0 2px 0 #fffdf6,
+    0 3px 0 #cdbfa5,
+    0 5px 0 #fffdf6,
+    0 6px 0 #cdbfa5,
+    0 8px 0 #fffdf6,
+    0 12px 0 var(--cover),
+    0 40px 40px var(--cast);
+}
+html main .week-card.current {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* 6. Study guide pictures: medals, raised story steps, year-map keys */
+html main :is(.person > span, .day-path a > span, .story-line a > span) {
+  background: radial-gradient(
+    circle at 34% 26%,
+    #fff,
+    var(--surface) 42%,
+    color-mix(in srgb, var(--soft), #000 9%)
+  );
+  box-shadow:
+    inset 0 -4px 7px #0000001f,
+    0 5px 0 var(--edge),
+    0 12px 16px var(--cast);
+}
+html[data-theme="dark"]
+  main
+  :is(.person > span, .day-path a > span, .story-line a > span) {
+  background: radial-gradient(circle at 34% 26%, #5c8b86, #2b4a47 60%);
+}
+
+html main .story-line a > :last-child {
+  border: 1px solid var(--edge);
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 4px 0 var(--edge),
+    0 10px 14px var(--cast);
+}
+html main .year-part > div {
+  gap: 11px 7px;
+}
+html main .year-part a {
+  box-shadow:
+    inset 0 2px 0 #ffffff80,
+    0 4px 0 color-mix(in srgb, var(--part), #000 22%),
+    0 8px 10px var(--cast);
+}
+html main .year-part a:active {
+  transform: translateY(4px);
+  box-shadow: inset 0 2px 5px #00000040;
+}
+html[data-theme="dark"] main .year-part a {
+  box-shadow:
+    inset 0 2px 0 #ffffff2e,
+    0 4px 0 color-mix(in srgb, var(--part), #000 38%);
+}
+
+/* 7. Big headings stand off the page */
+html main .page-title h1 {
+  text-shadow:
+    0 2px 0 var(--edge),
+    0 9px 14px var(--cast);
+}
+html[data-theme="dark"] main .page-title h1 {
+  text-shadow:
+    0 2px 0 #0a1615,
+    0 4px 0 #0a1615,
+    0 10px 16px #00000080;
+}
+
+/* Quiz and admin tabs, notices */
+html main .tabs {
+  gap: 10px;
+  padding: 2px 2px 16px;
+  border-bottom: 0;
+}
+html main .tabs > button {
+  padding: 13px 20px;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--surface), var(--soft));
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 5px 0 var(--edge),
+    0 10px 15px var(--cast);
+}
+html
+  main
+  .tabs
+  > button:is([data-state="active"], [aria-pressed="true"], .active) {
+  color: var(--on-navy);
+  border-color: var(--navy-edge);
+  background: var(--navy);
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 3px 7px #00000047,
+    0 2px 0 var(--navy-edge);
+}
+html main .notice {
+  border-radius: 6px 14px 14px 6px;
+  box-shadow:
+    inset 0 2px 0 var(--lip),
+    0 5px 0 var(--edge),
+    0 14px 20px var(--cast);
+}
+
+/* Room for the edges, and spots where an edge does not belong */
+html main .home > .button-row:not(:last-child) {
+  margin-bottom: 18px;
+}
+html main .home-community {
+  margin-top: 30px;
+}
+html main .chip-row {
+  padding-bottom: 14px;
+}
+html main .month-grid {
+  padding-bottom: 18px;
+}
+html main .search input {
+  box-shadow: none;
+}
+html main .segmented button:first-child {
+  border-radius: 11px 0 0 11px;
+}
+html main .segmented button:last-child {
+  border-radius: 0 11px 11px 0;
+}
+html main .week-card.current,
+html[data-effects="on"] main .week-card.current {
+  border: 1px solid var(--edge);
+  border-left: 13px solid var(--cover);
+  background: var(--surface);
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html main *,
+  html .desktop-nav a .nav-symbol {
+    transition: none;
+  }
+}
+
+html[data-theme="dark"] .aid-new {
+  color: var(--on-navy);
+}
