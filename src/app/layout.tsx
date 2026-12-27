@@ -19,7 +19,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "곡반정와드 복음교리반 전용 학습 사이트",
   description:
-    "2026 구약전서 · 말씀을 읽고, 생각을 나누고, 삶에서 실천하는 곡반정와드 복음교리반 학습 공간",
+    "2027 신약전서 · 말씀을 읽고, 생각을 나누고, 삶에서 실천하는 곡반정와드 복음교리반 학습 공간",
   robots: { index: false, follow: false },
   manifest: "/manifest.webmanifest",
   icons: {

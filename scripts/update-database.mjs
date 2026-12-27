@@ -89,6 +89,7 @@ try {
       "20261019030000_database_file_storage.sql",
       "20261019040000_database_auth.sql",
       "20261122233236_study_learning_points.sql",
+      "20261227090000_new_testament_2027.sql",
     ]) {
       await tx.unsafe(await read(`supabase/migrations/${file}`, "utf8"));
     }
@@ -105,6 +106,10 @@ try {
       to_regclass('public.ggc_auth_session') as sessions`;
     if (Object.values(neon).some(table => !table))
       throw new Error("Database authentication/storage verification failed");
+    const [{ count: weeks }] =
+      await tx`select count(*)::int as count from ggc.weeks where id between 1 and 104`;
+    if (weeks !== 104)
+      throw new Error("2027 week verification failed");
     const [verified] =
       await tx`select to_regclass('ggc.quiz_sets') as quizzes,to_regclass('ggc.account_requests') as accounts,to_regclass('ggc.events') as events,to_regclass('ggc.prompt_reply_reactions') as prompts,to_regclass('ggc.text_note_comments') as notes,to_regclass('ggc.daily_insights') as insights`;
     if (

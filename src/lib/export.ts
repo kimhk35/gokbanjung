@@ -1,3 +1,4 @@
+import { weekLabel } from "./curriculum";
 import type { Lang } from "./types";
 export async function worksheetPdf({
   title,
@@ -43,7 +44,7 @@ export async function worksheetPdf({
       : "Gokbanjeong Ward Gospel Doctrine",
     12,
   );
-  write(`WEEK ${week}`, 10);
+  write(`WEEK ${weekLabel(week)}`, 10);
   y += 3;
   write(title, 19, 10);
   write(reference, 11);

@@ -122,7 +122,7 @@ def inspect(source, out):
                 continue
             text = normalized(e)
             if text:
-                is_note = anchor.startswith("note") or any("notes" in p.attrs.get("class", "") or p.attrs.get("id") in {"notes", "footnotes"} for p in e.parents())
+                is_note = anchor.startswith("note") or any(any("notes" in c and c != "showPrintFootnotes" for c in p.attrs.get("class", "").split()) or p.attrs.get("id") in {"notes", "footnotes"} for p in e.parents())
                 note_group = next((p.attrs["id"] for p in e.parents() if p.attrs.get("id", "").startswith("note")), anchor if is_note else "")
                 verse_match = re.match(r"^(\d+)(?:[-–~](\d+))?\s", text) if "/scriptures/" in source["path"] and "/gs/" not in source["path"] and re.fullmatch(r"p\d+", anchor) else None
                 verse_numbers = list(range(int(verse_match[1]), int(verse_match[2] or verse_match[1])+1)) if verse_match else []

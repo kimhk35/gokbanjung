@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel } from "@/lib/curriculum";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Sprout, Bookmark, Flower2, Download, Check } from "lucide-react";
@@ -141,7 +142,7 @@ export function RewardsPage() {
       <section className="reward-month">
         <div className="section-heading">
           <div>
-            <span className="overline">{month || "2026"}</span>
+            <span className="overline">{month}</span>
             <h2>{t("21일의 배움 정원", "Your 21-day learning garden")}</h2>
           </div>
           <Flower2 size={36} strokeWidth={1.3} />
@@ -216,7 +217,7 @@ export function RewardsPage() {
         <div className="chips">
           {weekly.map((e) => (
             <Link key={e.id} href={`/week/${e.period}`}>
-              <Bookmark size={17} /> {t("{period}주차", "Week {period}", { period: e.period })}
+              <Bookmark size={17} /> {t("{period}주차", "Week {period}", { period: weekLabel(Number(e.period)) })}
             </Link>
           ))}
         </div>

@@ -5,7 +5,7 @@ import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { PageTitle, Empty, WeekPicker } from "./learn";
 import { Translated } from "../community/wall";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekLabel, weekYear, localDate } from "@/lib/curriculum";
 import { canManageRecords } from "@/lib/access";
 import { ProgressDashboard } from "./progress-dashboard";
 import { RecordsGate } from "../account";
@@ -86,7 +86,7 @@ export function JourneyPage() {
           {data.reflections.map((r) => (
             <article key={`${r.week}-${r.day}`}>
               <span className="overline">
-                {t("{week}주차 · {day}일차", "WEEK {week} · DAY {day}", { week: r.week, day: r.day })}
+                {t("{week}주차 · {day}일차", "WEEK {week} · DAY {day}", { week: weekLabel(r.week), day: r.day })}
               </span>
               <h3>{tl(weeks.find((w) => w.number === r.week)?.reference)}</h3>
               <p>
@@ -236,31 +236,40 @@ export function QuestionsPage() {
 }
 export function CalendarPage() {
   const { locale, tl, t, weeks } = useApp();
-  const [month, setMonth] = useState(new Date().getMonth() + 1);
+  const today = localDate();
+  const years = [...new Set(weeks.map((w) => weekYear(w.number)))];
+  const [selected, setSelected] = useState(today.slice(0, 7));
+  const [year, month] = selected.split("-").map(Number);
   return (
     <div className="page">
       <PageTitle
-        eyebrow="2026"
+        eyebrow={String(year)}
         title={t("말씀을 만나는 달력", "Your learning calendar")}
       />
       <label className="field">
         {t("월 선택", "Month")}
         <select
-          value={month}
-          onChange={(e) => setMonth(Number(e.target.value))}
+          value={selected}
+          onChange={(e) => setSelected(e.target.value)}
         >
-          {Array.from({ length: 12 }, (_, i) => (
-            <option key={i} value={i + 1}>
-              {new Date(2026, i, 1).toLocaleDateString(locale, {
-                month: "long",
-              })}
-            </option>
-          ))}
+          {years.flatMap((y) =>
+            Array.from({ length: 12 }, (_, i) => (
+              <option
+                key={`${y}-${i}`}
+                value={`${y}-${String(i + 1).padStart(2, "0")}`}
+              >
+                {new Date(y, i, 1).toLocaleDateString(locale, {
+                  year: "numeric",
+                  month: "long",
+                })}
+              </option>
+            )),
+          )}
         </select>
       </label>
       <div className="calendar-grid">
-        {Array.from({ length: new Date(2026, month, 0).getDate() }, (_, i) => {
-          const date = `2026-${String(month).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`;
+        {Array.from({ length: new Date(year, month, 0).getDate() }, (_, i) => {
+          const date = `${year}-${String(month).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`;
           const w = weeks.find((w) => w.start <= date && w.end >= date);
           const day = w
             ? Math.floor((Date.parse(date) - Date.parse(w.start)) / 86400000) +

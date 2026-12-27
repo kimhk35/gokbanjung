@@ -1,8 +1,30 @@
 import raw from "@/data/curriculum.json";
 import { churchLangCode, translate, type UiLang } from "./i18n";
+import { findBook } from "./scriptures";
 import type { Week, Lang, Localized } from "./types";
 export const curriculum: Week[] = raw as Week[];
+// The class keeps one course id, so members, teachers and records carry over.
 export const COURSE = "old-testament-2026";
+// Week numbers never restart: every stored record is keyed by this number alone.
+// 1–52 are the 2026 Old Testament weeks, 53–104 the 2027 New Testament weeks.
+export const WEEKS_PER_YEAR = 52;
+export const LAST_WEEK = Math.max(...curriculum.map((w) => w.number));
+export const weekYear = (week: number) =>
+  2026 + Math.floor((week - 1) / WEEKS_PER_YEAR);
+/** The week's number inside its own manual (53 → 1). */
+export const weekNo = (week: number) => ((week - 1) % WEEKS_PER_YEAR) + 1;
+/** For lists that can mix years, where the bare number would be ambiguous. */
+export const weekLabel = (week: number) => `${weekYear(week)} · ${weekNo(week)}`;
+/** Newest manual first; weeks stay in calendar order inside each year. */
+export const newestYearFirst = <T extends { number: number }>(weeks: T[]) =>
+  [...weeks].sort(
+    (a, b) => weekYear(b.number) - weekYear(a.number) || a.number - b.number,
+  );
+/** Adds weeks the database does not have yet, so a new year never blanks home. */
+export const withUpcomingWeeks = (stored: Week[]) => {
+  const last = Math.max(0, ...stored.map((w) => w.number));
+  return last ? [...stored, ...curriculum.filter((w) => w.number > last)] : curriculum;
+};
 export const fields: Localized[] = [
   { ko: "가장 마음에 남은 구절", en: "A scripture that stayed with me" },
   { ko: "그 이유", en: "Why it mattered" },
@@ -54,9 +76,14 @@ export function referenceChapters(w: Week) {
   for (const piece of w.reference.en.split(";")) {
     const m = piece
       .trim()
-      .match(/^((?:[123] )?[A-Za-z ]+?)?\s*(\d+)(?:[–~-](\d+))?$/);
+      .match(/^((?:[123] )?[A-Za-z —]+?)?\s*(\d+)(?:[–~-](\d+))?$/);
     if (!m) {
-      out.push(piece.trim());
+      // 2027 lists short letters by name only ("Galatians"): read every chapter.
+      const whole =
+        w.number > WEEKS_PER_YEAR ? findBook(piece.trim()) : undefined;
+      if (whole)
+        for (let n = 1; n <= whole.chapters; n++) out.push(whole.en + " " + n);
+      else out.push(piece.trim());
       continue;
     }
     if (m[1]) book = m[1].trim();
@@ -120,7 +147,7 @@ export function reading(w: Week, day: number, lang: UiLang) {
       lang === "en"
         ? c
         : c.replace(/^(.+?)( \d+)?$/, (_, book: string, num?: string) => {
-            const ko = bookNames[book] || book;
+            const ko = bookNames[book] || findBook(book)?.ko || book;
             // Korean adds 장/편; es/fil use the dictionary's book name + number.
             if (lang === "ko")
               return ko + (num ? num + (book === "Psalms" ? "편" : "장") : "");

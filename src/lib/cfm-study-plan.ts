@@ -5,6 +5,7 @@ import week47 from "@/data/cfm-2026-week-47.json";
 import week48 from "@/data/cfm-2026-week-48.json";
 import week49 from "@/data/cfm-2026-week-49.json";
 import week50 from "@/data/cfm-2026-week-50.json";
+import week53 from "@/data/cfm-2027-week-01.json";
 import type { UiLang } from "./i18n";
 import { churchLangCode } from "./i18n";
 import { verifiedEnglishSource } from "./study-source-editions";
@@ -57,6 +58,7 @@ const plans: Readonly<Record<number, StudyPlan>> = {
   48: week48,
   49: week49,
   50: week50,
+  53: week53,
 };
 export const getStudyPlan = (week: number): StudyPlan | undefined =>
   plans[week];
@@ -201,7 +203,8 @@ export function studySourceUrl(
   task: StudyTask,
   uiLang: UiLang,
   end = false,
-  week = Number(task.path.match(/old-testament-2026\/(\d+)$/)?.[1]) ||
+  week = Number(task.id.match(/^w(\d+)-/)?.[1]) ||
+    Number(task.path.match(/old-testament-2026\/(\d+)$/)?.[1]) ||
     cfmPlan.week,
 ) {
   const lang = studySourceLanguage(task, uiLang);

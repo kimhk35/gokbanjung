@@ -5,11 +5,12 @@ import {
   useEffect,
   useState,
   useCallback,
+  useMemo,
   type ReactNode,
 } from "react";
 import { api, RequestError } from "@/lib/client";
 import type { Lang, Actor, Week, Localized } from "@/lib/types";
-import { curriculum } from "@/lib/curriculum";
+import { withUpcomingWeeks } from "@/lib/curriculum";
 import { initialLang } from "@/lib/lang";
 import {
   baseLang,
@@ -301,6 +302,10 @@ export function Provider({ children }: { children: ReactNode }) {
     },
     [t],
   );
+  const weeks = useMemo(
+    () => withUpcomingWeeks(boot?.weeks.map((w) => w.data) || []),
+    [boot],
+  );
   const reload = useCallback(async () => {
     await api("session", {});
     setBoot(await api<Boot>("bootstrap"));
@@ -339,7 +344,7 @@ export function Provider({ children }: { children: ReactNode }) {
         tl: (text: Localized | null | undefined) =>
           text ? t(text.ko, text.en) : "",
         boot,
-        weeks: boot?.weeks.map((w) => w.data) || curriculum,
+        weeks,
         reload,
         message,
         notify,

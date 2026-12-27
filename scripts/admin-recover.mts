@@ -39,7 +39,7 @@ try {
     adminOverview(wrap(tx)),
   )) as Awaited<ReturnType<typeof adminOverview>>;
   console.log("\n[점검 결과] 아직 아무것도 바꾸지 않았습니다.");
-  console.log(`  주차 ${now.weeks}개 (52가 정상) / 사람 기록 ${now.people}개 / 교사 ${now.teachers}명`);
+  console.log(`  주차 ${now.weeks}개 (52 또는 104가 정상) / 사람 기록 ${now.people}개 / 교사 ${now.teachers}명`);
   console.log(`  로그인 계정 ${now.logins}개 / 가장 최근에 생긴 방문자 기록: ${now.last_visit || "없음"}`);
   console.log(`  관리자 ${now.admins.length}명`);
   now.admins.forEach((a, i) =>
@@ -47,8 +47,8 @@ try {
       `  ${i + 1}. ${a.nickname || "(이름 없음)"}  로그인 아이디: ${a.login ? displayLoginId(a.login) : "없음"}  승인: ${a.status || "-"}  (${a.actor_id.slice(0, 8)})`,
     ),
   );
-  if (now.weeks !== 52)
-    throw stop("주차 수가 52가 아닙니다. 운영 DB가 아닐 수 있어 멈췄습니다.");
+  if (now.weeks !== 52 && now.weeks !== 104)
+    throw stop("주차 수가 52나 104가 아닙니다. 운영 DB가 아닐 수 있어 멈췄습니다.");
   if (!now.admins.length) {
     console.log("\n이 DB에는 관리자가 한 명도 없습니다.");
     console.log("가장 최근 방문자 기록이 오늘 사이트를 연 시각과 맞는지 먼저 보세요.");

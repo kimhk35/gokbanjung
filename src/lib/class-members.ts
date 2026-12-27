@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { privileged } from "./db";
 import { ensure } from "./errors";
@@ -9,7 +10,7 @@ export async function classMembers(actor: Actor, params: URLSearchParams) {
     .number()
     .int()
     .min(1)
-    .max(52)
+    .max(LAST_WEEK)
     .parse(params.get("week") || 38);
   const filter = params.get("teacher") || "all";
   if (!["all", "unassigned"].includes(filter)) z.uuid().parse(filter);

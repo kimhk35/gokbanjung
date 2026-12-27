@@ -29,19 +29,22 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
-def write_csv(week, name, header, records):
-    with (DOCS / f"2026-week-{week}-{name}.csv").open("w", encoding="utf-8-sig", newline="") as out:
+def write_csv(stem, name, header, records):
+    with (DOCS / f"{stem}-{name}.csv").open("w", encoding="utf-8-sig", newline="") as out:
         writer = csv.writer(out)
         writer.writerow(header)
         writer.writerows(records)
 
 
 class Week:
-    def __init__(self, number, dates, *, extra_media=None):
+    def __init__(self, number, dates, *, extra_media=None, year=2026):
+        # Stored week numbers continue across years (53 is 2027 week 1); files
+        # use the number printed in that year's manual.
         self.number = number
+        self.stem = f"{year}-week-{number}" if year == 2026 else f"{year}-week-{(number - 1) % 52 + 1:02}"
         self.dates = dates
         self.cache = ROOT / f"test-results/week{number}"
-        self.manifest = DOCS / f"2026-week-{number}-sources.json"
+        self.manifest = DOCS / f"{self.stem}-sources.json"
         self.extra_media = extra_media or {}
         entries = read_json(self.manifest)
         self.entries = {entry["id"]: entry for entry in entries}
@@ -244,15 +247,15 @@ class Week:
             assert bool(day["adultTasks"]) == bool(day["familyTasks"]) == (day["day"] <= 6)
             assert day.get("restDay", False) == (day["day"] == 7)
         write_json(
-            ROOT / f"src/data/cfm-2026-week-{self.number}.json",
+            ROOT / f"src/data/cfm-{self.stem}.json",
             dict(version=1, week=self.number, dates=self.dates, days=self.days),
         )
         write_json(self.manifest, manifest)
-        write_csv(self.number, "source-inventory", ("unit", "source", "path", "anchor", "lang", "day", "track", "task", "koChars", "enWords", "note", "sha256"), inventory)
-        write_csv(self.number, "source-links", ("source", "owner", "href", "linkType", "decision"), decisions)
-        write_csv(self.number, "media", ("source", "anchor", "kind", "labelOrURL", "displayDuration"), list(dict.fromkeys(media)))
-        write_csv(self.number, "reading-chains", ("day", "track", "instructionTask", "targetTasks"), self.chains)
-        write_csv(self.number, "related-readings", ("contextTask", "canonicalTask"), self.references)
+        write_csv(self.stem, "source-inventory", ("unit", "source", "path", "anchor", "lang", "day", "track", "task", "koChars", "enWords", "note", "sha256"), inventory)
+        write_csv(self.stem, "source-links", ("source", "owner", "href", "linkType", "decision"), decisions)
+        write_csv(self.stem, "media", ("source", "anchor", "kind", "labelOrURL", "displayDuration"), list(dict.fromkeys(media)))
+        write_csv(self.stem, "reading-chains", ("day", "track", "instructionTask", "targetTasks"), self.chains)
+        write_csv(self.stem, "related-readings", ("contextTask", "canonicalTask"), self.references)
         print(f"{len(manifest)} documents, {sum(expected_chapters.values())} weekly verses, {len(inventory)} units, {self.serial} tasks, {len(self.chains)} adjacent chains")
         for day in self.days:
             for track in ("adult", "family"):

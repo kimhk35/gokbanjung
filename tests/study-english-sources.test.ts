@@ -27,12 +27,14 @@ type Source = {
   }[];
 };
 
-for (const week of [44, 46, 47, 48, 49, 50]) {
+for (const week of [44, 46, 47, 48, 49, 50, 53]) {
+  const year = week > 52 ? 2027 : 2026;
+  const no = week > 52 ? String(week - 52).padStart(2, "0") : week;
   const sources: Source[] = JSON.parse(
-    readFileSync(`docs/study/2026-english-${week}-sources.json`, "utf8"),
+    readFileSync(`docs/study/${year}-english-${no}-sources.json`, "utf8"),
   );
   const canonical: Source[] = JSON.parse(
-    readFileSync(`docs/study/2026-week-${week}-sources.json`, "utf8"),
+    readFileSync(`docs/study/${year}-week-${no}-sources.json`, "utf8"),
   );
   const plan = getStudyPlan(week)!;
   const tasks = plan.days.flatMap((day) => [

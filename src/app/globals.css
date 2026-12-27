@@ -2023,3 +2023,121 @@ footer .copyright-notice {
   font-size: .85rem;
   overflow-wrap: anywhere;
 }
+
+.week-aid {
+  margin: 34px 0;
+}
+.week-aid details {
+  border-top: 1px solid var(--line);
+  padding: 4px 0;
+}
+.week-aid summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 48px;
+  padding: 12px 0;
+}
+.week-aid summary > span {
+  color: var(--muted);
+  margin-right: 8px;
+}
+.week-aid article {
+  margin-bottom: 22px;
+}
+.week-aid h3,
+.day-aid h3 {
+  font-size: 1.05rem;
+  margin: 16px 0 4px;
+}
+.week-aid p,
+.week-aid li,
+.week-aid dd,
+.day-aid p {
+  line-height: 1.8;
+  word-break: keep-all;
+}
+.aid-glance {
+  list-style: disc;
+  padding-left: 1.3em;
+}
+.week-aid ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+}
+.week-aid li {
+  margin-bottom: 8px;
+}
+.study-companion {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 20px max(18px, calc((100% - 720px) / 2)) 90px;
+}
+.study-companion-source {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  background: var(--sage);
+}
+.study-companion-source strong {
+  display: block;
+  font-size: 1.1rem;
+}
+.study-companion-source a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  margin: 14px 0 10px;
+  border-radius: 12px;
+  background: var(--navy);
+  color: var(--surface);
+  font-weight: 700;
+  text-decoration: none;
+}
+.study-companion-source p {
+  margin: 0;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+.aid-new {
+  font-size: 0.7rem;
+  background: var(--navy);
+  color: var(--paper, #fff);
+  border-radius: 20px;
+  padding: 3px 9px;
+  vertical-align: middle;
+}
+.aid-origin {
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 2px 9px;
+  white-space: nowrap;
+}
+.study-companion .day-aid {
+  margin-top: 22px;
+}
+.day-aid-ref {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.week-aid dt {
+  font-weight: 700;
+}
+.week-aid dd {
+  margin: 0 0 12px;
+}
+.aid-family {
+  background: var(--sage);
+  border-radius: 14px;
+  padding: 4px 18px 14px;
+  margin: 14px 0;
+}
+.aid-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-weight: 700;
+}

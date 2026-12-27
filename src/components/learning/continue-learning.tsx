@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel } from "@/lib/curriculum";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useApp } from "../provider";
@@ -32,7 +33,7 @@ export function ContinueLearning() {
   return (
     <div className="continue-learning">
       <span>
-        {t("마지막 기록: {week}주차 · {day}일차", "Last reflection: Week {week} · Day {day}", { week: last.week, day: last.day })}
+        {t("마지막 기록: {week}주차 · {day}일차", "Last reflection: Week {week} · Day {day}", { week: weekLabel(last.week), day: last.day })}
       </span>
       <Link
         className="button secondary"

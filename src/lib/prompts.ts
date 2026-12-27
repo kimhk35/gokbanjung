@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { privileged, type DB } from "./db";
 import { ensure } from "./errors";
@@ -65,7 +66,7 @@ const isAdmin = (a: Actor) => a.kind === "user" && a.role === "ADMIN";
 
 export async function listPrompts(a: Actor | null, params: URLSearchParams) {
   const week = params.get("week")
-    ? z.coerce.number().int().min(1).max(52).parse(params.get("week"))
+    ? z.coerce.number().int().min(1).max(LAST_WEEK).parse(params.get("week"))
     : null;
   return privileged(async (db) => ({
     items: (
@@ -129,7 +130,7 @@ const promptInput = z.object({
     .nullable()
     .optional(),
   reference_label: z.string().trim().max(200).optional(),
-  week: z.number().int().min(1).max(52).nullable().optional(),
+  week: z.number().int().min(1).max(LAST_WEEK).nullable().optional(),
   study_day: z.number().int().min(1).max(7).nullable().optional(),
   author,
   poster_path: z

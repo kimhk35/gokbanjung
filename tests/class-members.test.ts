@@ -111,7 +111,7 @@ test("class statistics are accurate, scoped to assigned members and preserve pri
   await assert.rejects(() =>
     classMembers(t1, new URLSearchParams(`teacher=${t2.id}`)),
   );
-  await assert.rejects(() => classMembers(t1, new URLSearchParams("week=53")));
+  await assert.rejects(() => classMembers(t1, new URLSearchParams("week=105")));
   assert.equal(
     (
       await asActor(t1, (db) =>

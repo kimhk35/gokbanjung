@@ -1,4 +1,5 @@
 "use client";
+import { weekNo } from "@/lib/curriculum";
 import {
   useCallback,
   useEffect,
@@ -48,6 +49,8 @@ import {
 import type { MaterialProgress } from "@/lib/study-material-progress";
 import type { Prompt } from "@/lib/prompts";
 import { Modal } from "../ui/dialog";
+import { DayAid } from "./study-aid";
+import { getDayAid } from "@/lib/study-aids";
 import { StudyCommunityPanel } from "./study-community-panel";
 import { useLocalDraft } from "../use-local-draft";
 import {
@@ -80,11 +83,13 @@ function StudySourceFrame({
   title,
   points,
   onRetry,
+  companion,
 }: {
   url: string;
   title: string;
   points: ReactNode;
   onRetry: () => void;
+  companion?: ReactNode;
 }) {
   const { t } = useApp();
   const [waiting, setWaiting] = useState(true);
@@ -94,6 +99,27 @@ function StudySourceFrame({
     return () => window.clearTimeout(timer);
   }, []);
   const openLabel = t("새 창에서 원문 읽기 ↗", "Read source in a new tab ↗");
+  // The Church site refuses to be framed (CSP frame-ancestors), which leaves an
+  // empty box. Weeks with a study guide show it here beside the source link.
+  if (companion)
+    return (
+      <div className="study-companion">
+        <div className="study-companion-source">
+          <strong>{title}</strong>
+          {points}
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            {openLabel}
+          </a>
+          <p>
+            {t(
+              "공식 원문은 새 창에서 열립니다. 파란 선이 읽을 범위입니다. 읽고 돌아와 「읽었어요」를 눌러 주세요.",
+              "The official source opens in a new tab. Blue lines mark the range. Come back and choose Read when you finish.",
+            )}
+          </p>
+        </div>
+        {companion}
+      </div>
+    );
   return (
     <>
       <div className="study-source-tools">
@@ -232,6 +258,7 @@ function Reader({
   const router = useRouter();
   const [track, setTrack] = useState<StudyTrack>(initialTrack);
   const [materialsOpen, setMaterialsOpen] = useState(false);
+  const [aidOpen, setAidOpen] = useState(false);
   const [toolsOpen, setToolsOpen] = useState(false);
   const [readingFocus, setReadingFocus] = useState(false);
   const toolsTrigger = useRef<HTMLButtonElement>(null);
@@ -538,7 +565,7 @@ function Reader({
         <Link
           href={`/week/${week}`}
           className="study-brand"
-          aria-label={t("{week}주차 학습으로", "Back to week {week}", { week })}
+          aria-label={t("{week}주차 학습으로", "Back to week {week}", { week: weekNo(week) })}
         >
           <BookOpen size={20} />
           <span>{t("곡반정와드", "Ward study")}</span>
@@ -568,7 +595,7 @@ function Reader({
               return (
                 <option key={dayNumber} value={dayNumber}>
                   {t("{week}주 · {day}일차", "Week {week} · Day {day}", {
-                    week,
+                    week: weekNo(week),
                     day: dayNumber,
                   })}{" "}
                   ·{" "}
@@ -727,6 +754,11 @@ function Reader({
               </button>
             ))}
         </div>
+        {getDayAid(week, selectedDay) && (
+          <button type="button" onClick={() => setAidOpen(true)}>
+            {t("오늘의 해설", "Study guide")}
+          </button>
+        )}
         <button
           type="button"
           className="study-progress-chip"
@@ -827,6 +859,11 @@ function Reader({
               title={edition.label}
               points={pointDisplay}
               onRetry={() => setJump((n) => n + 1)}
+              companion={
+                getDayAid(week, selectedDay) && (
+                  <DayAid week={week} day={selectedDay} track={track} />
+                )
+              }
             />
           ) : (
             <div className="study-position-loading">
@@ -1000,6 +1037,14 @@ function Reader({
               </div>
             )}
             <div className="study-tools-actions">
+              {getDayAid(week, selectedDay) && (
+                <button
+                  type="button"
+                  onClick={() => toolAction(() => setAidOpen(true))}
+                >
+                  {t("오늘의 해설", "Study guide")}
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => toolAction(() => setMaterialsOpen(true))}
@@ -1076,6 +1121,14 @@ function Reader({
           </Dialog.Content>
         </Dialog.Portal>
       </Dialog.Root>
+      <Modal
+        title={t("오늘의 해설", "Study guide")}
+        open={aidOpen}
+        onOpenChange={setAidOpen}
+        onCloseAutoFocus={returnToReader}
+      >
+        <DayAid week={week} day={selectedDay} track={track} />
+      </Modal>
       <Modal
         title={t("오늘의 자료", "Today’s materials")}
         open={materialsOpen}

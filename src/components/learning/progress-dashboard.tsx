@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel, weekYear, newestYearFirst, LAST_WEEK } from "@/lib/curriculum";
 import { useState } from "react";
 import Link from "next/link";
 import { useApp } from "../provider";
@@ -20,7 +21,15 @@ export function ProgressDashboard({
   const [selected, setSelected] = useState<number | null>(null),
     [month, setMonth] = useState<string | null>(null);
   const week = weeks.find((w) => w.number === selected) || activeWeek;
-  const { scheduled, complete, months } = studyProgress(weeks, progress);
+  const year = Math.min(
+    Math.max(Number(today?.slice(0, 4)) || weekYear(week.number), 2026),
+    weekYear(LAST_WEEK),
+  );
+  const { scheduled, complete, months } = studyProgress(
+    weeks,
+    progress,
+    year,
+  );
   const weekDates = Array.from({ length: 7 }, (_, i) =>
     lessonDate(week.start, i + 1),
   );
@@ -28,7 +37,7 @@ export function ProgressDashboard({
   const done = weekDates.filter((date) => complete.has(date)).length,
     percent = total ? Math.round((done / total) * 100) : 0;
   const selectedMonth =
-    month || (today?.startsWith("2026") ? today.slice(0, 7) : "2026-09");
+    month || (today?.startsWith(String(year)) ? today.slice(0, 7) : `${year}-01`);
   const monthInfo = months.find((m) => m.month === selectedMonth)!;
   const first = new Date(selectedMonth + "-01T00:00:00Z");
   const length = new Date(
@@ -57,7 +66,7 @@ export function ProgressDashboard({
         <div
           className="progress-ring"
           role="img"
-          aria-label={t("{number}주차 {done}/{total}일 완료, {percent}%", "Week {number}: {done}/{total} days completed, {percent}%", { number: week.number, done, total, percent })}
+          aria-label={t("{number}주차 {done}/{total}일 완료, {percent}%", "Week {number}: {done}/{total} days completed, {percent}%", { number: weekLabel(week.number), done, total, percent })}
         >
           <svg viewBox="0 0 120 120" aria-hidden="true">
             <circle
@@ -93,9 +102,9 @@ export function ProgressDashboard({
               value={week.number}
               onChange={(e) => setSelected(Number(e.target.value))}
             >
-              {weeks.map((w) => (
+              {newestYearFirst(weeks).map((w) => (
                 <option value={w.number} key={w.number}>
-                  {w.number}
+                  {weekLabel(w.number)}
                   {t("주차 · ", " · ")}
                   {tl(w.reference)}
                 </option>
@@ -193,7 +202,7 @@ export function ProgressDashboard({
               aria-label={t("{v}월 {done}/{total}일 완료", "{month}: {done}/{total} days complete", { v: i + 1, done: m.done, total: m.total, month: m.month })}
             >
               <span>
-                {new Date(Date.UTC(2026, i, 1)).toLocaleDateString(locale, {
+                {new Date(Date.UTC(year, i, 1)).toLocaleDateString(locale, {
                   month: "short",
                   timeZone: "UTC",
                 })}

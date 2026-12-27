@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel, newestYearFirst } from "@/lib/curriculum";
 import { useState } from "react";
 import { useApp } from "../provider";
 import { Modal } from "../ui/dialog";
@@ -131,9 +132,9 @@ function PromptForm({
           onChange={(e) => chooseWeek(e.target.value)}
         >
           <option value="">{t("선택 안 함", "None")}</option>
-          {weeks.map((w) => (
+          {newestYearFirst(weeks).map((w) => (
             <option key={w.number} value={w.number}>
-              {w.number}. {tl(w.title)}
+              {weekLabel(w.number)}. {tl(w.title)}
             </option>
           ))}
         </select>

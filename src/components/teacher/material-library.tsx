@@ -5,7 +5,7 @@ import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { MaterialUpload } from "./material-upload";
 import { Modal } from "../ui/dialog";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekLabel, newestYearFirst } from "@/lib/curriculum";
 import type { LessonMaterial } from "@/lib/lesson-materials";
 
 export function MaterialLibrary() {
@@ -94,9 +94,9 @@ export function MaterialLibrary() {
             onChange={(e) => setFilter(Number(e.target.value))}
           >
             <option value={0}>{t("전체 공과", "All lessons")}</option>
-            {weeks.map((w) => (
+            {newestYearFirst(weeks).map((w) => (
               <option value={w.number} key={w.number}>
-                {w.number}. {tl(w.title)}
+                {weekLabel(w.number)}. {tl(w.title)}
               </option>
             ))}
           </select>
@@ -119,7 +119,7 @@ export function MaterialLibrary() {
                 {m.weeks
                   .map(
                     (n) =>
-                      `${n}. ${tl(weeks.find((w) => w.number === n)?.title) || ""}`,
+                      `${weekLabel(n)}. ${tl(weeks.find((w) => w.number === n)?.title) || ""}`,
                   )
                   .join(" / ")}
               </p>

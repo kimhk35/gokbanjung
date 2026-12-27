@@ -8,8 +8,8 @@ import {
   reading,
   currentWeek,
 } from "../src/lib/curriculum";
-test("52 source weeks, continuous calendar, bilingual titles and chapter coverage", () => {
-  assert.equal(curriculum.length, 52);
+test("104 source weeks, continuous calendar, bilingual titles and chapter coverage", () => {
+  assert.equal(curriculum.length, 104);
   assert.equal(currentWeek("2026-09-14")?.number, 38);
   for (const w of curriculum) {
     assert.ok(w.title.ko && w.title.en);

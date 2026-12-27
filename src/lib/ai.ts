@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { createHash } from "node:crypto";
 import { asActor, privileged } from "./db";
@@ -18,7 +19,7 @@ const schema = z.object({
     "curriculum",
     "translate",
   ]),
-  week: z.number().int().min(1).max(52),
+  week: z.number().int().min(1).max(LAST_WEEK),
   language: z.enum(["ko", "en"]),
   consent: z.boolean().optional(),
   audience: z.string().max(100).optional(),

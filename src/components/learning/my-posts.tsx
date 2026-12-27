@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel } from "@/lib/curriculum";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useApp } from "../provider";
@@ -59,7 +60,7 @@ export function MyPosts() {
           .map((p) => (
             <article className="panel" key={p.kind + p.id}>
               <small>
-                {t("{week}주차 · ", "Week {week} · ", { week: p.week })}
+                {t("{week}주차 · ", "Week {week} · ", { week: weekLabel(p.week) })}
                 {t(
                   p.kind === "note"
                     ? "생각벽"

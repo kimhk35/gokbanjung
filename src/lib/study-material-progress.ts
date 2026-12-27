@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { privileged } from "./db";
 import { ensure } from "./errors";
@@ -11,7 +12,7 @@ export type MaterialProgress = {
   task_id: string;
 };
 export async function getStudyProgress(a: Actor, params: URLSearchParams) {
-  const week = z.coerce.number().int().min(1).max(52).parse(params.get("week"));
+  const week = z.coerce.number().int().min(1).max(LAST_WEEK).parse(params.get("week"));
   return privileged(async (db) => ({
     items: await db.query<MaterialProgress>(
       "select day,track,task_id from ggc.study_material_progress where owner_id=$1 and week=$2",
