@@ -1,0 +1,16 @@
+﻿day,track,instructionTask,targetTasks
+1,adult,w54-t002,"w54-t003,w54-t004,w54-t005,w54-t006"
+1,adult,w54-t007,w54-t008
+2,adult,w54-t011,w54-t012
+2,adult,w54-t014,"w54-t015,w54-t016"
+4,adult,w54-t020,w54-t021
+4,adult,w54-t023,"w54-t024,w54-t025"
+5,adult,w54-t026,w54-t027
+5,adult,w54-t028,w54-t029
+6,adult,w54-t031,w54-t032
+6,adult,w54-t033,w54-t034
+1,family,w54-t037,"w54-t038,w54-t039,w54-t040,w54-t041,w54-t042"
+2,family,w54-t043,"w54-t044,w54-t045"
+3,family,w54-t046,w54-t047
+4,family,w54-t048,w54-t049
+5,family,w54-t050,"w54-t051,w54-t052"

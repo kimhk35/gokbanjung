@@ -1,0 +1,5546 @@
+[
+  {
+    "id": "manual",
+    "path": "/study/manual/come-follow-me-for-home-and-church-new-testament-2027/04",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "f505d4ce0daa8580906e26a6bc1efdbfe12be1133b06f5a497b827fb8cb7988f",
+    "canonicalHtmlSha256": "fd6b1d96d343c8093ba4f88cc33645dbeb4f4016329d85c3ffbd33a3c91f6c12",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "p_mVBuf",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d832f686e67e1d13765c5b8e98e39671add324f6f3687e96264fbd611b765ced"
+      },
+      {
+        "anchor": "p_iSK8a",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "51556e65b5a29b37e7017ad2938505e5b04019079f74a585b7c8f0e3dd3079a6"
+      },
+      {
+        "anchor": "p_fLEGk",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fb4e4a39da27eacc05578c8f1527c249b7ef9d9ab55cba21343f6a74d3ab2eaa"
+      },
+      {
+        "anchor": "p_hA5OE",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "491ff48648a59456c088be44ce0afaeec7413a77feeac47ab8f5ee1b39310a9b"
+      },
+      {
+        "anchor": "p_eBsTg",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9ab9d2a980cf883c2e6ebab53964b3efc510a4c1cb147f03ecc5958fc0d47b55"
+      },
+      {
+        "anchor": "p_mVn1m",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "08eee37f76327ed114949ed05f69385a3a0bc649cbf6e3f98087a4dc91a21eab"
+      },
+      {
+        "anchor": "p_aU1UO",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c7f45eacf676c649b03d4b99e63665226516244384a74b1bbb3a423e02e122b0"
+      },
+      {
+        "anchor": "p_wpPLE",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "df698d0315e54a1f53aaf63ad25ad79111585af273cec53b134b238d708e4a21"
+      },
+      {
+        "anchor": "p_xycgI",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "166148f3a1757567dd631098e3b9b5381b0cee888b5645c48241914df46e37af"
+      },
+      {
+        "anchor": "p_nOCkx",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "df2153c92a22d23e68cf5a6b68d0d787249bf303be07ca04f558e1d130aa350d"
+      },
+      {
+        "anchor": "p_nzsSf",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "323a9e9c476ab2de79d8e3b3da4a0c680bf867537ab12af6876d8454863609b7"
+      },
+      {
+        "anchor": "p_x4JAA",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5b685062a1d54653cb4aa759bd660185cc2523cbd28d8c1c7258e85900269ee1"
+      },
+      {
+        "anchor": "p_nQy7K",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "170b4d23467d3ae725078bd9984e788b9898909ff16e05e645ab3a2f815502a3"
+      },
+      {
+        "anchor": "p_fJoob",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a2136b06ebb93e3a85a8ec43990470aebd664538cd8d2327edb9c4a359bda4ff"
+      },
+      {
+        "anchor": "p_kV1GK",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6d5738c0ff7dc697ca61e574c91038b15507f13305d5d360cf385c8c37498324"
+      },
+      {
+        "anchor": "p_k1kzO",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a207cf3af599236a8ef9309c27c13b98da548084e950217e3e3684c32412c503"
+      },
+      {
+        "anchor": "p_dN0mK",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "380ac71fd82885c627e5fdf107503c4a461a953af869443258324ca424af2b14"
+      },
+      {
+        "anchor": "p_twwm1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "383bcda303f50c8861b9c15a48b68eafa452df2e99d1871998f2e5cd3939bc9b"
+      },
+      {
+        "anchor": "p_z6wwN",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "721ae6aec492b6b68cb9609e1976124e380b90e4b4cdc10d1370127e39538568"
+      },
+      {
+        "anchor": "p_yRdDe",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e99ba88df57c3fa57a2316de83d7a7f58c36e2bef3642588188cd885e067fa0c"
+      },
+      {
+        "anchor": "p_cSw6n",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b2fba327b9198012fda13569849af9704f5598be9b7af281675232f06c4d32e6"
+      },
+      {
+        "anchor": "p_ilkHB",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2fb6425df3dbfe2bac1bb12f69e1d050bb0c172588e51902fc2b76826f0f804a"
+      },
+      {
+        "anchor": "p_gz0Bt",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "71a97a1ffefeb80e103861fcee59cc103487312986d082a7942e165bddb5c345"
+      },
+      {
+        "anchor": "p_rtCnk",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6f3bcebf20a61bbb12a054631ffb23e5291dc38ecafff566fe7d3e3d60d08beb"
+      },
+      {
+        "anchor": "p_n32qX",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4d4067e52675963a148e8bec8cf9ce19a6cabc07206910de5746495e3f2bda14"
+      },
+      {
+        "anchor": "p_ac4Rr",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d57e870cbc373807fe340704eb109788d2645fba0e72c7a9271c48230eddfd68"
+      },
+      {
+        "anchor": "p_qWCJB",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "888ef0a6835a065c3a7c98f91b5f6f5a11ece66c97a5cc04a84a933236ac4e0a"
+      },
+      {
+        "anchor": "p_jH2dL",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f3c4f26348da01df66fffda728c7d108e51761fb970bbd5123dafaa741902fbf"
+      },
+      {
+        "anchor": "p_wqel7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8ff1e30de734eb31f026e0b629b5781206f34b6a49fe9902b38e898b51b1f417"
+      },
+      {
+        "anchor": "p_y9mkR",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1cc07927e13b90fe6c314275b62ef214213adee0042dfca5d7ce6bb2da1148c8"
+      },
+      {
+        "anchor": "p_xpS8E",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c39ea8da349a1595812b63490a8bc9aff9f56f289bc9d360a8aa037cc5adc7c1"
+      },
+      {
+        "anchor": "p_zUWKb",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "643747185afd7567af5fd55cb2c2cff209a9eba2ae32d868bdcbbe15ae25657b"
+      },
+      {
+        "anchor": "p_fuZAs",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7402da8ade1b8bbfee79c7b0c8f4f612ba6eac64ab1df3d8be4f72dfdb72a11f"
+      },
+      {
+        "anchor": "p_rVJ4N",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7539ba2cea30c4af2997da16222133badccc5dbab3a2a3b0c91f98d0fc3eafec"
+      },
+      {
+        "anchor": "figure8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "44c04470a8be54c5f040bffcc5e16bd69c2e0159c5e3b98103aa069e77f33efe"
+      },
+      {
+        "anchor": "p_qr3ZJ",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3e4064c5fe271473a51e46447293582117dda2d390518f78488a968c365183ae"
+      },
+      {
+        "anchor": "p_vza59",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "726aaed0b9f35a330eb957d04409e9f69827e1863ebdd2b7e2a97ebdaeec1bf9"
+      },
+      {
+        "anchor": "p_wVFlH",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9dca565436aa858271fb7149193d850b983806812e2fdcbfd7e99704701ef502"
+      },
+      {
+        "anchor": "p_qb4xH",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b216b14e67f3fb996ccc9a88ea3ee029117489bddcaac2488238eb42c8b446a5"
+      },
+      {
+        "anchor": "p_zzyd2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0ff863dd85d4d2af8252b9e55370fd4b71fc1e131ef20b12c015bf3be52757d6"
+      },
+      {
+        "anchor": "p_elJ60",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4304a6f9ea62768652d4334a6ba2903a094a58b0bf0cdbdeffd626bfd0ff4080"
+      },
+      {
+        "anchor": "figure9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "daaf4a6d040667285158c9846adb0b89c3b7767f155228581b9e71baea53e0fb"
+      },
+      {
+        "anchor": "p_gxUAB",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e98952fc75116a7b3d87dfdad61c6642a8d1f427cdefad47441f3b3c1a46bb34"
+      },
+      {
+        "anchor": "p_oNCR4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a702e084fec8d2ce250fa5c2f480c1d9963840ff2a375f8e92cc7b19418e0b8e"
+      },
+      {
+        "anchor": "p_x7pw8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "578b188749ddbab64a7cf73a403b3950c5ee2b9aa5350f5aeac02f8a08de9085"
+      },
+      {
+        "anchor": "p_cxveG",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a630ea63c841b0b6c98542cdb90bb3ba94c3b603eecae1a04aa246076894fd26"
+      },
+      {
+        "anchor": "p_tmzKN",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d92b66970af7c58ee6f6200fd0c85553d922cd87daf843fd6a7bb5674ece89bb"
+      },
+      {
+        "anchor": "p_fNXVw",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d2cfa32cdf966a8179b493980a5d7cd749975175468db0e7fdd01e5754895a63"
+      },
+      {
+        "anchor": "p_llSSQ",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ce473076f55825ac2849496dd95c8db4ab44725ba3d578678989377aebf9e079"
+      },
+      {
+        "anchor": "p_rWLDw",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0725aa6703fcc7ec2760287127ad75ff3b0d4a520f341b906cb6c92834751e3f"
+      },
+      {
+        "anchor": "p_dtbCq",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "044eb2b4406869958d0c4c71906c4685ebadb8b83f68ccf703d14e854dfb2132"
+      },
+      {
+        "anchor": "p_emsXh",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7a5e3ac27ce25881f2be8f5bd947de3b32c21bea74b95f3d55d61f2631b594f4"
+      },
+      {
+        "anchor": "p_n73wI",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a2ea3383552c570a3666d183710a659c089348467051a5316904cffab86dd93a"
+      },
+      {
+        "anchor": "p_mvIfX",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5d68fcd176bcab07bbf32f37fdece41661da5d20b487820c7d0b1037546c42e6"
+      },
+      {
+        "anchor": "p_fNYnn",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "05ab0d59786776a2cca0b20bd9258ed3da70ed0780444dc86b150cabaaad6bf5"
+      },
+      {
+        "anchor": "p_juBzs",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0c34b56bacf1218e944336a5ebd30a99e6c7b8fc6a0ccc301d3bde730ab99c64"
+      },
+      {
+        "anchor": "p_zTNmY",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "193a81bfc6490b14aa7223beade71cebd2fff3415fbb5c01b02d847b95428698"
+      },
+      {
+        "anchor": "p_fJG4p",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "490ec39cddaa3babb37451f72d1eb9c0ccfaaa75aa56575b64cd0c84ad0e8a35"
+      },
+      {
+        "anchor": "p_lVU3b",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "856ea1f4b14950ea20eb98ad30e9a7eaeb1775250690458c33443dfa59c1bf7f"
+      },
+      {
+        "anchor": "p_s3m2r",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "87c6ba2014de17d7a9f5ca1d74868c4a0ae4c4a0515e5e8b7e9b1d6ef815d055"
+      },
+      {
+        "anchor": "figure10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4a9670ad7bd2e93b5c27646937850d7090aabc7e7cecbbadb7bbb2231b90cd02"
+      },
+      {
+        "anchor": "p_wfDMt",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f401493ddab3252c58ba5ad3116dcef4cf748b46e06b7d3cd46cd3b0b791d8fe"
+      },
+      {
+        "anchor": "p_sl3Wd",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4d4067e52675963a148e8bec8cf9ce19a6cabc07206910de5746495e3f2bda14"
+      },
+      {
+        "anchor": "p_tqRwX",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "71ac0882080a404f754988100a82b92149d09fb2739e4db7d0f4724e7f24794d"
+      },
+      {
+        "anchor": "p_jbBOL",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9976547879b6a8f1bc0b75330f3286dafa44553e2c00a4bf33b868b3c7b17f98"
+      },
+      {
+        "anchor": "p_qt0hC",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c94bbf04ee438e1059f3f4e48a8ccbee06fc329928af4450b4ed568ff97ba79a"
+      },
+      {
+        "anchor": "p_mAEq8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1372a8785e55d7359d315b3ada56f13e59241af83b7de5cad90891135ea1a22f"
+      },
+      {
+        "anchor": "p_rd2hF",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "967c80ef02009a91b8fd12619f16814fbc4e8a9c11ae961917d4637e3c4cbd4c"
+      },
+      {
+        "anchor": "p_aT7YK",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1d929ccee06b611a8e8e265332828bea757cc38d30bfc95063c8ea8cff52394a"
+      },
+      {
+        "anchor": "p_iaMTw",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f4fa0db2b74a93bdf2cafeeec9b6cb9de73f4d9c76399328ef0b62d658377424"
+      },
+      {
+        "anchor": "p_oZVHG",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b90926b45b134d786f354bc858fad66c75c34e9b4a04c232e00693e1c63585d6"
+      },
+      {
+        "anchor": "p_jciB2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b36177329c987379c5d409179be0ffeb571d9ad189999f470547e564d861aef5"
+      },
+      {
+        "anchor": "p_aEV4i",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a151a70361d1d232ffc011a2ad9e553f3f051f653fef6d44480286a5e8935e14"
+      },
+      {
+        "anchor": "p_kgVks",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6015e6439f1f82f072b2b466263a676e63e70f6ad84348b4d568db1f2fac5ba0"
+      },
+      {
+        "anchor": "p_zTC02",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f3dfeebc4e13dcd77323ae4641aebc0acd7427c988cfe7f67535fdb80afb9bd1"
+      },
+      {
+        "anchor": "p_dRJ8z",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "88a3e669ecfebfac1dea0d7b6cc6f9193b1c3f0a7702faad98eef2579de0099d"
+      },
+      {
+        "anchor": "img_lnMaP",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "46784374de350e53998b321bbb9373dc3c3efbc08101f014c564d9712de006d6"
+      }
+    ]
+  },
+  {
+    "id": "matt3",
+    "path": "/study/scriptures/nt/matt/3",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "27bd67accf4eed8cab47240ca67d373336973dc686c05ce2a8a34a3a01253693",
+    "canonicalHtmlSha256": "c6e7fd026a4ca96e840545313f76bd4852fb02eab5ee6410bc25a706420d84bb",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title_number1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6"
+      },
+      {
+        "anchor": "study_summary1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8800d8db706fe986b5b3ea604f4569f2b1efa62f7bfbbb8653769e20eae24590"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d8a36b82f3abe16c5348e28f66fdf9263257a6f7039dc4bf294758271231e41c"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "75dd1aad727d7cfc301d7ce5a85cec3d379696d063118cf6c24894523e099241"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "07c43cb46909152f5bba901fda71705e52532e0b38b96d27d1ae7ea622ec4a9c"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2050b6f2a49f1b819f55e4fc253bc80402e72c5395b49b1ac74d6a576465af23"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c9a3d0f013174cd5007c1be7fcfdd8f3364a7b10766398a559eb85d50ebe47e3"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [
+          6
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "af677452920b960be3104bb883aa7e82ecf237d16d091c0547bd9a305439a923"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [
+          7
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8611234032c72e078766cc820c0b1872892f2356e3e4bfca9e63d12b2de2e4dd"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [
+          8
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "baa2f9c54419a55dcc7c1bffe63d8325bdf434bbbe8054755d155f543a9ff9e5"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [
+          9
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a6fc3b278b877b40c329b67e4075396b465ac10a53e3ad7d1aa97ce98eb769a2"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [
+          10
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f3259c9f0a2403fe263ef1a5551a1017dd3e416d4dcf6b48607a8f7cc1394512"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [
+          11
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e19dd48bfef3b3ae39c39d34ed53ac38effc6ec75527121af6c40ed7fff67c2d"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [
+          12
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a7c06909dfbb473a437b793b3946752378ab9d421a917cf82af9b26aca1ff0ad"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [
+          13
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dcef96c4dab27edc58e0bbe381862af2c9bf201f0f12049cfffed492412af7ab"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [
+          14
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d6ab15a2668ab1d92ab21ea90b0c14cb3c2fc4b2dd1c77034747026769105f73"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [
+          15
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f6731f4ecc69a3b175589bc9a2f0521712dbc21b36e5eb0a2de37905f108dfe0"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [
+          16
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "92711db4fe5171e17fe7c2b1615a3ab65c2f998660182ea28603eec068c4329c"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [
+          17
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cfdf4adaec62d18771f51860b932e8c8c6bf873a52e8eb497a3138b3906fe9dc"
+      },
+      {
+        "anchor": "note1_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1ed2c2a9ef8a96c87b4a295dac4d1f0b68fdaaf68a00b0ae3d215b93757e3cae"
+      },
+      {
+        "anchor": "note2_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "57a1f5ffb7bdbdb1ba06dbbee9e18dbcfe2d3c866aa9ba85ddd85b6794f36b59"
+      },
+      {
+        "anchor": "note2_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "eb6062af01a6d8f843e40d42286794294ce53cff629fdbbd037af207a1a0ef1f"
+      },
+      {
+        "anchor": "note2_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "0d2bdeefd26e420e3a35810f833aaf5d8a73e570444bf061a6cd742b17ceaf80"
+      },
+      {
+        "anchor": "note3_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "26a579c52af5311aadd87095b2f76d9496b4117f9faac9d5a58e84fc154861fa"
+      },
+      {
+        "anchor": "note3_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fd6562c5e403da126dbc59792685c82afd31843ead3487cdfa7a35db8325ab16"
+      },
+      {
+        "anchor": "note3_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "4deecdc46e025784c1f595ce0370f898b1e2f74d6b708cf222ef095b8093c3a6"
+      },
+      {
+        "anchor": "note3_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a013162a8be8f96ff61afcfed2922ead2ec6a389973e1d49a1c78b008d4f75e3"
+      },
+      {
+        "anchor": "note4_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9c6b638e0e136ef2e2ca40eb474e98221fc4572eeb2af4a12ca6a0905e920bd7"
+      },
+      {
+        "anchor": "note4_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "d2e4770cfd9318a9a0028d805cce79771e7a8d5418c0516f7bc92e4f29d7a29a"
+      },
+      {
+        "anchor": "note4_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "91378128d3abf61d459f6938c60f44c4068cb16fe83d59c076049d7ae4967f40"
+      },
+      {
+        "anchor": "note6_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6cc8df26baef3b62747bf96943efab25430e2b848a391753b6a7efac3666578a"
+      },
+      {
+        "anchor": "note7_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "67cc6e81cadc8b9e6f24bd28bd0bcf71d59a4f6d9a7f6d61d8b56a05d1decf4b"
+      },
+      {
+        "anchor": "note7_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "526def8f61b3f3832edb202ff7b695e6fbde32f37a25fff207750bce80280689"
+      },
+      {
+        "anchor": "note7_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b47817c8e8befb7ab70b745131c833d5843191f7134e55735de8fe6e114fc43b"
+      },
+      {
+        "anchor": "note8_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "0721bd9ffb76a526b67f3f5ef1c79a37e172ed39edf119fcebd4cb3f19c8767b"
+      },
+      {
+        "anchor": "note8_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b0fd3eb0d083c52acc4cfb29426d8712505d818d83eac96213756bc9f881b5de"
+      },
+      {
+        "anchor": "note8_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "bcfe73385a312ad80980adc0e78602ad9ece71abe5bbe975900b4e29f4e51e7f"
+      },
+      {
+        "anchor": "note9_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "afe107baf1bdc89241c4a8a92f4fe9a48ece8711169f39667753269ebedb35f4"
+      },
+      {
+        "anchor": "note10_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "44f4b69d242dedb146486e0fd4908dbbee104055fa8c5cdc29f0412e144f0347"
+      },
+      {
+        "anchor": "note10_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "add3c97f286d887fdce58222dcb342dc7a2e26031d1d5b10d5dff2a120cabc6c"
+      },
+      {
+        "anchor": "note11_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "28c88ad22017f668ff8299a897640af01b82d6bca27c9826e2182a5a39a91f09"
+      },
+      {
+        "anchor": "note11_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7113c5c5e644a8d02b7dd676a12e0877cf6fa11f5254a63f901aeb774d451472"
+      },
+      {
+        "anchor": "note11_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "170a40f583f8134044c25036d44834b47c7db6feb7d75dc3cc3702934919a45a"
+      },
+      {
+        "anchor": "note11_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "599bca88ee8cfab0961113775db122919d0d4548e0afba54faf2056f43f42d90"
+      },
+      {
+        "anchor": "note11_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b6103cb1d887ce4b1e4195982d294603d6d22d509a95ce24ca59624e2fbcc8d0"
+      },
+      {
+        "anchor": "note11_f_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1977a5f6642d58e23c362e01ce1d89e6a5d2cffd368cb1d0d11c178aa4a8a143"
+      },
+      {
+        "anchor": "note11_g_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "74885768003224462349917a4839e76666edb33934f82da5503225b3965b7144"
+      },
+      {
+        "anchor": "note12_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "53d830e749b36cfa7f3deea8943b14218260aa749e19581efaf40378e711c462"
+      },
+      {
+        "anchor": "note12_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fd8e609135568d5bbf8c585448e62b6ce4bb33e633d7a3831a5ea35ad27f9bf5"
+      },
+      {
+        "anchor": "note12_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9042d832cf288207366031df211fd45f6a24a7702903c603f338f15d29864ef8"
+      },
+      {
+        "anchor": "note13_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "3247000a6a08d645800c19617ead5d6d556314d6963dbffe9f1789cdd67f6f0a"
+      },
+      {
+        "anchor": "note15_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7afd85a6db441bf9eb2d051feee9bf3da690d230fddc506a80fccf25281efcb3"
+      },
+      {
+        "anchor": "note15_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "15493c39038fea56f40748bb569d6760166b1b8e7fbaae2127d11735c3f6bbc2"
+      },
+      {
+        "anchor": "note15_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "076554c21f3d65d0ac6ecc81427d6320ffefe4e4059aa1028c8b53b351b23aa4"
+      },
+      {
+        "anchor": "note15_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "42428b4cd1b2489e550bb660d7c37af47385be59f32b91c2114f737a483309a4"
+      },
+      {
+        "anchor": "note15_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "572c317c3f88fbff639267dd11705f98efa030ccfebf62002d6e11146183ce72"
+      },
+      {
+        "anchor": "note16_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "407849e658ed729d227c5f06b1e6d94240e6b7cfb2df68ad37b7e1bba4ace06d"
+      },
+      {
+        "anchor": "note16_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "79cf23d75ea3371544139fd9e0fc32142dfc68d0f7486595a2c83db0016f4fe3"
+      },
+      {
+        "anchor": "note16_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6a5dfe35fd5b1d2425fd6275c7d52eebac8aca9459e8750ca93685e36e6aa3de"
+      },
+      {
+        "anchor": "note16_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "36c54b2c2b7c536627e4ff53f27884c5bab1a0789495a580c8b6b82220f037e9"
+      },
+      {
+        "anchor": "note17_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2a60564073cc3805eaecd5e7e13b9513fc235686aa0feca0af4ce4fd7fbd4453"
+      },
+      {
+        "anchor": "note17_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1a92e9f7f66f73efad5143554ce48f2e77b4fe2deb29e1d5142829397d66fcd7"
+      },
+      {
+        "anchor": "note17_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "0b47ef18ece5523f8cfae92b12dc7cd741d910633228e683c8c1e87789adbc1c"
+      }
+    ]
+  },
+  {
+    "id": "mark1",
+    "path": "/study/scriptures/nt/mark/1",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "7b1f4a7816bc5009e28ca0def36ea78c53fab1ca2715cc682ce2b1ef25c858e9",
+    "canonicalHtmlSha256": "508f88ea3bc69660fea706a2aeee93f8ca694c99cd341ee901eefe61e9782a44",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5c7fd42aee17c2910a12e05c07566af8a18894ccd9d7d6e3a30eb47bfebd13f4"
+      },
+      {
+        "anchor": "title_number1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3178a647e0f2bcd284eaa96aab1750e61d3211c14aa60f2b45b6bdd27da6a159"
+      },
+      {
+        "anchor": "study_summary1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "833bdc37014a3801c3a848b0f6c8cfc4282611c61c73fd491c46be11f3ff8b42"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fea63ec4d5e2e23129a30012ed1fa0d3e1b5b2a2ad5fb2ab06b6473c39d95f76"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "54d54a74ecc1c9c8ee9bc1a4d84cf26e4974ed56f614daa96fa9b6814af9a8b2"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "84a03a8831386009c89b0ff0df5e8788e5fb1d92f673338504d52806aa70e371"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c00704effaf731d79523f594d68861320d818e27f0fc12c3c481be92ced32a10"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d8c6dbba49894666843bd15b7e26424c596b79ddd4cd0f25a98a4b24fbdcac21"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [
+          6
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "91ed440664503fc0f5231ac5730b058200377bb9298e383eabb2a34b8d582c80"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [
+          7
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "88d02b5ac348acfb8efceaf40981da885c9fe03e6603f0cab0fe1bac85009b00"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [
+          8
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dbb914b06504392541df1bc392ab557bd44e04b33fcaf81971209e918a102e5d"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [
+          9
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3f58f4da6a596a218e37d664be01199c65c11c2aa4e894d00b37ca9109ac4fcb"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [
+          10
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c30b995054a5b7ea0fe098e199f8647ad639b2f45d4f31826ced147394411ad4"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [
+          11
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2b1e3e5ae8ed3934b10592a02c9c773a4c1fdeaae2bc36a4c75d284f39504f14"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [
+          12
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "85726676f37418e9eadc4197aa0fbf6393d23e648f633357d00389a0e40e1298"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [
+          13
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "55ad6711ab7ec27650a6dbad79272586c2345b16e6fb95593c06fc64a171a0d0"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [
+          14
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ffc56e8259fbe2879d28bd95dd7c23d84346e9d3f1884c2daba7c8d8667a8f4e"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [
+          15
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4320d22136aa69eff951a09c7e9da9b5cfe3ebeb95fd04093aee7f21fead73b0"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [
+          16
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "094e2f899e572ef56ae0b8142882cc9ef3e87ae442702bb866379aa0a14e083f"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [
+          17
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f8b18860b4ab005a550cdd09828ec58212fab9d001db452215b177b2918699f1"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [
+          18
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a8a8d605d98a1507d05951e45dc3b4cb2eac0bb5ad5b53cda813451790c06c3c"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [
+          19
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ee42616a69ecc748bb8519d97c20a2c1707252c2c893e31d4b0483f215f07454"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [
+          20
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "38b49c31505d5e1f8dd8f3dcc1c77d118a81227c8fb84313b3676c113fea25a4"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [
+          21
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "54d3f129e616dd2dbfb98e6594f3052e801394eb7f4c4c1707dcd68dfebce0d5"
+      },
+      {
+        "anchor": "p22",
+        "verseNumbers": [
+          22
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d8cf15a39690f7020f3464fb5ae7699b41a48dbe2f45ff2b8e4e69565bdef1cc"
+      },
+      {
+        "anchor": "p23",
+        "verseNumbers": [
+          23
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "19be126e33be8e965eacdd278d5b197caba09b207e5ca62bab0ce0726bec445a"
+      },
+      {
+        "anchor": "p24",
+        "verseNumbers": [
+          24
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c19fbff576caf8302304010e748cd42bb9f3a0db5a33d535bed023bacc8082ef"
+      },
+      {
+        "anchor": "p25",
+        "verseNumbers": [
+          25
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0dff2e9cf1a5e1394fd699b308cb92fcc177b39018aa260a8f014afd062156d5"
+      },
+      {
+        "anchor": "p26",
+        "verseNumbers": [
+          26
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d9512f8252b35af02d546f8d06e54282f8840e6a557dc1b4e114ef09a4b5ea5c"
+      },
+      {
+        "anchor": "p27",
+        "verseNumbers": [
+          27
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a94391696b2921a3a41511a8dd8b0664ef62395c8ea6bfc28e0ccfde0c46f686"
+      },
+      {
+        "anchor": "p28",
+        "verseNumbers": [
+          28
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "52d62cef978a4b6dd23cbab0ae34fdcde189fe4b64ea2a4050efb92a5d9a7491"
+      },
+      {
+        "anchor": "p29",
+        "verseNumbers": [
+          29
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a193facb5d29b5be869f46bf5ea82739c3e7d440cd5e9b4054f327a5eac1aa5a"
+      },
+      {
+        "anchor": "p30",
+        "verseNumbers": [
+          30
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "286802806b2213283abd35f8e9dfdddd274aae3e65bbd1d48b6356616e9327c7"
+      },
+      {
+        "anchor": "p31",
+        "verseNumbers": [
+          31
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3580ad4ba20fd8179e8d9ac422ed72093d940a808b66b7a92f68eb69aa6edb2a"
+      },
+      {
+        "anchor": "p32",
+        "verseNumbers": [
+          32
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e11d34acf187b0bb1b76098baa95eabe03303665af3478755038cfd70b54775b"
+      },
+      {
+        "anchor": "p33",
+        "verseNumbers": [
+          33
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bf623d17030d0a38763bb20c262a601c8d0667e4f3a898b57804c90d1574fbce"
+      },
+      {
+        "anchor": "p34",
+        "verseNumbers": [
+          34
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "638fecafbd1e746279d4bf830ddfe53f8c6a72cb3ab5d522c74f27284786ebf6"
+      },
+      {
+        "anchor": "p35",
+        "verseNumbers": [
+          35
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "641fc3358bf67b5494d5262f49a92b0878dbf3c46d517488cc7124967bd56856"
+      },
+      {
+        "anchor": "p36",
+        "verseNumbers": [
+          36
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "21ad533fb91291f39e404605bbcdf60f8c0a9376c85260115af1c1011df54a77"
+      },
+      {
+        "anchor": "p37",
+        "verseNumbers": [
+          37
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1f7d4a5b7c069d0cd7f7961b0ee4d4e9498451bc14c62000d27ce3bec06fe510"
+      },
+      {
+        "anchor": "p38",
+        "verseNumbers": [
+          38
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3c201ba00f80f451feb666f118dbfea11db0ff9c1933d65b7c3d8db8bb3bd2db"
+      },
+      {
+        "anchor": "p39",
+        "verseNumbers": [
+          39
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4799141fef9dbda246767fb91e85f6a7da27a353ce60c45d41f264fee5beb706"
+      },
+      {
+        "anchor": "p40",
+        "verseNumbers": [
+          40
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c60a09b399437ddba0d82be5d302fc06c7af948471c290a6c32811f1ace96e04"
+      },
+      {
+        "anchor": "p41",
+        "verseNumbers": [
+          41
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d2a9508114d2c8677e319650fddea8931a0d2f340028ebf38fb35cc8de4239fd"
+      },
+      {
+        "anchor": "p42",
+        "verseNumbers": [
+          42
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5e43c85ccf28c0520d0d7843ad5f0f0cc81e90e29f391d67908cb2df9a48a296"
+      },
+      {
+        "anchor": "p43",
+        "verseNumbers": [
+          43
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dcdccb2e062f7bc6dcf397c145c666492095a532ac9f8c58a4aad8e11e0eb269"
+      },
+      {
+        "anchor": "p44",
+        "verseNumbers": [
+          44
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5e8325a79f4173c6d06fc75bafb7848fdced7470393acc94e98e7a043d81a79c"
+      },
+      {
+        "anchor": "p45",
+        "verseNumbers": [
+          45
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8ea26e541924fa9c391e93f344d14e36104c355d227260b13a8342b42b21b1b2"
+      },
+      {
+        "anchor": "note_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "234c52fd01b5147475a1eae840bf14a3a44de2323497ef8b421c845dfae0b634"
+      },
+      {
+        "anchor": "note1_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "759ab8292d63ce72e1374d5ab05c6cb0346965a12efc0a4cc59af1178af38fae"
+      },
+      {
+        "anchor": "note2_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7e63978b255fa0fd41980aa0820a708dbc52f27c64b985fe411a31061edde0da"
+      },
+      {
+        "anchor": "note3_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2e65ec99d151ed3ac8430137d600091b75bcdde739d61c65a631b8421d9b417b"
+      },
+      {
+        "anchor": "note4_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f1cdd0d08a8f1294aee6108b56faed984367193b681149565f6ead798aa994f0"
+      },
+      {
+        "anchor": "note4_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9c630fc29f374c96d03b3d6f262f369178592c4d00756305de37a80253448987"
+      },
+      {
+        "anchor": "note4_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6fbb134cf3ad57701cc23d7d66185c139b6505609ff460960d75ac1e41e61841"
+      },
+      {
+        "anchor": "note4_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c457c5f9bd8d7cbdc145f285b4579c8d75276e1a194d83e1269c349b529bbc04"
+      },
+      {
+        "anchor": "note5_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "bb9edb5f83b5771b527b674a19e1aa01e8105f73488a3f2e48a45fdacdebab2e"
+      },
+      {
+        "anchor": "note5_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "170a40f583f8134044c25036d44834b47c7db6feb7d75dc3cc3702934919a45a"
+      },
+      {
+        "anchor": "note6_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9fb6af05744e054ee84e71d1114cf517fa9dd9f60d75a23c6f5e3e6bb697c683"
+      },
+      {
+        "anchor": "note6_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b2af1a7fda17bf8101c6b40a7e6b20640dace174a740024bf9bd2bdb799af2f3"
+      },
+      {
+        "anchor": "note6_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "91378128d3abf61d459f6938c60f44c4068cb16fe83d59c076049d7ae4967f40"
+      },
+      {
+        "anchor": "note8_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "83462577a309d6ba3c3c0efa76244aa08373e57668cfb98041adcef6fadcdf6f"
+      },
+      {
+        "anchor": "note9_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9312bcce6ba187687f5f34ae5c5ebe1f4fd10533ee282f295d9b8cc060c985fb"
+      },
+      {
+        "anchor": "note10_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "bb9edb5f83b5771b527b674a19e1aa01e8105f73488a3f2e48a45fdacdebab2e"
+      },
+      {
+        "anchor": "note10_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "36c54b2c2b7c536627e4ff53f27884c5bab1a0789495a580c8b6b82220f037e9"
+      },
+      {
+        "anchor": "note12_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f545d79da68d4d80dda47cb38ad32eebf14cced1eff8f233e25dd1595d8cc7ba"
+      },
+      {
+        "anchor": "note12_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "28c9ff4c8fdfdaa178216d662ec1390b836006a9959642112cd6514e44970e28"
+      },
+      {
+        "anchor": "note14_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fb6b983a40503aabd922b90e624448075e4e81567ca231cb18e0fe7452aa5612"
+      },
+      {
+        "anchor": "note15_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1a9c01ba3e8ef4379e3a221dbc4d45a8115161d90cd9bfa6430c1737b309bbda"
+      },
+      {
+        "anchor": "note15_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9fd3f762de09a2a6db20285684542a5e6eb1a7b10b0f709d696659f80a6e1117"
+      },
+      {
+        "anchor": "note15_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5fb28294d7c34c0219e7182ab50bd5a963fe4a5613aae8ed2af650f0f659e2fd"
+      },
+      {
+        "anchor": "note15_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6fbb134cf3ad57701cc23d7d66185c139b6505609ff460960d75ac1e41e61841"
+      },
+      {
+        "anchor": "note15_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "50a5e0ffa58744219dce0d0a7b4ce22f4a6ca9f533d8e603d06b1f0ba14bf17d"
+      },
+      {
+        "anchor": "note17_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9336f66e2bb73640c1d9958e1d726314284586972005c9501e77dfe60f808cac"
+      },
+      {
+        "anchor": "note21_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fb6b983a40503aabd922b90e624448075e4e81567ca231cb18e0fe7452aa5612"
+      },
+      {
+        "anchor": "note22_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1754b99c3658e03be62efec7d4335f3534147084f53f91c067a8d7cd206c98a3"
+      },
+      {
+        "anchor": "note22_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7de0ca31dd4143a46cf1688601c12d3d0ef60437a75d0f3bd50ecbf81ae7ef96"
+      },
+      {
+        "anchor": "note23_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6930ed9790c24c18778d4af6dceb2c23dd735db0314a7ebcf8a55ebe9d53c354"
+      },
+      {
+        "anchor": "note24_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f9ea6f16a8a81c684b94bfd179ca2bd26e781eb40ac417e0c0571bb7667ed720"
+      },
+      {
+        "anchor": "note24_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "74c9b3953eadb9e317873bac29ee659f184cabe94d3649715d4b2c05cc992c81"
+      },
+      {
+        "anchor": "note25_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9c515f0a420aac9ae38c2866bb8293f4c9dffb1f6383d91657cd09f4cf2cbfb6"
+      },
+      {
+        "anchor": "note26_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e2699158a8825f9cf7fe053a10b7dafefd8af888b3b22b13ae05be1179f36168"
+      },
+      {
+        "anchor": "note27_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1754b99c3658e03be62efec7d4335f3534147084f53f91c067a8d7cd206c98a3"
+      },
+      {
+        "anchor": "note30_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "79cf23d75ea3371544139fd9e0fc32142dfc68d0f7486595a2c83db0016f4fe3"
+      },
+      {
+        "anchor": "note31_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9c515f0a420aac9ae38c2866bb8293f4c9dffb1f6383d91657cd09f4cf2cbfb6"
+      },
+      {
+        "anchor": "note34_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "672d53936adcd061200dca066bb8c9d6e98d9b55c25fe9e1dca60bd3e8982b25"
+      },
+      {
+        "anchor": "note34_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fb4311ba4016e066761a71eb8014a4733124e682e4a28a7fdfee5736f1a296c4"
+      },
+      {
+        "anchor": "note34_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "61e74539af39ddc723597c49c4db3c33a75b5c4569c4bcdfb7a57b44d87fb864"
+      },
+      {
+        "anchor": "note38_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "37d33a979379ca52de4dc2ebb15eb51b0492dff22d74681880d88073e54a974e"
+      },
+      {
+        "anchor": "note39_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "105b0849ef26f482624fe9391512c5074a2b09d7e83054748d7643632c4b83f2"
+      },
+      {
+        "anchor": "note40_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5d1669fea2d7e4f4ba24f6b00ae18cf4e595f3e604b31aaf1c4f3cdfbff2b03b"
+      },
+      {
+        "anchor": "note40_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "16cfabb79712f951580d5b58e2e7a82d357b2f50981af27466121c7ea7cc9f4d"
+      },
+      {
+        "anchor": "note41_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2dfaaaab47ef449507b2fd8b71dba335aaa0cc9e1484a9ada9109ce22b038e44"
+      },
+      {
+        "anchor": "note43_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "38513749d8917aec9f85301e61992668e567cd2d1c65d2d0114429998b62711c"
+      },
+      {
+        "anchor": "note45_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "05b11495c2f66469ee858c24113e317be7b82d8e641014169fa202ebfe052e6f"
+      }
+    ]
+  },
+  {
+    "id": "luke3",
+    "path": "/study/scriptures/nt/luke/3",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "4035c5a470e31f781517dc9dc2b3fa15c15808ad197424d37ae3178f09dd179e",
+    "canonicalHtmlSha256": "366836a1d8f96a93119756b904ed40ad9a818e41969c1e7d0a56ff1dc31a1e88",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title_number1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dfdb65bb4d966fe9475866f938e6c1c308e6385c4993de245aab47674daa30d6"
+      },
+      {
+        "anchor": "study_summary1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3c109d57e866d741abe6e601c15b3440279a703d9363aaa32a1e536af7db0695"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e12b5773809f48864d5e8c4d62385ddb883eee1f1ffc1c61449d649557e32d80"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "54aa6844bbbc4f1d14bc410985f0aae876f44d3d945c4aeff6e0124bdf3d8402"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "38b14ac77acd3c4328853f8e7e190b38f483a87dcebeae2430560e2fff2bebc0"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d5f40cad3559566908142ab4586c4fe626252089adee317fbdcbb691ab396f56"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "03e2afb522a1aa96ca912b658efc846276e14989f31fbf9ac4cd048d6b3e13cc"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [
+          6
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b8367f926f63be2cb332ed759119706961a1bf5d3873e4fe0d5e916a7298ed8a"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [
+          7
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8b9321ebd12bee4a5f0baae72c9b1731423f8b065a80ce48d6789d433418a4cf"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [
+          8
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "79b71ced2cf167b4497f290e189c4d2d85681036927f2b81e00c634c229a62c8"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [
+          9
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3712f99859a6c7f742098b8fe7a5aa0b4e4ae43e687460f48e8c7e70c1337679"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [
+          10
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a10aaa9aeae20438a00956307351f15e4c74dd5f6fda47bbd490a60da484b34e"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [
+          11
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "644a13df42f36c2d50b6a655dc51a315d84578931f4a7835e5416151685b2468"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [
+          12
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "05d9d453fe8e4d325b87d20a894cb1225cf28b92b88da5acc89c06d1f5064656"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [
+          13
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "893481e0f4d5fa153e2769d7e0de4a856c5fffce2f56732ca6bd90ada84e4151"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [
+          14
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b4be2681b64be9fffa679a8bb02ca841fc213a8ef8801d9b2ec18b80f63ad16a"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [
+          15
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "94f81f88ce3288dcaf2550b0e253f89afb6fd49d85fa77dda83fa86cd49453b5"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [
+          16
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "253a51ff763709edbfaa1ccd6de29d0849662630410ca8cc5c87d0d5fb11df97"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [
+          17
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2b2d77a82d1ecee06c2fb94e7173f3c40f52cc6265acf511d4e1a66e58fb7540"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [
+          18
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1506c16ffb48bc3f9593b9474085747cad9477bb095643b5d535d6dd14fa2e00"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [
+          19
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "058f66ae87f4712355a3d72954d061b92eb3a1a2ca49c732717bac2631cc24dc"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [
+          20
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "718ac3f70a5d1a9018c089221aff76a9a6490695c3d230aa4d5ccd3b64ffc269"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [
+          21
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2571b7afc6cc5efcd278649fe868d9598d7d2e910c8e9e190aec31baf0dfe56f"
+      },
+      {
+        "anchor": "p22",
+        "verseNumbers": [
+          22
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8e73b7a08281276f0a5cb8a972ffc6695a87a0028ea2bfe0402dadcd619b8d4d"
+      },
+      {
+        "anchor": "p23",
+        "verseNumbers": [
+          23
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "57cd7348d17ae40a24563a8d6b3a6e1ed27522984abd8712fbdbc9b722c6b384"
+      },
+      {
+        "anchor": "p24",
+        "verseNumbers": [
+          24
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2e1faca5d1ed66a7974aadb72055b2c1a42d0909bd770d1e3f85b1aee68e2dab"
+      },
+      {
+        "anchor": "p25",
+        "verseNumbers": [
+          25
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c9ff460e919d0e5c3304ec0b677ce0dbffb285d9a4b8b61a90882a7e45209d22"
+      },
+      {
+        "anchor": "p26",
+        "verseNumbers": [
+          26
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2c8a0432d32a1cd536ba08c921c752099bf8a3833bb41680b6246b403effca54"
+      },
+      {
+        "anchor": "p27",
+        "verseNumbers": [
+          27
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bd7088b494d27741fa2781bf63e9183d4bfe1c5363fa6a08eed0e2860cab23d2"
+      },
+      {
+        "anchor": "p28",
+        "verseNumbers": [
+          28
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5c028e72502df655a21be5b61cbbe9cea9a25f85bedeb9cd934b1eb21e10f381"
+      },
+      {
+        "anchor": "p29",
+        "verseNumbers": [
+          29
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6a19810a04ead7e51c31489c7aab22fcb86f155057e108f2e03a8404ac936294"
+      },
+      {
+        "anchor": "p30",
+        "verseNumbers": [
+          30
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8972ffa8532a8618e35ad1b5ad08b0d50ee3132b4056d90bc8cfa343f9e3ae9b"
+      },
+      {
+        "anchor": "p31",
+        "verseNumbers": [
+          31
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fc5056cf898ca223ca61a658b7751151ed0679c254a99b7fc6da38afea48cc35"
+      },
+      {
+        "anchor": "p32",
+        "verseNumbers": [
+          32
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "38d6cd935c14b3eb18db989beba1eb73f45bb7a330e6d674b7711d571faa6ea0"
+      },
+      {
+        "anchor": "p33",
+        "verseNumbers": [
+          33
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "34b5688e67a0f5e11f48992ff1d57eda0d54c2802bc4594b1e8e2e80150b37b5"
+      },
+      {
+        "anchor": "p34",
+        "verseNumbers": [
+          34
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ac0e6dcee6c5d363a52fb4f12bda1a2c100a18b69758e04d608807459ff3d428"
+      },
+      {
+        "anchor": "p35",
+        "verseNumbers": [
+          35
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8fa3d9908aba24ab90a0caa34794fb308f82c388fcb16a66ab54c56939273572"
+      },
+      {
+        "anchor": "p36",
+        "verseNumbers": [
+          36
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3631e1d3be4515ca7a0798d143f65ca81c70ea507807ef3ecfaf1d6b84ec627f"
+      },
+      {
+        "anchor": "p37",
+        "verseNumbers": [
+          37
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "162987a386c2a4f256522f35d09557765afe953882e8e8a6c07ae0593d558362"
+      },
+      {
+        "anchor": "p38",
+        "verseNumbers": [
+          38
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2f133f813b5292cdf23ebc01b5e42b3d3b97171a7d25300543926a7f4522cf32"
+      },
+      {
+        "anchor": "note1_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "aa163b722a0acffeafc99572ecdacb525ef7c444502d9064252e8ab4bc8f9fa5"
+      },
+      {
+        "anchor": "note2_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2c45ff5180c38f2c30013c99eea997cd8cbd3b4cd4e439e0aa430301fc90156e"
+      },
+      {
+        "anchor": "note2_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ca161dbdf539ceab0a6e2d56ac1d9eb2aa304b737237dc5879697eb67392b129"
+      },
+      {
+        "anchor": "note3_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9c630fc29f374c96d03b3d6f262f369178592c4d00756305de37a80253448987"
+      },
+      {
+        "anchor": "note3_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c457c5f9bd8d7cbdc145f285b4579c8d75276e1a194d83e1269c349b529bbc04"
+      },
+      {
+        "anchor": "note4_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "15c044f1b312cfbefc5cf284c9c6d444388dc4c491e01513970efff582da8fef"
+      },
+      {
+        "anchor": "note4_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a76d2b4f1a59ff8f3c2d650beb83609ee5e41c7097e0af2df9ca55ee1400bb52"
+      },
+      {
+        "anchor": "note5_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e86214fe6c6f328b07736ac5a1a564f3abdd982dc5fd8f871a6e1c0ad0c55bf2"
+      },
+      {
+        "anchor": "note6_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "542a7c34f23d574b00c34dea5cbba157091f72f6473e472cada4bea81e92fcbb"
+      },
+      {
+        "anchor": "note7_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f04f834070e2e8542e3ebd3d1a5dae7e3a3e82696921322c18fe269735110d29"
+      },
+      {
+        "anchor": "note8_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "81b984f3a1b853d07ddb67952b95c338052648b3b1461d643c27102f462194eb"
+      },
+      {
+        "anchor": "note8_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b6103cb1d887ce4b1e4195982d294603d6d22d509a95ce24ca59624e2fbcc8d0"
+      },
+      {
+        "anchor": "note8_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6fbb134cf3ad57701cc23d7d66185c139b6505609ff460960d75ac1e41e61841"
+      },
+      {
+        "anchor": "note8_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "dc06d8fa165eb3e6f8e856a730d4c5bd996a54cc1496189a857abb2bb387f770"
+      },
+      {
+        "anchor": "note8_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "054125f7106d1764e6cb8ae3314a50a2c5f97c385c4a21998f95a7aebb19b3b8"
+      },
+      {
+        "anchor": "note9_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a31d3a20aa38920fdbb902471ddc7475fcf74768edef9c34c2299b234489b0a1"
+      },
+      {
+        "anchor": "note9_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "237f97a3e846ead455dbc31df9c91b10018a2df817f5aebae3db70e9ad4c6ad2"
+      },
+      {
+        "anchor": "note11_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9406987fe3db37dc2e1bbe442ad4497737584c7957ef7fc6c7b856c05e566157"
+      },
+      {
+        "anchor": "note11_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ceaa6b3033c91680113c5f8ac34b8cf5fb71bdc44436bef7076b6e971feb645b"
+      },
+      {
+        "anchor": "note12_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5c778c2fed16ddf5cb9b93ef72619469a13646bea3079ca85e9cc488a9fe7281"
+      },
+      {
+        "anchor": "note13_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "cee7786b34acc5f535da64bf90be5c30be40ca0b1a10bc2e55cd90d68b07380a"
+      },
+      {
+        "anchor": "note14_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "9f9b5628362ac404278ef337d921a96d03843a28889abb266b73f1faf696263a"
+      },
+      {
+        "anchor": "note14_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "cc042fe9d94e3918b8923e6db13a2c80cdcb981f42c413285b3cc29fc1e88e86"
+      },
+      {
+        "anchor": "note14_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e099ff6e8fa5a3613144e013b9c6a34f8560d900e0e1c360f1e5343623966665"
+      },
+      {
+        "anchor": "note15_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5695fe788914cd913bfd4e8b0882b3b041a3805cf68b4b379f1aba8acce47254"
+      },
+      {
+        "anchor": "note15_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "08f4ea04b72772e0c282fb6f8f94a1b50fc3a13b72ce8d5db227d64a70decdc1"
+      },
+      {
+        "anchor": "note16_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f789566cf667026f3b6bec7eb0fb9c52f6bca198e2b0ce08c45cba5b81c49bfa"
+      },
+      {
+        "anchor": "note17_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ca6fd1f27b4d8f810cfc1b39325d664e9e1ceb29a0a1290d38694f518ca6b4eb"
+      },
+      {
+        "anchor": "note17_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "04db75b50555442dba4fb18d676d3b31c829083a086e5acfe8a537667715a889"
+      },
+      {
+        "anchor": "note17_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c2cf6d5d7406aa384a6a1a551019ae07430dcba6d0d2c167aac8841429e43e8e"
+      },
+      {
+        "anchor": "note19_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c4d75c747ecb199241b6939ee7af2f82c0c2b2b416876692002de432bb61ea1f"
+      },
+      {
+        "anchor": "note21_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a121d973b7d447fbc819bc1a5204262407a09e5455f35ad2cb5d87abfef971e1"
+      },
+      {
+        "anchor": "note22_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "4e0fa0a4fd4e2a0d31909c24418f0fe54e088ba3c6f1c7f36e700c817045af23"
+      },
+      {
+        "anchor": "note22_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "36c54b2c2b7c536627e4ff53f27884c5bab1a0789495a580c8b6b82220f037e9"
+      },
+      {
+        "anchor": "note23_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "50308abde90badcd74f48368682df4f5ba28472965228a9b768fc442edd17a1e"
+      },
+      {
+        "anchor": "note23_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5916f1a169017b2877bef038b94942aac5557a4c46bded4bae2f18eded596a6d"
+      },
+      {
+        "anchor": "note23_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "125027b25f4420f15996547a5251f4ff1f668f8e59789d1eadca4c51ed097825"
+      },
+      {
+        "anchor": "note33_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "17a071c013f5707e7e4e0564ec5e37ed00c4344ec31e903a4ce02f9de57ff810"
+      },
+      {
+        "anchor": "note33_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ec8f3780787b1922cd2a618435f0451e4f3b231b6a181bbe87a8a266060dd735"
+      },
+      {
+        "anchor": "note34_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "402a36edf851275f1b65f3c6d0f15f5f45e87dc1e9d484c2a71cbfe13474065f"
+      },
+      {
+        "anchor": "note36_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "69832ee72fd7774de0dd34b360f72658bb1565d1e0692524597939684bd254eb"
+      },
+      {
+        "anchor": "note38_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "dfcf36cb49e8bbce5c4dc4eeb878c3693abbae55971d92e6d4fb27f2608ed9d8"
+      },
+      {
+        "anchor": "note38_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6b1c3e992f0b93718f949bcb930df7827b746fe25cede07556e6cabf7012a3d2"
+      },
+      {
+        "anchor": "note38_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "96816464056c276f2f71c41312cb0dd1171504ae8651b23daabafd0517556dfd"
+      },
+      {
+        "anchor": "note38_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "818f40e3816f144b0ac176df1fbc973ccc3ca973d33b8f2149d13cfa7f604480"
+      }
+    ]
+  },
+  {
+    "id": "gs-mark",
+    "path": "/study/scriptures/gs/mark",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "6fe0cb0368d2e2128dd9f01498b961155f4c48d2b9182edf8cfde4d362c58e78",
+    "canonicalHtmlSha256": "bdae16c2b020d4a5fb0d230f663a498b51e567f5b719c0803e718e101df542a4",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d7cda0ca2c8586e512c425368fcb2bba62e81475bfceb4284f4906de8ec242bc"
+      },
+      {
+        "anchor": "title2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e1e7448bf03af60f8ceb62ace2fa68cab69d58fcf8c9f50c33513b098e64a222"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "30f01ac09b53d9ecc87deb62c36abcd554dd75188269a8144929c31f0c3b4a8d"
+      },
+      {
+        "anchor": "title3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ebe43ab0fb1ff3662726746e19e1b8fb6358ff8198c2db28843fb14cb3f6c8de"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8054ddd0af3b32ea5457634ee3f2a2b5efd2a748155783115afc1b70af43ac21"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "19ce0ed89ae45bff943afae289bd7f4173cc3224e1f3671b555148ff85b45c36"
+      }
+    ]
+  },
+  {
+    "id": "moro6",
+    "path": "/study/scriptures/bofm/moro/6",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "19e8e1aa5b2c7e31cbe689386ee473c9df52cb626a45981a80efd2893b30ee7d",
+    "canonicalHtmlSha256": "800324bd9ad545a6d927bc523148022f84b87cbb348493003f5a3c0d3965b2ec",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4d36ef0271c8c643f9f0313280a2c61712c2e2cb5ce7058f909da29e0317a836"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1128619aac4a2a3306c3414be2803e411c20741147f0c4e56a630745d75ff7da"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2554f968af99ac0ef784b0f9a6af7e44ddfa7ce654bc2e0d7497e4577dfd05ae"
+      }
+    ]
+  },
+  {
+    "id": "nelson",
+    "path": "/study/general-conference/2019/04/36nelson",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "9074ba8d3c49298d10fa04e39e6854c151b995eccdd7ad1cda7a1b79eab5a7f5",
+    "canonicalHtmlSha256": "7e3f2d4eb97679b09ec40a8a6869b96e740229610fe82ec91765d9e297a852fe",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "60968f1e4f373d6f938ddf96c56253bb7787a428c0c0139e2a5764e8fda5f2af"
+      },
+      {
+        "anchor": "author1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5654130c75df41bc8150c6ea18ccd4b8d3421b927a2825f2d43c7bdbcbae6e3f"
+      },
+      {
+        "anchor": "kicker1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7580e390e1906f9bb27df4d293c140e2d394c1e6b06afc52c5600d7d791ef31b"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bcd27779704f65da227cc1364e71cc60c5f7e0f849d171853ca7ab318131c307"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "56931a332fc198942cddf7501b900bf5df31bfa7237862e01dd35cb5bf01bdad"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "981fd80cb17efecd88327dcf5ff5403e462f0fed48534d912443cec0adbe0993"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "853a1d86d0ad57bbb5f3b31de6f6192208cd9fc74ac29fd11864c4c5dbaf573e"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "13ce56afb8a23a8081c8d5c67fb81211403ea1492dcf3c92e032c48ff31bb442"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e07b91658965c74dd6e5f2c43fdd17059863e234b043cfdda156086c62ddf1f8"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "477d005959d98b79c65ef8e971df7020b3ca606694308e64f5b96eef31cede9b"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8c513475df5f423b89cb73a334f85a0609c9624452ca0fc0f4fdec68e6df2354"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f91444dc3db8861e75c4077bfc833fd882ba592c0fc4cec1a1ae02442cc3648f"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e91c27376d89f9a367369807e6754f786eb07c852221ba8b914c121d35cb138f"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cfba259fab0e50e556de14ca9397c7e72eddbeee665b99e61b9da296014d56d6"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4c1e9ad0583eb097f46aa1fe406415abebd6cc0d906ebc00654123b5906a0cf6"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "45bb880f2f72e50637c72c119ada2555598783b9e06475826eeba38bdded7b5a"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "377220b650cb2f6a3a11be500264208d26d5c2f5ae289d4870298b746261e40a"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7451903a8a031ca93236a390ed5d78144847bb1a1ea5ff8d8740cbe19d24105e"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3feed17064c6739667bd6ebccc8b78e124c1fa448006192f7b12fe17bf825af0"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9d7cbcc32e97d1e8ef2acd6e353837c0285fbcb896b477b7662a4601a1e9a9a2"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d3cfee4ecd2b554e96d1613316e0cfcba96edc68bf33f87ebe38d566912bc294"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e8dbbc9120a29108326e7359299f52a68a8ccfa35b79b0754398090e9abfdfd0"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ac4d4eca49015a9318424fe83d39755a5679588a2fc6c5433c2d0c3cc27da57c"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7e6559cb0eeb627867d2173acef0fbafb0a9aeb31316a02f0cbb429f5b704c3b"
+      },
+      {
+        "anchor": "p22",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "872d01cae7680363880770372fbda07c95426b3692f27116605872d85feec9bd"
+      },
+      {
+        "anchor": "p23",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e9b33f3dbcdd88703caad2fc0f7d732a33652064ced1facf5434d2fa40ce1f48"
+      },
+      {
+        "anchor": "p24",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "09282c0c32e202edbd308a3d06a7e6f0a4c7ab3b817295d194ac02a7f22182f4"
+      },
+      {
+        "anchor": "p25",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7ba8773a4ff616c92f68fa90c8f19d746b5a22e9ba14177ee97be174268b9aa6"
+      },
+      {
+        "anchor": "p26",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "41630065bfcf8c5fcd1ca48eed74ebebe3e6d3b85d817a69737a5aa264d13145"
+      },
+      {
+        "anchor": "note1_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f469bd6593c14bb9bc949fb7184c145ecd9ae67aa27c8664a647553e04bab444"
+      },
+      {
+        "anchor": "note2_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "06711328794f345fc7a26ab54009e9886724b381a0e3aac848b992216427d0a1"
+      },
+      {
+        "anchor": "note3_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6cd4891418e006b582101a7cab0c468b89e3d2b07d35f32810020c276c735374"
+      },
+      {
+        "anchor": "note4_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "afe542ad07ff7f580e09444c4a38c0b609d12562c622fa92293f34ad5e0fc98c"
+      },
+      {
+        "anchor": "note5_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e443e087919ee2e9ec50c51c7a4e19843d25a5b56100d2658cb90709d5803229"
+      },
+      {
+        "anchor": "note6_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "72f9697584836b270af44a6d50fe84ab2136a1130ec8422c04023fd44123161b"
+      },
+      {
+        "anchor": "note7_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "09d804064977b39ad2729f62af10a97cf8bd024e889851432b5fdd1438932529"
+      },
+      {
+        "anchor": "note8_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2fd0ed9e95de35e6c60a9638f576b26fd11178a3b7c191f081b7e9367f597e5c"
+      },
+      {
+        "anchor": "note9_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "d9595719fb65f0b979b4dca47628eb32b9113c6d0f737174032dd03f57ed6f2b"
+      },
+      {
+        "anchor": "note10_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "5afb4bfe018f798ecbea21664349410d3809cc1e972356ffe5365b01760cbe64"
+      },
+      {
+        "anchor": "note11_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "720a571aa1e0979b08fe0c4865dbd74678672eb412667cc2273471456c7d6d1b"
+      },
+      {
+        "anchor": "note12_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "be6d2ebb0d0e9ca1f0d0aba5ec906fdbb3db4a98ab5f0c6e626a82abe455a8fa"
+      },
+      {
+        "anchor": "note13_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "25ee1eadd5133acee0b64d7a34e63f469b61ebf858e3b936fb60405578483f4d"
+      },
+      {
+        "anchor": "note14_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7f0e9e1f99406a3159d674ca7ec8c285b2feddcfab117a9e3b233efd40832ab1"
+      },
+      {
+        "anchor": "note15_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6cb4a7c9e5e22b09e19950c69443d5196e1d1fce9d3cbb63d3f6245d77abe8c4"
+      },
+      {
+        "anchor": "note16_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a879d1f39eb94d7508c68272468f33f138a3adabf0c5c4d2fba8fc9b5ff0a23d"
+      },
+      {
+        "anchor": "note17_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2fd9a1e25fdef7b38923c27ecf2578a462781d3af3f9489f7d871c6b014bb410"
+      }
+    ]
+  },
+  {
+    "id": "mosiah18",
+    "path": "/study/scriptures/bofm/mosiah/18",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "af4223ffd1fe22e6f432d9b18fdc17ab336be09a7ee6d7fba4e37f6d7d6afef5",
+    "canonicalHtmlSha256": "edb5851c982a4782f62b5836e0db4d0d71d6160a1a099e1812bb0c83f7f1ae9f",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p10",
+        "verseNumbers": [
+          10
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9ff407001babcb29b837948806929032e4e5f9a9e4cc4d15b3b5cdcb08e8c1dd"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [
+          13
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b920864435c1fcee4e73522aa1e16f54a21b04e73168e573c649b2e64a2e4bd8"
+      }
+    ]
+  },
+  {
+    "id": "dc13",
+    "path": "/study/scriptures/dc-testament/dc/13",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "2d969d1c1e9ad209263394119d835d0661ae2e1c7a9261a5a64f05a1282f023e",
+    "canonicalHtmlSha256": "0f6df676280fa0c28a4954c64e040aeb3db034b4d2beef7d4f1740d386f6bb2d",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5ed2830ff4b565737260b1d6ab081f60d783a4a85eabe630d3acbad7da1a0b82"
+      }
+    ]
+  },
+  {
+    "id": "dc20",
+    "path": "/study/scriptures/dc-testament/dc/20",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "d63d7ce81bf510185345d272eb4e6bfbef108357db6f0afe756f6a2c1e9542e0",
+    "canonicalHtmlSha256": "73fb92fe155749cdde4ce4564e464969b9aceb9fa910b6b36586f77b795d22f7",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p37",
+        "verseNumbers": [
+          37
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8262bd3d341225914c5f6e2bd6af700948955e0f66523466ce5ec46c6eb10b7d"
+      },
+      {
+        "anchor": "p46",
+        "verseNumbers": [
+          46
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d2794b46781c3b13d40c441feb824f7a12d8f1951de643b5a80f3c9524552e13"
+      },
+      {
+        "anchor": "p47",
+        "verseNumbers": [
+          47
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ded4c80a4894f725950f707689753186599551227a3ad302e38e49751353d046"
+      },
+      {
+        "anchor": "p48",
+        "verseNumbers": [
+          48
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b1c4549dcbdd89c586b711a19faa4b8d9f83ada93fd0c3f5085cd2bd81986710"
+      },
+      {
+        "anchor": "p49",
+        "verseNumbers": [
+          49
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "000b01a1bfeb7741a42cae06d4d96700d084a15123a3fefcfa6cf61f23446e0e"
+      },
+      {
+        "anchor": "p50",
+        "verseNumbers": [
+          50
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "849e84f1d93324fc7a3a9b54f562d17daa30f9fa3847c5d9f7b7f345ddac9b31"
+      },
+      {
+        "anchor": "p51",
+        "verseNumbers": [
+          51
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c163655387ec5d08bed9ea4b3d6a1be2633cc8b2f60cb5fe25a40abaf6be5946"
+      },
+      {
+        "anchor": "p52",
+        "verseNumbers": [
+          52
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6605271614f255e8efee308eecadb7ee7f69a1402657a332ab65a5eff14da5fa"
+      },
+      {
+        "anchor": "p53",
+        "verseNumbers": [
+          53
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "97c0a8fad5baec85ce80d46bdbb42a378ba7b87d5a580c44dc6d9883c9f22e4a"
+      },
+      {
+        "anchor": "p54",
+        "verseNumbers": [
+          54
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "86e025119db064453d392533720bc374d65d52fc658ae460294c9f11726b3447"
+      },
+      {
+        "anchor": "p55",
+        "verseNumbers": [
+          55
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "010ae16f957301ba2ebbc0262433392f303b346f4d56ad18aeda6c843a8f8dd7"
+      },
+      {
+        "anchor": "p56",
+        "verseNumbers": [
+          56
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7f8f20d5f763558ace81647b9145d636fbd4aee07518eaa3bd845c8e05d5052a"
+      },
+      {
+        "anchor": "p57",
+        "verseNumbers": [
+          57
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0a832b39cc4858231098737d67e19c1543512dd4426a02a13ef11963d79a9c1d"
+      },
+      {
+        "anchor": "p58",
+        "verseNumbers": [
+          58
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "02aff26abc295e653a01199f6360f9ff63c7c339f777e4607463631c9a51a2bc"
+      },
+      {
+        "anchor": "p59",
+        "verseNumbers": [
+          59
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6b3751044022a95935f7a4113edc038bfdf2b5b81d66d9cb2521e3520b15b3db"
+      },
+      {
+        "anchor": "p60",
+        "verseNumbers": [
+          60
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9edffba861f7b0b974c3f337d61e931cf4594d126af84432d06e5ea1bd0ce117"
+      },
+      {
+        "anchor": "p68",
+        "verseNumbers": [
+          68
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "71f1d79a9ce65095713b0f1e09f9c4afb604b6e85881ed5bfaffb74c51fe402b"
+      },
+      {
+        "anchor": "p69",
+        "verseNumbers": [
+          69
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1e8858f3d3d5e4247be1f09d408c6f10ae9521a8485c437db484bd6db1a153bc"
+      },
+      {
+        "anchor": "p70",
+        "verseNumbers": [
+          70
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "812ab87852a8179a380466ea9d0c88b35c321d6af3933cdc347af632b466bb50"
+      },
+      {
+        "anchor": "p71",
+        "verseNumbers": [
+          71
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e33a4c0b66c523b36d6df801a4c8a4c1f2f480c24613e1cf3f00820bc46a125b"
+      },
+      {
+        "anchor": "p72",
+        "verseNumbers": [
+          72
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ebcb4c0d76f2a086b7c319b72d667f342c2549559efeb51d1d85bb689b367b2e"
+      },
+      {
+        "anchor": "p73",
+        "verseNumbers": [
+          73
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b29c3709d507712bc796d1a70dccef09e603467b846b259b4372987465da7db1"
+      },
+      {
+        "anchor": "p74",
+        "verseNumbers": [
+          74
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3a0631ff9025598fc6c70e17ab8bd7d9f8c7055a55eab7e7aa7ac77dd68ccb4e"
+      }
+    ]
+  },
+  {
+    "id": "dc107",
+    "path": "/study/scriptures/dc-testament/dc/107",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "08c07f7d99dc017462e0087d9b8c03427611cd4c37878f2fd9800fe301fb6352",
+    "canonicalHtmlSha256": "2d65241dd012395c0aa0b2b80baad326b3fb4ece9695577412018c89bc685a06",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p20",
+        "verseNumbers": [
+          20
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f073151c7782798fde327341e3fb6a7088746c2bef9a19819c8d818bec5c2a5a"
+      }
+    ]
+  },
+  {
+    "id": "2ne31",
+    "path": "/study/scriptures/bofm/2-ne/31",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "bcc58c3c4b3f5d792ae6d72971155959ff4539fdda8d0e2ed265408fbfaf6192",
+    "canonicalHtmlSha256": "5af12dfd7b58d74b19b545f2dcb5029de1e0e8142443f6cedc882ffcf2988aaa",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title_number1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "adfe2ea6fbf9dc28e3f0e674bbe3c9818c3e69ae3b81747b7e0be25da63fcc96"
+      },
+      {
+        "anchor": "study_summary1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "70c7b0134290435d2be45975f1c77bff867dca952d8465e7adab971271cb6e8c"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "151adee8a7ae76998c6604dfde38a6ceccd4d9068a3abacf34bfcc13277df2d1"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ab2fbd06e15abdd30d491c6d63e3e5c7011012da03dadaf41e97c08906995789"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cf91e5e89322c3261c9bd7494b39c7cb4f3db0a4aada5962bdee6aa7f446abea"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e405a23bf5290933b2d757a5cb18454ebf71ba218de5d2b4666663bc0bcb02c3"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "557bc0549d2ea486803f6bd8f4219ee0882f21b756695ab0e3d54baca90cbd3e"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [
+          6
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a6bbe944e882d77dc03dc6edd3b9f205cf9b99e0905d794cb849e19416aadbaf"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [
+          7
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "82380c50dc34aa147de8f1a71c7d6b86f35e5ce433ab3244bd8a6192f44dcf5d"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [
+          8
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8022b2b665bef6f690793286fdd633cb11fe83d7775ca58c410e14790bdf511d"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [
+          9
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4609dee2109be0055e1d05c5988376e63a0a836434de44d7e1c1e0ce2ac8b767"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [
+          10
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "90d23e5bd4f8ea6622858b031d8ae88ca8973016a6db3cec8f3915a24d171b0d"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [
+          11
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8679f09f7bb385a82063e106729bbe63a3c14d1122bd19ebb41ff05bab220110"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [
+          12
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fbfb7ab2b08812608db11729afbb28097b4095d8412fe08205fde99a294775e7"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [
+          13
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f56ac20c13d166adcae4fba9004a26e9c9b08aa37d867af7128bd91c4685a970"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [
+          14
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d85fd2901c1be54893406bb1927c7cf44baff5faa25b46ce084e0516327252c5"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [
+          15
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3102c78363c85af7148a241b38ea3a60478daa7387107c7e265bc74951e95e34"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [
+          16
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6a2f95a7c7cce23114fcc6988f41c498ceb012cd8570359bf4186a37c909e9ee"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [
+          17
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9db56e98e71228df0e1be62f5a67357f174c375864229c6b5c0e89ee8690a2eb"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [
+          18
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7568142185aa478c036cbfd3485291f6de036a8791e8fa3fb619195a7a1dea17"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [
+          19
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4007289039894bbe5f6c1877d2d1dd18ebffdef155d58f413f00bc1fdce0ca83"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [
+          20
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a37553ec535ae1d2584464958e8c85379c58a477942675aafd8d4622a5de024a"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [
+          21
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "18297848f0c8deec204dc56112db58869fb603ac38f25f6f2451c0aa9f23d199"
+      },
+      {
+        "anchor": "note1_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "cb8c2e5f422231dd0349b3bbda436ed9463c28d59becb0bee63d8502edee120f"
+      },
+      {
+        "anchor": "note1_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2b3140609c8b501cdb33ae0d7a613ec114d7a2f2a3d18fc38d5f2f25415916be"
+      },
+      {
+        "anchor": "note2_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c53e932731c50bb768c4bdcbb31fadb7ea1c3fd6d370fd9d5f2e55af79265ca8"
+      },
+      {
+        "anchor": "note3_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "eda4ac10093a7f3831040579b4543b9afe33a09e11ae049efe5cbaf01bcb6172"
+      },
+      {
+        "anchor": "note3_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e86df2590a06c46631022bd45f24018deeeb4a0a061e0a3b5426541ec5feca5d"
+      },
+      {
+        "anchor": "note3_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "804d6fb0711d84da6afb61f0b9dfa4f1da9744065a33fec2243bae839af002c3"
+      },
+      {
+        "anchor": "note4_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a47554c92c50256946c7e1b232dbf873d1dbbc94dbfcb2665ec5f2b949c3bc4a"
+      },
+      {
+        "anchor": "note4_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "44ac5c4a2587a87c853c58f6f573e30605e8d802b889bd9ef885399993b07e4d"
+      },
+      {
+        "anchor": "note5_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "0a84ddfbd09bfcb501ae2359cc51c6b8977237f47bd521f8ec65a77e7ac8e940"
+      },
+      {
+        "anchor": "note5_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f1cfad6e07de259676f183c18eb38c153cc18f05e6abec208fa895b13935404f"
+      },
+      {
+        "anchor": "note5_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "42428b4cd1b2489e550bb660d7c37af47385be59f32b91c2114f737a483309a4"
+      },
+      {
+        "anchor": "note7_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "53d233c1602bbcb521483c9d922c8f831e3e10af5f2573784d860a53f2f0f04e"
+      },
+      {
+        "anchor": "note8_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6e0f37b6f4d1211ded8dcc763af74bc936486d36515e860f19e2dd5bc61095be"
+      },
+      {
+        "anchor": "note8_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "36c54b2c2b7c536627e4ff53f27884c5bab1a0789495a580c8b6b82220f037e9"
+      },
+      {
+        "anchor": "note9_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "82f38f7b11eac7c1ae9c77177d12046c8fd08e36b644920ba260cf76cfcff9f7"
+      },
+      {
+        "anchor": "note9_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6570a25b5520568decd136455e83360ec3a9ebcc6792d82808d76ad0fd5835f7"
+      },
+      {
+        "anchor": "note10_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "00988fd03ee0da4aba77e4159fcc946dbf6114abdea4967f7bc7a12a8a2a5260"
+      },
+      {
+        "anchor": "note10_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "8ee1f108e787170e94a5dff3ce98433e5b891be475ac6e78c43cbb4741166f0d"
+      },
+      {
+        "anchor": "note12_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f789566cf667026f3b6bec7eb0fb9c52f6bca198e2b0ce08c45cba5b81c49bfa"
+      },
+      {
+        "anchor": "note12_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "8c5890b8dbbd4245b642c299873e753650d80dcb1191e2ac6e9c0fc67f9da6e3"
+      },
+      {
+        "anchor": "note13_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6822ce41239e7a4fadd5ba507bfe62672298b2da91567dd9c85d756a7df8b421"
+      },
+      {
+        "anchor": "note13_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "71ab7c0b339b567b48cf800971255506b02037ac59ff8f09984d8daeb6819c66"
+      },
+      {
+        "anchor": "note13_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6f6061e38d5c7d96370c5a801915c00d03cde4f582d0fd20a4beebcfeb0f9b3a"
+      },
+      {
+        "anchor": "note13_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "093df5eace5c806448fb0c998bcbbfa3b1ac10a4c913278370172f38d6a16106"
+      },
+      {
+        "anchor": "note13_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "bd6f6e33c2cd98592c8dfaf5cccc3babb926706f04318e52f5f1c18941eda5a5"
+      },
+      {
+        "anchor": "note13_f_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "89993fe90d7e5d5084d26b7c1a288a41e9400497bcfefd0a511303643b7b105e"
+      },
+      {
+        "anchor": "note13_g_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1977a5f6642d58e23c362e01ce1d89e6a5d2cffd368cb1d0d11c178aa4a8a143"
+      },
+      {
+        "anchor": "note13_h_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "dd4aa9ed7709d8a173b540891556f514677f50b5e74e69a0efd39f7cfa0de46b"
+      },
+      {
+        "anchor": "note14_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a5143a48b9003a113e13e67f6842507d016e14ab2b54b9c2310d7c751db44759"
+      },
+      {
+        "anchor": "note14_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "826828be1e03fef330889f3a109ed1c3cf198623bc342d042ebaef7025eae4f8"
+      },
+      {
+        "anchor": "note15_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "35535c227fc755e3d014677e80e43b72449c29ca551a5d04cdafc4f4968785fb"
+      },
+      {
+        "anchor": "note15_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "44944b755cc3289fc3b18d3c0e5c07944d79284106234868b5b82b9da20e0c55"
+      },
+      {
+        "anchor": "note15_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1c2219b8563e67cc1b461b4d43505ed07bfc65282a58ac3e5dfb9cca24924a48"
+      },
+      {
+        "anchor": "note16_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b9f0fe808d295450d47117d0a9930be4a6c537832627d86d04d6a3303b08c55d"
+      },
+      {
+        "anchor": "note16_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "842daf631f9774b2ee3d297d265936248a6498406c705fafb28eed6437bb51dd"
+      },
+      {
+        "anchor": "note17_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "83a6161134b57598cb5fae6f7439f07d5b48c9c59bae4bd16e8b4029e9676e3a"
+      },
+      {
+        "anchor": "note17_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "7632cba479ac380cd4e7ec512cc385ae608bd252dc0aae849c434e913842a7f6"
+      },
+      {
+        "anchor": "note18_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "2dfea29f5640588424cb6bb8a2a49a44122eab61a152375a6428ca2a190c139b"
+      },
+      {
+        "anchor": "note18_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ba0c0793caad93b94603c3c748c1911b3e19e6e8db0c583ccacbc30359cc540d"
+      },
+      {
+        "anchor": "note18_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c984b2a88bf33075557de46812f7513b91915a47324438607960612b23925859"
+      },
+      {
+        "anchor": "note18_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "360495fbb0d0f30e3ea93124e64810ae6199a9e2609598d6259898517cddf538"
+      },
+      {
+        "anchor": "note19_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f45ef7484ba494fecc0735246b53baac5316c71fa7592fd5987d2bed083e8998"
+      },
+      {
+        "anchor": "note19_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ea93333fff9d1d2a5386c171f51d7139b1723a3ea73be6357224933d9cfcd9c2"
+      },
+      {
+        "anchor": "note19_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "50a5e0ffa58744219dce0d0a7b4ce22f4a6ca9f533d8e603d06b1f0ba14bf17d"
+      },
+      {
+        "anchor": "note19_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fcf8d1853139b1940229d457f4404c1ce0d4891f6d61a7be57970863bac58a1b"
+      },
+      {
+        "anchor": "note19_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a672c0ef13106e363d681ff1e816c9895241ece632b6adc51eda323e0b3feb8c"
+      },
+      {
+        "anchor": "note20_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6c2dd2c59f6c9317f58570cf9545ad4c55400f050d29201be4eecacc29595b95"
+      },
+      {
+        "anchor": "note20_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "523b63f08782cdc101e5647c7811c08d26759453a652813f7e734b084a39e8cc"
+      },
+      {
+        "anchor": "note20_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "086995bb970dfb56edb2301a373e8f40c7b9e58dae0bff13e825612d61ce4166"
+      },
+      {
+        "anchor": "note20_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "eb5091b441e1d679706b271135c8b20ae2a1e78250f3bed04e3482928f6b1b64"
+      },
+      {
+        "anchor": "note20_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "da091ac2e0218fae83335d618a3031a9a8593646d163351eb5858eb07ffc6c23"
+      },
+      {
+        "anchor": "note21_a_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6eee5a8543c4ce2061b51ef112b9546fa7fecc78169003b566e414cf6477b9f1"
+      },
+      {
+        "anchor": "note21_b_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "08bedcd4302ec01286b5bf5b3bbac5495450f5a88f51b8825dd9f96c5b09a140"
+      },
+      {
+        "anchor": "note21_c_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "bd6f6e33c2cd98592c8dfaf5cccc3babb926706f04318e52f5f1c18941eda5a5"
+      },
+      {
+        "anchor": "note21_d_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6784a85d7a9cb2f03671930dfd5ed8aa8baa6bfd050ff0b3437861faaf9aa9db"
+      },
+      {
+        "anchor": "note21_e_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "4e0fa0a4fd4e2a0d31909c24418f0fe54e088ba3c6f1c7f36e700c817045af23"
+      },
+      {
+        "anchor": "note21_f_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c6131a6d166c31e30828f56ee0c56888492c51b51a38f2f93aff9f45e6f4206e"
+      }
+    ]
+  },
+  {
+    "id": "3ne9",
+    "path": "/study/scriptures/bofm/3-ne/9",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "455c5c65a2afeab6d59dce8fe9095e5a127d32239aa6a05d05fcba5d2ccca168",
+    "canonicalHtmlSha256": "36b6e9caed6616622ffdcd32685f1d1b35ce75b6a833b1d044ddab8a3f67139e",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p20",
+        "verseNumbers": [
+          20
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "930576bef8ef1f2f137f8ee43a04a301a74dd1ad4d4f13ae8acfd691c06f9292"
+      }
+    ]
+  },
+  {
+    "id": "gen1",
+    "path": "/study/scriptures/ot/gen/1",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "d499ff111ff6bdcd749d40dff6aa42c7cd67b1d4e306265fc9cb24998de16a8c",
+    "canonicalHtmlSha256": "18b67ea1739128a3c5781eaaf344634aacfedffcd4b3fb759bbe591fc6473b98",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p26",
+        "verseNumbers": [
+          26
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "61d6faf7da809167b090925fe1a421774951d5d481a1cf3803a0b94bdb01e243"
+      }
+    ]
+  },
+  {
+    "id": "matt17",
+    "path": "/study/scriptures/nt/matt/17",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "23b11e51f5b7f68c097cc7ca4a34170057ea8f4c79b4b4410b1cb569ebfbcc23",
+    "canonicalHtmlSha256": "b6730e877567f4a487f3bd88846fff3e00e49fb2eb1607beee088e54728fd361",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8ebb62e67bfe44525e3029fe8f8b9f194f2e7864cd3b1af20fcaf17d87e1aa0a"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "43f5340aaac29735e462b76d36c52cc00e8a9a7c21bcc7610033b2c9fe5db6e4"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "26caeea0544e02cf23e998a9bdab70cd87058c934af8e77047cf63f43212c88a"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "46fd02c637aa81b9dd8b008a78ee723e331675ee266c5a9815a024bc1545063a"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "73ca57d7ffca7c2e4cfce9d7467708b0822202c6bf9fea1edce90208a1a1c1d4"
+      }
+    ]
+  },
+  {
+    "id": "john17",
+    "path": "/study/scriptures/nt/john/17",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "b1055cb2800c46a20a371b74aa5fee4fb4621d637591061b477307b139e01ee0",
+    "canonicalHtmlSha256": "a79763a14e09264bfde10cdf87b0f9d75110d799305f0079f841cce7fbea5300",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p1",
+        "verseNumbers": [
+          1
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a29e4aacb02f2357fc9dea54bf1335f4a53a3f0ed292179fd074e7e1b0adb5b2"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [
+          2
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3302c7e5bce9af3ae06a068ef99abc1db98b7d6581cf48e8341e58f4fdc31378"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [
+          3
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "988461399bdf827fd167b841f8bf0d7af8d2163a7b91a25ee07ea7584d7721b5"
+      }
+    ]
+  },
+  {
+    "id": "acts7",
+    "path": "/study/scriptures/nt/acts/7",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "435d22bea30f89504d21424c9db3e3c22518217c2d6fa2cd7f173fcb5a7d7b91",
+    "canonicalHtmlSha256": "4e74e8536d16cf44641eb95c55f85e4c66a4a284b8866770103cb81b36ab83b2",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p55",
+        "verseNumbers": [
+          55
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cf8df609e800c56b0edf171f0d30a809f591268c976ffcab7b7ca11b0697577e"
+      },
+      {
+        "anchor": "p56",
+        "verseNumbers": [
+          56
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "95b1ab80cc4421cb0f90fa77841f99c243794b18df22b7fd93d87ac396978cc5"
+      }
+    ]
+  },
+  {
+    "id": "helps",
+    "path": "/study/manual/scripture-helps-new-testament/05-matthew-3-mark-1-luke-3",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "83329259bdf17130b8af8e4bf9689cd08b042951d4eec2e1e2282731fbcb75fc",
+    "canonicalHtmlSha256": "64d37fbe171f3cd29f9c1a813aa88eb128857282e22f960fcf5caa3cc6fcf956",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "reference1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "11fe185e5071ca122a067770bdb8732c28e7f20519981314730d544aee278f05"
+      },
+      {
+        "anchor": "title_number1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7a5e3ac27ce25881f2be8f5bd947de3b32c21bea74b95f3d55d61f2631b594f4"
+      },
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9ab9d2a980cf883c2e6ebab53964b3efc510a4c1cb147f03ecc5958fc0d47b55"
+      },
+      {
+        "anchor": "intro1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "15b8fb3209f47ed8bca6c65ea456a106711d9125e4ba298327dd1ff9fd574ec3"
+      },
+      {
+        "anchor": "figure1_title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735"
+      },
+      {
+        "anchor": "figure1_title2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "39cb8e276266786c85d9a174a6aebe8df84d9161abd0d13a2e457e2ddafc4347"
+      },
+      {
+        "anchor": "figure1_title3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8d8cd546b58d91c300d3149ef40b8d98d3061dc38f15ea937d2ed785a3f25771"
+      },
+      {
+        "anchor": "figure1_title4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d357175cfe8978d39b0f86552dcd9404973493e2816101d9ff6c05ee248ef6bd"
+      },
+      {
+        "anchor": "p_oIHQs",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0701fb0f9c8c143d710e021108e56cdb84fc6600e21cfeb2518025a81e75a16a"
+      },
+      {
+        "anchor": "title2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "39cb8e276266786c85d9a174a6aebe8df84d9161abd0d13a2e457e2ddafc4347"
+      },
+      {
+        "anchor": "title_number2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e38777a398c96a81a34ebfdd599db78e5c2c5a4e2fd18a62efbb8d86f17b38df"
+      },
+      {
+        "anchor": "title3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "39e432d31d8d2ee1aea8737e88e1277a892485a7097b7050d0ddcdee479c5d9f"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "df2536def0ddd9e5117c738d886088d0d70e7d15444fa996197d0679e6fb66bf"
+      },
+      {
+        "anchor": "title_number3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5d234de8a5acb8c6c61333dc245a7ebfe891ddbe70f5869a876d9fe6b3616120"
+      },
+      {
+        "anchor": "title4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c71e836965cfbfd21e4592be908f824d42b1303355c945ed86d12b323f3fe71e"
+      },
+      {
+        "anchor": "subtitle1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c16cb7bc04693a2605f8804466655373a8efdd122251168d3219acc07dc2e8dc"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ed6579479d4014e7bcae8651b9bc3aa73e97e2f01f713b182692a5b6dce63b7c"
+      },
+      {
+        "anchor": "title_number4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0d4aa633359cb0dcfb993978efac0d348b5893a6362c4e1cbf2425664d80e1af"
+      },
+      {
+        "anchor": "title5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a2ea3383552c570a3666d183710a659c089348467051a5316904cffab86dd93a"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "643393ab9d848a496dba0b674b7e237471b9cd7d5ce7943685395fcdb4f765cc"
+      },
+      {
+        "anchor": "title_number5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d0270c0681a5cbb24e4023745ceed487580ab2e6d49ed8d83822a4d6c4a68425"
+      },
+      {
+        "anchor": "title6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5d68fcd176bcab07bbf32f37fdece41661da5d20b487820c7d0b1037546c42e6"
+      },
+      {
+        "anchor": "subtitle2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e16a59dec0f7b250117471ea55669804f19a27a62ade07d9e2d3ff328eb72f61"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "90c62f37d7abb91c5a63c37960392d0d54ec239205844838228ec0d67451b63d"
+      },
+      {
+        "anchor": "title_number6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ba41fe315df24419856c5be49d8f12e727243b6c9d7c1d2d125f02899e0886b5"
+      },
+      {
+        "anchor": "title7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bc836327dc33062e66161787a2345db0229b8c0f4d34f271e6b49c9ee3d3e9e9"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "075bbe20bf49fe6ebe3cee8a867a4315bd654f0a190aaac1a822e85ea4b2a8be"
+      },
+      {
+        "anchor": "title_number7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3a5f00ffd12efe2f3d44379fd7b40e6fe2d4038ece304eb2b5b7bcc26b058cf1"
+      },
+      {
+        "anchor": "title8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e68b40564ec2ce25439acfda31d192ec549a9340dc56bda51270eb2bf6aec4eb"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ec75854e382e8a895d416474b7f591d1dec1bc822c3da1dbdfc1837ab364fec0"
+      },
+      {
+        "anchor": "title_number8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5b885c0cd486db3a030b5c3a6509ccabdfb76a7c5b4cf433f876dd244edcc040"
+      },
+      {
+        "anchor": "title9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "05ab0d59786776a2cca0b20bd9258ed3da70ed0780444dc86b150cabaaad6bf5"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bf9c2355624a8b41f66303e051755c050b8d030cf04c8539ce532b22a8abad8e"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "337d97f07954b8b519b770cfd9e4a520a3f1fd8d5ccccf6174ab4f637dc7c5ea"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3605c6c4ffd5a8e5ea244d1a8032885c71715691934de6b51048e7678882e841"
+      },
+      {
+        "anchor": "title_number9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bea976f9c3beb2fd938d17f41d538b2b52e039ecca90a14eeb54b5e5fdfd681e"
+      },
+      {
+        "anchor": "title10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2ec1d2ac6874df270569905b608fb9eddc3750c473171aefb89b5fc35ecaa051"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bc175c33662e447111864e8e7fad7f13f097b73534be2d4bb0cec193e3a562d5"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e7201d0b9eda2d8a8fbecc1780a2cb73a88c02792e4bcbe2003fc5d9b2e6852c"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fb433f9c1563dc61a4b4371d689d06de2d6b3995da2d605e88b29de4ed3f8097"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "37a8bc72f692ab16c5740b04ff10a50b8d39633a29678a94ba5a570845e593f4"
+      },
+      {
+        "anchor": "figure5_p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a52b9e08dc72e351349b3a677ad0042b6953edba13dec09d97f106a1922a0a1d"
+      },
+      {
+        "anchor": "title_number10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6972f2dbcf5b2a8f6372dd0ebf6e5ed84993ced3a10b2bbafe4cf167108dcadd"
+      },
+      {
+        "anchor": "title11",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "210886ffacc1fee1d1117419a1dbd648c5e39968c2496f23a14ada496ba29dbc"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c8f4cd55ff399b99f8b2355d7866b11d5f4f6cefbbdcd047a004f72c27dfd1cb"
+      },
+      {
+        "anchor": "title12",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8d8cd546b58d91c300d3149ef40b8d98d3061dc38f15ea937d2ed785a3f25771"
+      },
+      {
+        "anchor": "title16",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a218467a93c5a1e2c530f6aa44b74f4d884460263148dbc4095ddd5e920a8d19"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8c3fdc8c32444f10e980574a857d55183e5c8823c782c13ddbfadf40c99b443f"
+      },
+      {
+        "anchor": "title17",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9225aad21ce1846e8d3d75fc512d9cdb551db861f8fd086772a6b164073abc56"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0a4565fc18a80200ce5e19883f64cc0d79bf1d90b1cbc1fb3fdc64920355e0fb"
+      },
+      {
+        "anchor": "title18",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "211e0d7e7501f7c59ba2de6c6c49d942158b3b62fe12b8195b4dc2281321f303"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "59c6269fae5c0792ddd38f6535c7e12544cec321ada9b8f53ff963a81a69310f"
+      },
+      {
+        "anchor": "title13",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d357175cfe8978d39b0f86552dcd9404973493e2816101d9ff6c05ee248ef6bd"
+      },
+      {
+        "anchor": "title14",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c9a9639463c21952df7b8b15ebd3f526a3d49a3c2c5fdc32b0d8405263b6322f"
+      },
+      {
+        "anchor": "figure2_title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e4cab21c6318a0c89d9f7ce29fea4f74b9c44849ced3d815743c1cbb9b51b63f"
+      },
+      {
+        "anchor": "figure3_title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ed9ae1d78a5efa80fd9a999631bac1404db17f0308c674699851b27f53d9f0d4"
+      },
+      {
+        "anchor": "title15",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "be7e2f20129365c2899b2c11bfc465541e61b1858f45bf0248cf99b9271bc707"
+      },
+      {
+        "anchor": "figure4_p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f0bc05230af9f6dc1b592dc240769729c254c8a2c4e710f385a995b8379ede3f"
+      },
+      {
+        "anchor": "note1_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e07437113fc47aeb0ea1c7afb2c0b218c5519c01a266fe5d7784686ddc00e4ef"
+      },
+      {
+        "anchor": "note2_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "ee8bc41e29b3a8a46eee170c640810ab47bc4051a6facc4c9e79f464743804a2"
+      },
+      {
+        "anchor": "note3_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "93a76b36c27c1eb47ee8999fddbdeb2a07e72ef80e87e08c5dee70827ae40f76"
+      },
+      {
+        "anchor": "note4_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "77ba4a0f9457d63b8a06183162b61310f340ce5d7287edfabd217ab6209ab889"
+      },
+      {
+        "anchor": "note5_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "0fbeea6ff03628bf3ff67944d34846dbcd840441813592eceb5f900fc7da779d"
+      },
+      {
+        "anchor": "note6_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "b700560e939dd7692889f40414053d2739ecc41f5baa98a958a41b21b79ee881"
+      },
+      {
+        "anchor": "note7_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "3647ee9b1a7401187cda42405cae0bab9a100930d723e235991b3969f8eff118"
+      },
+      {
+        "anchor": "note8_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "d0eb6414816d190ae48d9cc2c79bd3cd523fd59587798822b0e8cd248f373dd1"
+      },
+      {
+        "anchor": "note9_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "96fe5d2901725e127d74bc35a990c03d7cd9ac02644a65673f56be6c175a9793"
+      },
+      {
+        "anchor": "note10_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "6db14b0575d605c262671119cbca42313e330e097297f63082ca00c5d2e464f0"
+      },
+      {
+        "anchor": "note11_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "fb2467c854e2e5dc7b0f2fc91e0ea7107e5a4c29e80783c232338d63a4e8248a"
+      },
+      {
+        "anchor": "note12_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a6a6d4f72435b0b6b2b09f4ca413d17c74e585c44faa9bcf5f33177050dce541"
+      },
+      {
+        "anchor": "note13_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "dd403cf412f13305dc149a126a9e4f638f1fc0cee1b7e79d2c99beab2e5f5eda"
+      }
+    ]
+  },
+  {
+    "id": "story-baptized",
+    "path": "/study/manual/new-testament-scripture-stories/06-jesus-is-baptized",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "48eff0e91c6404df3b520ece1a71aad2b707872c36f9da6f65166f5f1cb68a95",
+    "canonicalHtmlSha256": "2040841f8bf5e927cdc7df8f0858a913e93391748daa0e2b41f3bd2d1dc2c5f9",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "p_ojM3n",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a151a70361d1d232ffc011a2ad9e553f3f051f653fef6d44480286a5e8935e14"
+      },
+      {
+        "anchor": "p_bAI1I",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b8618e230989c8b886998f9bbbc9974d862c872f10236b85257318914f663ec7"
+      },
+      {
+        "anchor": "p_lEQAy",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6b16a769b69a4597610e66e4eec7dd7a6130863eb42cc9ba1e2d503c98bb85f4"
+      },
+      {
+        "anchor": "p_bhcZm",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b48290e94efb2cce11f16e33988f37bb229b75c16119c272d602c7bd71bc420c"
+      },
+      {
+        "anchor": "p_tPlSR",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b1974de51f44882e006f27a1e56c7a31bdce8f67d15583201855eba2eefa7ef6"
+      },
+      {
+        "anchor": "p_fOduD",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e454bd2d65e4155406e695271f3ebd5e136176a4ce58a7b12680e2f1ffc2f09a"
+      },
+      {
+        "anchor": "p_jDOqy",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0e5258e198e9301712eaa7cb3128d6a886587d9d91e2017c82bc9fc05ea83ae6"
+      },
+      {
+        "anchor": "p_etWf3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "dc0ae3cd57ec4783e2efa9ed3ceebe9a1eccafc94cc9c857561a967764ed3d72"
+      },
+      {
+        "anchor": "p_isbB9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "517da5b1f7641384f4c633f1f9c2ec315f1afce83ec3a13a86c71e731d7c65a4"
+      },
+      {
+        "anchor": "p_zsNjM",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3869f4e55511d65b44983c82f33013a806f7d7edd2585497c72acf61ad59ee98"
+      },
+      {
+        "anchor": "p_jVPSZ",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "848bc8f8489c3e3e19f5257aa7293885491d040633119372493e4f7feaabbd34"
+      },
+      {
+        "anchor": "p_lPLmT",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "65be1853d7c4697a744fcd0fbbb6889c9dd2859f6e53c821d2af3239c8222f9b"
+      },
+      {
+        "anchor": "p_xqla8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "066bce86c17ad10fcd04b58b7ea0a7722a97ac4b5b5f26e4e9be488342746fd7"
+      }
+    ]
+  },
+  {
+    "id": "rom6",
+    "path": "/study/scriptures/nt/rom/6",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "eff4bf1d7e6ef86c65d88a810c359c2b280b7f9174337aa78edbd2720f69c619",
+    "canonicalHtmlSha256": "f29ba58f490fd1902fcdf8eda2d61c53b37a6340d11b25cec3ce777ed86c3feb",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p4",
+        "verseNumbers": [
+          4
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "20bb4bb7e24ba9dbe2bd750dc4228f5607da8d14ab40af3960419c181cc1f329"
+      }
+    ]
+  },
+  {
+    "id": "gs-baptism",
+    "path": "/study/scriptures/gs/baptism-baptize",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "54c9ab2d368e3fe066c6fbd03ff261b911cf5bbaeb9e1522b69c464a3b990391",
+    "canonicalHtmlSha256": "044fd2185783fd725cec2f66102a7955867eb400447d2ba75976560f629aade7",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "bafeb69ebf29cdb7f8ed0b032e3a79594b2aabd9c1bd7eb6b2cfd73f7bec76d6"
+      },
+      {
+        "anchor": "title2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cfeb105907670a683674f9cbe8dfb409b0312438e694097190495c7ef4ba0535"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a0191e41720a7571f2519fc4cf229f869fd5bea106499c3c20940720a0e633d1"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0a0aff1e7375d1b0f8dbeda7919abb8acc533e5edde3e98390646cf9c7c6f859"
+      },
+      {
+        "anchor": "title3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9c7d888055fb1eb0699f5b52fbd7fcddb8138b1bed42420cb5afb12733a58b51"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0c8eead770b82eda67156805f2bd4caed47550f3354cde318c8e833f86cee39b"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ff715b176e279ba8db247e4ffc4e31b1b8e069e7cbd2821f66f3f532b40d484a"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f6a88c1dfceaab709d319a8c2d54957fb854076a1f3642679ed0fb8c7e757132"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "12910ffe3708657e71555a70bba3f9f1090b69558a0ad45f3a27a997b8cbccc8"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "69a7abe331a8118386104077a9847c519f244e22ee7934841df73a4d6c59ab57"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "43016b0d47e46a4105f5b6c9b48cde7fbd36e2fc675b140d5b5b883451fcb51b"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "02de291059acef0b55f040bf42ee886c3b137b20a85d4f87639c4607632bd110"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fc6f88ae8e5429b24cb6f6ccd1dbd054364561147d7272686d64cf47b901fdd7"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7ef2ed76ff5448ed23d76fc6c149163cdf936b61a182427ecbf04ec5f4d28fb1"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "17e407c488311fa3fbf3982301ec67ab65b9bcc8d2af0554571bd6c75f22c3d7"
+      },
+      {
+        "anchor": "title4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1f6037d39ae5a824cce9334b1c427c0e0b9648fc5063724bd6d6bca5e178718b"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "15d60e6eb31125e92ee33a6d469f62ffcda5f74d1395b781966578a463afc6a6"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "36ad67948243c7f3e8cc8ade55a0b23bf6e485529b75ccdeeab1be8d350181a5"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fec6452d384aaa0e239b5fd920616cc38fddf7d7b3cae1f5753cb4f836b9197b"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3ca83c69f14fe807aedacee3fa8e514d286e0a8ffc010e65f7d1aec8812f2dbc"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c1a0fd4775f2984ee91f9eac8b1c2f4f261a22d6e69ca51378c8d09234d6b76d"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "2cbdd961ee4baf039655cd96cce3977c47de02be8b45cee8f5454f011897f7c2"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a10489116912c8c40ea84952e73e8dac7c0a2b3b9769007844b5adfb1edfe88d"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b493055acb723c7587f3dca3b157ccf8d5d4ee3254fff37e27e355b62b8ebb56"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "478bf28548964aa4f0810d4426beb04f7ef0eac8ee0c1578af3cd06ca230ac9d"
+      },
+      {
+        "anchor": "p22",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "347a4d60a15218b0b6734cb4b88d8d7a7c1ee17c5d2d5dac946fba1085cdb02a"
+      },
+      {
+        "anchor": "p23",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "683c74a5833103f876949dbbf968a12d4b1a3a5afb5f522cea2495bcc896b28b"
+      },
+      {
+        "anchor": "title5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0702b28922f6e62c3243dfdff067496d2f080c8d186d4e92d44b2c00f2071937"
+      },
+      {
+        "anchor": "p24",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1ca0855c616bb93a0dbd296ce12fef57dbc0826dc4f26d32d3090228b9a72b57"
+      },
+      {
+        "anchor": "p25",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5716bd0e0e1e67b635d269a445cf1d38e503b60c9da375b4ef914b0e5e77c578"
+      },
+      {
+        "anchor": "p26",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "030c592146da0100b7b0e225c0745a447602c486d92ec3c90702c3edb47e19a4"
+      },
+      {
+        "anchor": "p27",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d2d5857342172f341e6bd348b6977305f4a923a1244dfc0c43496837b644dbf1"
+      },
+      {
+        "anchor": "p28",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e309a8b77a1b32ba0cde37a75021cbd5728b8cb8adb600b63632f8c68d50bcf6"
+      },
+      {
+        "anchor": "p29",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "027edae56c4c47544c61b7eea4760ef7ba3b263a1c7ec3eba85f48235b6a5318"
+      },
+      {
+        "anchor": "title6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9c1f74d3165b657eafc3e22706b95f94fe4e28651826da4072821d64723abdf0"
+      },
+      {
+        "anchor": "p30",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "38721940a98e1ff228c8578a77eb6a2a0e37708f0018051bcc28e9eab9c0fa54"
+      },
+      {
+        "anchor": "p31",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1831116484f40083c02d1d5ba00d0c79c391f9dbc9a0a8119d48c5783a6fd62c"
+      },
+      {
+        "anchor": "p32",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ace8b40bf2a014169eb94634f80feff9d1451203cbe6ab69484514fa6121227d"
+      },
+      {
+        "anchor": "p33",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "50af3bf1dd3ab91b8bcd7a27f9c9553cd052e2a22f985c931bd008fe53b55339"
+      },
+      {
+        "anchor": "p34",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "88d21d143f4ffabd10248a2058d38e2fc48b08d095e1bf4a6d7654e07c90e31d"
+      },
+      {
+        "anchor": "p35",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "83851636a58ff6199008e6faf0fabbd03de27446a40ca4ecd1a1d1273ea59c57"
+      },
+      {
+        "anchor": "title7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1c007438cb7e38cd95d255d3b232d45656c20e17c94b32b48046e6a5d3803c1d"
+      },
+      {
+        "anchor": "p36",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f018dc2cc3c0662577614216a3d0cbe2952bbaf6afe17363a7ea2b0744096b09"
+      },
+      {
+        "anchor": "p37",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a2ffb762d08539c383ac05529f7fc9681e5f1ab09eb88f03d8afa0c62553dbc0"
+      },
+      {
+        "anchor": "p38",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6018ac8aa2fc0f30024adf88d56ce8a9e723c14a1ebaa781f753d43522322f9f"
+      },
+      {
+        "anchor": "p39",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0924e32d1533e096665f3f77be0a03f2d74c4a94942bb75c7c8771e0fdba8a69"
+      },
+      {
+        "anchor": "p40",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c17be571c8a37e976620d76d23335adf3988911a18cd7f96044a3d5316a472a2"
+      },
+      {
+        "anchor": "p41",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "91783ff921d4dee549c60513cec67369e666078e01261e139d4842bbff2876e4"
+      },
+      {
+        "anchor": "title8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3b68d95d4184e55af08847ffb7010dfce02e8e29fbc1beed7aeecc9b0f60c87b"
+      },
+      {
+        "anchor": "p42",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d1e8d56d394020cb50989c4b7a92a9442214384cdad1f74611469113379550d4"
+      },
+      {
+        "anchor": "p43",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "6c6d88b78ecab8f3fe7d7d5af4f222fe517a15d20254cd8224c71dbc8087f087"
+      },
+      {
+        "anchor": "title9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e7065314fab4691402f1b2f2a7fab490236fda95a908f59c33c03365e4726861"
+      },
+      {
+        "anchor": "p44",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "c0ed69603fbb858cc05390ee3e3dd52cc069ef6cab08ffabfebe2a44da071666"
+      },
+      {
+        "anchor": "p45",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9beffb1f65c29227cdd60af130d415276535f23a8aec62877b34db447a7047d8"
+      },
+      {
+        "anchor": "title10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "46aac99b7a1039203d4ce2f8413b1581ef0981d627b1feec348d9f8c72fc6bc4"
+      },
+      {
+        "anchor": "p46",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "053cf2ff6bc367bdb539e18a0b51b8f4fce5019751cf95143d496a8f4f01e114"
+      },
+      {
+        "anchor": "p47",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1a21e4ea1706e8da32ed88a18f84a4c64e9615796d54dcc1de1c59a3b6520c23"
+      },
+      {
+        "anchor": "p48",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "54bc47480bba89278b991f9f3a8f3f4b0fd5951ac9de845b5c364444f2421952"
+      }
+    ]
+  },
+  {
+    "id": "john14",
+    "path": "/study/scriptures/nt/john/14",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "e0c3a2555d4a53e3e86ea35d023eddcc5c3e31b2ee6c9f16bc12fa3fcfc19371",
+    "canonicalHtmlSha256": "18fd06192267ca27e2dc3f4bb76cdf14e66f7a96dba3e8391689c6c1825bb3aa",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p26",
+        "verseNumbers": [
+          26
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ee5fe432ea85dfb113583a0cdd0fe48e22d2c35abb19c118d2e4bcb94a42202b"
+      }
+    ]
+  },
+  {
+    "id": "john15",
+    "path": "/study/scriptures/nt/john/15",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "2e722117ffd1d00d2e9f0c2a6c448286bb7b7d59954cd7d9348ec50da5c2035b",
+    "canonicalHtmlSha256": "02747194036f14a6ad73600e5b1376ed75394e502be60c75b997e5ad0902f4a3",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p26",
+        "verseNumbers": [
+          26
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0c5b2d4050927027f0c0de6098addb41685bfc340f016dd85ccb9e06118e9a51"
+      }
+    ]
+  },
+  {
+    "id": "2ne32",
+    "path": "/study/scriptures/bofm/2-ne/32",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "69f822432e90a777513a822fc8b250258ed1aa9063a6082d5c63885ece47840a",
+    "canonicalHtmlSha256": "5ab5ca645d8923f752799da3fa60777afbc388791f1a7e635a55e0a2ce2db51c",
+    "scope": "assigned verses and their notes",
+    "units": [
+      {
+        "anchor": "p5",
+        "verseNumbers": [
+          5
+        ],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "94b0c0912d5376833be0753ff6855777a67b6be359a037d04907ef114f145c69"
+      }
+    ]
+  },
+  {
+    "id": "stevenson",
+    "path": "/study/general-conference/2023/10/25stevenson",
+    "lang": "eng",
+    "retrieved": "2026-12-27",
+    "htmlSha256": "aaad2bbbfd27ae03fd9fb6c6df9913c3ea3f68eaeeada4e379353c7caff9f8e8",
+    "canonicalHtmlSha256": "d525dd98cbc20614a42a6de397fd08b2d40b5848bca7853406412d526acc8abe",
+    "scope": "full article including notes",
+    "units": [
+      {
+        "anchor": "title1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ab9862b07bc10f3e15ce5db43adc00696e34ba103f89a44a9888531fa9253574"
+      },
+      {
+        "anchor": "author1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fc61c2c3d5ae8aeecb8d1d56689b703bafa8a9f8a162f2c89f57b4fccdd95056"
+      },
+      {
+        "anchor": "author2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "8e50cde1fd3f0ed6f44e24284370da898afc09aa8b7fb23c424ee34da9b22351"
+      },
+      {
+        "anchor": "kicker1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "14aefbddb57d24b1aa1c2b7397001ddb132861664f86436212c6c028ea71c786"
+      },
+      {
+        "anchor": "title2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+      },
+      {
+        "anchor": "p1",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b6ea6fe097a91988fd4eaef803b2c8636dadea1abe0fb81515d04f563ca0f5a0"
+      },
+      {
+        "anchor": "p2",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5745bf289e14049d7b7b2dcc36c32b99fb313706265bcaa445d8d99b092bee7c"
+      },
+      {
+        "anchor": "title3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1d54a2bfb0ff33523eed54eb8398f12c3c300e360f1f18d18a9145a4991c0957"
+      },
+      {
+        "anchor": "p3",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "54b20e6dd7d976301cc886395a1c3a8261b1a35f59eb6d344c99775989a78525"
+      },
+      {
+        "anchor": "p4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "1e30b984e1e3adea21384632b81ee70d7db7964900c6370b4010b68a1f0ee03f"
+      },
+      {
+        "anchor": "p5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f133d2ff4272ad8ed86db7f8c450c281fa8485571b9c5296680b32af27773b40"
+      },
+      {
+        "anchor": "p6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "7ec1b7944a87ac32f6f87fcd3a1f21b1bae147fc8351c32827fa3ed6d76fd823"
+      },
+      {
+        "anchor": "p7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "14aefbddb57d24b1aa1c2b7397001ddb132861664f86436212c6c028ea71c786"
+      },
+      {
+        "anchor": "p8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "85fc80e03975a6b09273faa212832000e125d0bcb333859d5aec7cced54da18b"
+      },
+      {
+        "anchor": "title4",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "a62f2115ead67f9eef353e7d17dedb3992c0ee08a21f466e5952afc9af1b4739"
+      },
+      {
+        "anchor": "p9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "99c6d09ac962335f9fc20b6749813e967613291cee8a7f1086dfbd3b03d85d19"
+      },
+      {
+        "anchor": "p10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4fa5996343d39566128021ccea74113d7dbeab223c8a5584f4bd37e94856b992"
+      },
+      {
+        "anchor": "title5",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f6d82dbe00b95f8ec0f559d511555e1afa272e87ace89b169e6592a4c67165cc"
+      },
+      {
+        "anchor": "p11",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "712bc73f21f80b582f7719f0aacd9de78b05dd6f497af266d88d56a85e2ee4d2"
+      },
+      {
+        "anchor": "p12",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fff3e47b38721ba7209b6514c17e19ab80ea8a1fdec813ae4c611348659a285d"
+      },
+      {
+        "anchor": "p13",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "488c3c79425b072fa3218d1068510413e9fd0f16c496d59b1b240e220064b812"
+      },
+      {
+        "anchor": "title6",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "49ed8e61675f95316cc850653bb1ca9fdb4462e814e4edea7daa28b2b0885ac3"
+      },
+      {
+        "anchor": "p14",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "20493aa46c981e3d412f13904f397899565a1a1ec39db5d22bf58db1dd120c8d"
+      },
+      {
+        "anchor": "p15",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d8f64572c2778311822c7f1d523900df3dc1ada815b16fad67b8afaa52b56151"
+      },
+      {
+        "anchor": "p16",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "5dd83a5b92fee9cd5e29f5e592201420486f241886734b95144fcbe7d67a2db9"
+      },
+      {
+        "anchor": "title7",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "221283ee87ad38d22ab33dfbb0f33eeb66eeb07529576ba449121e60528eece0"
+      },
+      {
+        "anchor": "p17",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "4da14940537ad914a91ba9f33d72f3dcd8f49cdb7d4ca772eba04c50ba15f9d8"
+      },
+      {
+        "anchor": "p18",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e2388dd297159ce079d5b10d4dd5377aa619fef8a30b2f3ea758e1e781956f42"
+      },
+      {
+        "anchor": "p19",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3b5def1f5479f4041caa23e81a9b96b2be2afabbdb5edcdd1b54ffeffa8b768b"
+      },
+      {
+        "anchor": "title8",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "332ca7d13d7305953524cbb17c1db28813bb6e82a88370c97cd48a015836304c"
+      },
+      {
+        "anchor": "p20",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3d33303bb9b7fa8ae4b7c84d59537cadb73802bd1a8f658891d3e763d07ca96d"
+      },
+      {
+        "anchor": "p21",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b2555b3db9229431593f1d014aaacc78422f47313af07f2522abf939278903b2"
+      },
+      {
+        "anchor": "p22",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "9a4ff15b80c5b00c9e1e497605c7a0b80007d7257f5ca567ff7c7e8ff9bb0da1"
+      },
+      {
+        "anchor": "title9",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cef1b17787a2ac5bff41910520dcf7d2f1c3b1f91a1879b012c7dbb8b9f83ede"
+      },
+      {
+        "anchor": "p23",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ca543e8f69f2cd5abb516056a35ecdb885eb8a08b9238b3f92e13c1a4d240b23"
+      },
+      {
+        "anchor": "p24",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b239071dbc13fef565afcad323c42c86c507ac361d013688c79bb51e51e37936"
+      },
+      {
+        "anchor": "p25",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "08852db7e84cec37f3078d344fb9ef5b81c94124a899c83579301b46da35b866"
+      },
+      {
+        "anchor": "p26",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "3f403bb053a464c74bdbbdb2a68fe4fa90c25e0577c86ea16349b63f79bf585a"
+      },
+      {
+        "anchor": "p27",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "15326a0720f634de2909692fbd48da531ea112e9885affc26b05b1b8f96e398b"
+      },
+      {
+        "anchor": "p28",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "f3c6ec5c714178efb53f231b6dd71b6e62d7fcc942de628792308bfa6d9f79d2"
+      },
+      {
+        "anchor": "p29",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "b5432a75319ecb671d58e039ce4e8d87a881c9f2aa2f20fbf027ce4fea0faff1"
+      },
+      {
+        "anchor": "title10",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "824f64fea7a0020cab00ace89222f5e3902227d05c91cf3a98d6ea0dea1928e9"
+      },
+      {
+        "anchor": "p30",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "0ff96beb15ad1d12d7c49499aa3c0da7768dffb312e9e4d92b10254f6915e164"
+      },
+      {
+        "anchor": "p31",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "d4f79c6b745470680bcf30e959619f46f88c7740d061ec79604753b9b6d73daa"
+      },
+      {
+        "anchor": "p32",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "38d65a63fa75dff3b826d8888bb1a5fda5eaaa7de70a584bdb84062b1068c4ed"
+      },
+      {
+        "anchor": "p33",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "fa2445c6e447426ccac35931f2d407e830dc39562a338569d39d0948072371a2"
+      },
+      {
+        "anchor": "p34",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "cc947c41a48c270451a3d709efc1b337f599527780e034bfa0ff76e79bf818f2"
+      },
+      {
+        "anchor": "p35",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "604e9d53628e0259b5263f3a6c1e7211f143a8dcf75ec55b3afb5484c34a1d39"
+      },
+      {
+        "anchor": "p36",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "05f3c7842385039651d4447444b1b51e228a80767b0c4a035c14746e2dcb69c3"
+      },
+      {
+        "anchor": "p37",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "272ff0f79da02f91caf475e1f0be4e083f84756206ef196f7178a5a7b7ef284c"
+      },
+      {
+        "anchor": "p38",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "ee36e9332d6bac3e1490b7c4c626cb72e2857587c55423c248d9f54163c6357a"
+      },
+      {
+        "anchor": "p39",
+        "verseNumbers": [],
+        "note": false,
+        "noteOwners": [],
+        "sha256": "e23a7a4cf8629185522009f37da80afadba9f5ebe71b68650b83a1b7dff92201"
+      },
+      {
+        "anchor": "note1_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "a64b483f399247a5cc7ab1459c8a178fee6b21c6ff486b3178753510670cd0a9"
+      },
+      {
+        "anchor": "note2_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "85849a81675e915b1af0f343a4eee32f694cf54641dc303e37a09f866daf7d2b"
+      },
+      {
+        "anchor": "note3_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "718900b1dc7b74b8a34cd7226cb8e1f3c0d6ce2f951414c3148685fb46e0e748"
+      },
+      {
+        "anchor": "note4_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c7c6c9162e5b1f83e59e2ef5b21c98328e754a4775206d594c69e359212f948f"
+      },
+      {
+        "anchor": "note5_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "e0cb9628228e6ed961fc6ff8714ef5407e0bc0a60900bbe6227ef2a1adef803b"
+      },
+      {
+        "anchor": "note6_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "4b99e07faee8ddaf8c69db439f62843240abd820fa854ee0705c908dbb1437e0"
+      },
+      {
+        "anchor": "note7_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "3281af9452c1ad002f8f9b55c8a3a9dca04f6fde52a13097b551864c18831f97"
+      },
+      {
+        "anchor": "note8_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "22ec61420fd36ebfa9946d5312faac8d1e04dc635768d9605bf76974fd49b954"
+      },
+      {
+        "anchor": "note9_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "17984ad3bf3f9ce96b7018fb1a579d7a8b8d2c308e3e7b1e10251dccafda0b42"
+      },
+      {
+        "anchor": "note10_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "861fb373ce2d1c43d0938978e00755afa01db2d194c589bc2e56be8aa8293c35"
+      },
+      {
+        "anchor": "note11_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "1bbd4c854935444e3d1e9162f3fa79c0b8262c8e205453a452a85ee546c51dd3"
+      },
+      {
+        "anchor": "note12_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "f4465fe5c893eb9582023d15148f2ef670f8af8082eb4d8c5c188b8fd44c48bf"
+      },
+      {
+        "anchor": "note13_p1",
+        "verseNumbers": [],
+        "note": true,
+        "noteOwners": [],
+        "sha256": "c59ff327977cee74230b375b4c73b1a898ebc10fe3ba056ed07c76ebea6148ee"
+      }
+    ]
+  }
+]

@@ -1,4 +1,8 @@
 import week53 from "@/data/study-aid-2027-week-01.json";
+import week54 from "@/data/study-aid-2027-week-02.json";
+import week55 from "@/data/study-aid-2027-week-03.json";
+import week56 from "@/data/study-aid-2027-week-04.json";
+import week57 from "@/data/study-aid-2027-week-05.json";
 import type { UiLang } from "./i18n";
 
 /** Newly written study help. Official text is never copied here, only cited. */
@@ -6,13 +10,19 @@ export type AidText = { ko: string; en: string };
 export type AidSource = "scripture" | "helps" | "note";
 export type AidPerson = { icon: string; name: AidText; note: AidText };
 export type AidVisual = {
-  families: {
+  /** Everyone who met the Savior that week, each linked to a study day. */
+  hub?: {
+    title: AidText;
+    center: AidPerson;
+    around: (AidPerson & { day: number })[];
+  };
+  families?: {
     title: AidText;
     people: AidPerson[];
     bond: AidText;
     child: AidPerson;
   }[];
-  kinship: AidText;
+  kinship?: AidText;
   scenes: {
     day: number;
     icon: string;
@@ -37,7 +47,13 @@ export type StudyAid = {
   }[];
 };
 
-const aids: Readonly<Record<number, StudyAid>> = { 53: week53 };
+const aids: Readonly<Record<number, StudyAid>> = {
+  53: week53,
+  54: week54,
+  55: week55,
+  56: week56,
+  57: week57,
+};
 export const getStudyAid = (week: number): StudyAid | undefined => aids[week];
 export const getDayAid = (week: number, day: number) =>
   aids[week]?.days.find((entry) => entry.day === day);

@@ -121,7 +121,13 @@ export function DayPath({ week }: { week: number }) {
   );
 }
 
-export function PeopleMap({ visual }: { visual: AidVisual }) {
+export function PeopleMap({
+  visual,
+  week,
+}: {
+  visual: AidVisual;
+  week: number;
+}) {
   const { t, uiLang } = useApp();
   const person = (p: AidPerson, child = false) => (
     <div className={child ? "person child" : "person"} key={p.name.ko}>
@@ -133,21 +139,38 @@ export function PeopleMap({ visual }: { visual: AidVisual }) {
   return (
     <section className="people-map">
       <h3>{t("이번 주에 만날 사람들", "People you will meet")}</h3>
-      <div className="families">
-        {visual.families.map((f) => (
-          <div className="family" key={f.title.ko}>
-            <h4>{aidText(f.title, uiLang)}</h4>
-            <div className="couple">
-              {person(f.people[0])}
-              <em>{aidText(f.bond, uiLang)}</em>
-              {person(f.people[1])}
+      {visual.hub && (
+        <>
+          <p className="hub-title">{aidText(visual.hub.title, uiLang)}</p>
+          <div className="hub-center">{person(visual.hub.center, true)}</div>
+          <ul className="hub">
+            {visual.hub.around.map((p) => (
+              <li key={p.name.ko}>
+                <Link href={dailyStudyHref(week, p.day)}>{person(p)}</Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {visual.families && (
+        <div className="families">
+          {visual.families.map((f) => (
+            <div className="family" key={f.title.ko}>
+              <h4>{aidText(f.title, uiLang)}</h4>
+              <div className="couple">
+                {person(f.people[0])}
+                <em>{aidText(f.bond, uiLang)}</em>
+                {person(f.people[1])}
+              </div>
+              <i className="stem" aria-hidden="true" />
+              {person(f.child, true)}
             </div>
-            <i className="stem" aria-hidden="true" />
-            {person(f.child, true)}
-          </div>
-        ))}
-      </div>
-      <p className="kinship">🔗 {aidText(visual.kinship, uiLang)}</p>
+          ))}
+        </div>
+      )}
+      {visual.kinship && (
+        <p className="kinship">🔗 {aidText(visual.kinship, uiLang)}</p>
+      )}
     </section>
   );
 }
