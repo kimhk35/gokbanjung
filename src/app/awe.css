@@ -397,11 +397,20 @@
 .fx-glory i {
   position: absolute;
   top: 0;
-  width: min(620px, 92vw);
+  width: min(1100px, 160vw);
   height: 100%;
-  clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
-  background: linear-gradient(#fffbe6d9, #ffe7a880 50%, #ffd98a1a);
-  filter: blur(30px);
+  background: conic-gradient(
+    from 158deg at 50% -22%,
+    transparent,
+    #ffd98a26 7deg,
+    #ffe7a880 15deg,
+    #fffbe6b3 22deg,
+    #ffe7a880 29deg,
+    #ffd98a26 37deg,
+    transparent 44deg
+  );
+  mask-image: linear-gradient(#000, #0009 55%, transparent);
+  filter: blur(12px);
   transform-origin: top;
   animation: awe-pillar 4.2s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
