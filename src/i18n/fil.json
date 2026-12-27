@@ -1716,5 +1716,21 @@
  "재설정 메일의 링크로 접속했거나 현재 로그인된 계정의 비밀번호를 변경합니다.": "Palitan ang password ng account na na-verify ng iyong reset link o kasalukuyang pag-sign in.",
  "Environment Variables에 필수 4개를 넣습니다. 값은 기존 gokbanjeong-gospel-class 프로젝트의 Settings → Environment Variables에서 복사합니다.": "Idagdag ang 4 na kinakailangang Environment Variables, kinokopya ang mga halaga mula sa Settings → Environment Variables ng umiiral na proyektong gokbanjeong-gospel-class.",
  "Supabase 프로젝트 주소": "Address ng proyekto sa Supabase",
- "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Mag-sign in sa supabase.com at buksan ang proyekto ng Doktrina ng Ebanghelyo."
+ "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Mag-sign in sa supabase.com at buksan ang proyekto ng Doktrina ng Ebanghelyo.",
+ "오늘의 핵심": "Pangunahing ideya ngayon",
+ "생각할 질문": "Tanong na pagninilayan",
+ "함께 하는 활동": "Gawaing magkakasama",
+ "경전": "Banal na kasulatan",
+ "경전 도움말": "Mga Tulong sa Banal na Kasulatan",
+ "덧붙인 설명": "Dagdag na tala",
+ "이번 주 학습자료": "Gabay sa pag-aaral ngayong linggo",
+ "교재를 읽으며 함께 보도록 새로 쓴 도움 글입니다. 공식 교재가 아니며, 원문은 위의 공식 교재에서 읽을 수 있습니다.": "Bagong sulat na kasama ng manwal. Hindi ito opisyal na lathalain; basahin ang orihinal sa opisyal na manwal sa itaas.",
+ "핵심 원리": "Mahahalagang alituntunin",
+ "배경 알아보기": "Kaligiran",
+ "낱말 풀이": "Mga salitang dapat malaman",
+ "함께 나눌 질문": "Mga tanong na pag-uusapan",
+ "하루 분량": "Mga bahagi sa bawat araw",
+ "이 날 분량 읽기": "Basahin ang bahaging ito",
+ "가족과 함께 읽기": "Basahin kasama ang pamilya",
+ "오늘의 해설": "Gabay sa pag-aaral"
 }

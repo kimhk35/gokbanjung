@@ -1716,5 +1716,21 @@
  "재설정 메일의 링크로 접속했거나 현재 로그인된 계정의 비밀번호를 변경합니다.": "Change the password for the account verified by your reset link or current sign-in.",
  "Environment Variables에 필수 4개를 넣습니다. 값은 기존 gokbanjeong-gospel-class 프로젝트의 Settings → Environment Variables에서 복사합니다.": "Add the 4 required Environment Variables, copying the values from the existing gokbanjeong-gospel-class project's Settings → Environment Variables.",
  "Supabase 프로젝트 주소": "Supabase project address",
- "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Sign in to supabase.com and open the Gospel Doctrine project."
+ "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Sign in to supabase.com and open the Gospel Doctrine project.",
+ "오늘의 핵심": "Today’s main idea",
+ "생각할 질문": "A question to ponder",
+ "함께 하는 활동": "Activity together",
+ "경전": "Scripture",
+ "경전 도움말": "Scripture Helps",
+ "덧붙인 설명": "Added note",
+ "이번 주 학습자료": "This week’s study guide",
+ "교재를 읽으며 함께 보도록 새로 쓴 도움 글입니다. 공식 교재가 아니며, 원문은 위의 공식 교재에서 읽을 수 있습니다.": "A newly written companion to the manual. It is not an official publication; read the original in the official manual above.",
+ "핵심 원리": "Key principles",
+ "배경 알아보기": "Background",
+ "낱말 풀이": "Words to know",
+ "함께 나눌 질문": "Questions to discuss",
+ "하루 분량": "Daily portions",
+ "이 날 분량 읽기": "Read this portion",
+ "가족과 함께 읽기": "Read as a family",
+ "오늘의 해설": "Study guide"
 }

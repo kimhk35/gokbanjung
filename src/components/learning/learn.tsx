@@ -19,6 +19,7 @@ import {
   BookOpen,
   Search,
 } from "lucide-react";
+import { WeekAid } from "./study-aid";
 import { WeekVoices } from "./week-voices";
 export function WeekPicker({
   week,
@@ -416,6 +417,7 @@ export function WeekPage({ number }: { number: number }) {
           );
         })}
       </div>
+      <WeekAid week={number} />
       <PublishedQuestions week={number} />
       <div className="actions">
         <Link className="button primary" href={`/worksheet?week=${number}`}>

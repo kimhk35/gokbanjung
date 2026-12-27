@@ -49,6 +49,8 @@ import {
 import type { MaterialProgress } from "@/lib/study-material-progress";
 import type { Prompt } from "@/lib/prompts";
 import { Modal } from "../ui/dialog";
+import { DayAid } from "./study-aid";
+import { getDayAid } from "@/lib/study-aids";
 import { StudyCommunityPanel } from "./study-community-panel";
 import { useLocalDraft } from "../use-local-draft";
 import {
@@ -233,6 +235,7 @@ function Reader({
   const router = useRouter();
   const [track, setTrack] = useState<StudyTrack>(initialTrack);
   const [materialsOpen, setMaterialsOpen] = useState(false);
+  const [aidOpen, setAidOpen] = useState(false);
   const [toolsOpen, setToolsOpen] = useState(false);
   const [readingFocus, setReadingFocus] = useState(false);
   const toolsTrigger = useRef<HTMLButtonElement>(null);
@@ -728,6 +731,11 @@ function Reader({
               </button>
             ))}
         </div>
+        {getDayAid(week, selectedDay) && (
+          <button type="button" onClick={() => setAidOpen(true)}>
+            {t("오늘의 해설", "Study guide")}
+          </button>
+        )}
         <button
           type="button"
           className="study-progress-chip"
@@ -1001,6 +1009,14 @@ function Reader({
               </div>
             )}
             <div className="study-tools-actions">
+              {getDayAid(week, selectedDay) && (
+                <button
+                  type="button"
+                  onClick={() => toolAction(() => setAidOpen(true))}
+                >
+                  {t("오늘의 해설", "Study guide")}
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => toolAction(() => setMaterialsOpen(true))}
@@ -1077,6 +1093,14 @@ function Reader({
           </Dialog.Content>
         </Dialog.Portal>
       </Dialog.Root>
+      <Modal
+        title={t("오늘의 해설", "Study guide")}
+        open={aidOpen}
+        onOpenChange={setAidOpen}
+        onCloseAutoFocus={returnToReader}
+      >
+        <DayAid week={week} day={selectedDay} track={track} />
+      </Modal>
       <Modal
         title={t("오늘의 자료", "Today’s materials")}
         open={materialsOpen}

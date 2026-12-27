@@ -1716,5 +1716,21 @@
  "재설정 메일의 링크로 접속했거나 현재 로그인된 계정의 비밀번호를 변경합니다.": "Cambia la contraseña de la cuenta verificada por tu enlace o tu sesión actual.",
  "Environment Variables에 필수 4개를 넣습니다. 값은 기존 gokbanjeong-gospel-class 프로젝트의 Settings → Environment Variables에서 복사합니다.": "Agrega las 4 variables de entorno requeridas, copiando los valores de Settings → Environment Variables del proyecto existente gokbanjeong-gospel-class.",
  "Supabase 프로젝트 주소": "Dirección del proyecto de Supabase",
- "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Inicia sesión en supabase.com y abre el proyecto de Doctrina del Evangelio."
+ "supabase.com에 로그인 → 복음교리반 프로젝트를 엽니다.": "Inicia sesión en supabase.com y abre el proyecto de Doctrina del Evangelio.",
+ "오늘의 핵심": "La idea principal de hoy",
+ "생각할 질문": "Una pregunta para meditar",
+ "함께 하는 활동": "Actividad en familia",
+ "경전": "Escrituras",
+ "경전 도움말": "Ayudas para las Escrituras",
+ "덧붙인 설명": "Nota añadida",
+ "이번 주 학습자료": "Guía de estudio de esta semana",
+ "교재를 읽으며 함께 보도록 새로 쓴 도움 글입니다. 공식 교재가 아니며, 원문은 위의 공식 교재에서 읽을 수 있습니다.": "Un complemento nuevo para acompañar el manual. No es una publicación oficial; lee el original en el manual oficial de arriba.",
+ "핵심 원리": "Principios clave",
+ "배경 알아보기": "Contexto",
+ "낱말 풀이": "Palabras para conocer",
+ "함께 나눌 질문": "Preguntas para conversar",
+ "하루 분량": "Porciones diarias",
+ "이 날 분량 읽기": "Leer esta porción",
+ "가족과 함께 읽기": "Leer en familia",
+ "오늘의 해설": "Guía de estudio"
 }
