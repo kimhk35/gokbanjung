@@ -1,0 +1,537 @@
+{
+  "week": 54,
+  "glance": [
+    {
+      "ko": "예수님이 베들레헴에서 태어나십니다. 목자들, 시므온과 안나, 동방박사들이 저마다 다른 길로 그분을 만나 경배합니다.",
+      "en": "Jesus is born in Bethlehem. Shepherds, Simeon and Anna, and the Wise Men each come to Him by a different road and worship Him."
+    },
+    {
+      "ko": "한편 헤롯은 아기를 해치려 합니다. 요셉은 꿈에서 받은 경고를 따라 밤에 가족을 데리고 애굽으로 떠납니다.",
+      "en": "Herod, meanwhile, seeks to destroy the child. Warned in a dream, Joseph takes his family to Egypt by night."
+    },
+    {
+      "ko": "이번 주에는 ‘주님을 찾고 알아보는 법’과 ‘예수님처럼 자라는 법’을 배웁니다.",
+      "en": "This week we learn how to seek and recognize the Lord, and how to grow as Jesus grew."
+    }
+  ],
+  "background": [
+    {
+      "from": "helps",
+      "ko": "나사렛에서 베들레헴까지는 남쪽으로 약 145킬로미터였습니다. 걸어서 적어도 4~5일이 걸렸고, 임신한 마리아에게는 더 오래 걸렸을 수 있습니다.",
+      "en": "Bethlehem was about 145 kilometers (90 miles) south of Nazareth. Walking took at least four or five days, and perhaps longer for Mary, who was expecting."
+    },
+    {
+      "from": "helps",
+      "ko": "‘여관’으로 옮긴 그리스어는 ‘손님방’을 뜻하기도 합니다. 손님방에 자리가 없어, 가축이 밤을 보내던 아래층에서 예수님이 태어나셨을 것입니다.",
+      "en": "The Greek word translated “inn” can also mean a guest room. With no space there, Jesus was probably born on the lower level, where the animals spent the night."
+    },
+    {
+      "from": "helps",
+      "ko": "동방박사들이 언제 왔는지는 정확히 알 수 없습니다. 다만 마태는 그들이 구유가 아니라 집에서 예수님을 뵈었다고 적었습니다. 탄생 뒤 어느 정도 시간이 지났다는 뜻입니다. (마태복음 2:11)",
+      "en": "We do not know exactly when the Wise Men came. Matthew says they found Jesus in a house, not a manger, so some time had passed since His birth. (Matthew 2:11)"
+    },
+    {
+      "from": "helps",
+      "ko": "형편이 넉넉하지 않은 산모는 어린 양 대신 비둘기를 바칠 수 있었습니다. 마리아가 드린 제물은 이 가정이 가난했음을 보여 줍니다. (누가복음 2:24)",
+      "en": "A mother who could not afford a lamb was allowed to offer two birds instead. Mary’s offering shows that the family had little. (Luke 2:24)"
+    },
+    {
+      "from": "note",
+      "ko": "누가는 목자와 노인들의 이야기를, 마태는 동방박사와 헤롯의 이야기를 전합니다. 두 기록을 함께 읽으면 가까이 있던 가난한 이들과 멀리서 온 이방인이 모두 구주께 초대받았음을 볼 수 있습니다.",
+      "en": "Luke tells of the shepherds and the aged Simeon and Anna; Matthew tells of the Wise Men and Herod. Read together, they show that both the humble nearby and strangers from afar were invited to the Savior."
+    }
+  ],
+  "principles": [
+    {
+      "title": {
+        "ko": "주님은 낮은 자리로 오셔서 모두를 맞으십니다",
+        "en": "The Lord came to a lowly place to welcome everyone"
+      },
+      "ref": {
+        "ko": "누가복음 2:1~20",
+        "en": "Luke 2:1–20"
+      },
+      "body": {
+        "ko": "왕의 탄생 소식이 가장 먼저 닿은 곳은 궁전이 아니라 밤에 양을 지키던 들판이었습니다. 천사는 이 소식이 “온 백성에게 미칠 큰 기쁨의 좋은 소식”이라고 했습니다. 구유에 누이신 주님께 다가가지 못할 만큼 낮거나 먼 사람은 없습니다.",
+        "en": "News of the King’s birth came first not to a palace but to a field where shepherds watched by night. The angel called it “good tidings of great joy, which shall be to all people.” No one is too lowly or too far away to approach the Lord who lay in a manger."
+      },
+      "icon": "🐑"
+    },
+    {
+      "title": {
+        "ko": "오래 기다린 사람도 주님을 알아봅니다",
+        "en": "Those who wait long can recognize the Lord"
+      },
+      "ref": {
+        "ko": "누가복음 2:25~38",
+        "en": "Luke 2:25–38"
+      },
+      "body": {
+        "ko": "시므온과 안나는 특별한 표적을 보고 성전에 달려온 사람들이 아닙니다. 시므온은 성령의 음성을 따랐고, 안나는 날마다 금식하고 기도했습니다. 평소에 하나님 가까이 머물렀기에, 평범해 보이는 한 아기에게서 구주를 알아보았습니다.",
+        "en": "Simeon and Anna did not rush to the temple because of some dazzling sign. Simeon followed the Spirit, and Anna fasted and prayed day after day. Because they stayed close to God, they recognized the Savior in what looked like an ordinary baby."
+      },
+      "icon": "🕯️"
+    },
+    {
+      "title": {
+        "ko": "하나님은 가족을 지킬 길을 보여 주십니다",
+        "en": "God shows us how to protect our families"
+      },
+      "ref": {
+        "ko": "마태복음 2:12~23",
+        "en": "Matthew 2:12–23"
+      },
+      "body": {
+        "ko": "요셉은 한 번에 모든 계획을 듣지 못했습니다. 떠나라, 돌아가라, 갈릴리로 가라는 인도가 필요한 때마다 하나씩 왔습니다. 요셉은 경고를 받자 그 밤에 일어나 움직였습니다. 계시는 한 걸음씩 오기도 하고, 바로 따를 때 가족을 지키는 힘이 됩니다.",
+        "en": "Joseph was not given the whole plan at once. Leave, return, go to Galilee: each direction came when it was needed. When the warning came, he got up and left that very night. Revelation may come one step at a time, and acting on it can protect those we love."
+      },
+      "icon": "🧭"
+    },
+    {
+      "title": {
+        "ko": "예수님은 자라 가는 본을 보이셨습니다",
+        "en": "Jesus set the example of growth"
+      },
+      "ref": {
+        "ko": "누가복음 2:40~52",
+        "en": "Luke 2:40–52"
+      },
+      "body": {
+        "ko": "열두 살 예수님은 선생들 가운데 앉아 듣고 묻고 대답하셨고, 그 뒤 나사렛으로 돌아가 부모에게 순종하셨습니다. 누가는 그분이 지혜와 키, 하나님과의 관계, 사람과의 관계에서 자라 가셨다고 한 절로 요약합니다. 우리도 같은 네 방향으로 조금씩 자랄 수 있습니다.",
+        "en": "At twelve, Jesus sat among the teachers, listening, asking, and answering. Then He went home to Nazareth and obeyed His parents. In one verse Luke says He grew in wisdom and stature and in favor with God and man. We can grow, little by little, in the same four ways."
+      },
+      "icon": "🌱"
+    }
+  ],
+  "words": [
+    {
+      "word": {
+        "ko": "구유",
+        "en": "Manger"
+      },
+      "meaning": {
+        "ko": "가축의 여물을 담는 통. 예수님이 첫 밤을 보내신 자리입니다.",
+        "en": "A feeding trough for animals, where Jesus was laid."
+      }
+    },
+    {
+      "word": {
+        "ko": "강보",
+        "en": "Swaddling clothes"
+      },
+      "meaning": {
+        "ko": "갓난아기를 포근하게 감싸는 천입니다.",
+        "en": "Cloth wrapped snugly around a newborn."
+      }
+    },
+    {
+      "word": {
+        "ko": "정결예식",
+        "en": "Purification"
+      },
+      "meaning": {
+        "ko": "모세의 율법에 따라 아이를 낳은 어머니가 성전에서 제물을 드리던 의식입니다.",
+        "en": "The offering a mother made at the temple after childbirth under the law of Moses."
+      }
+    },
+    {
+      "word": {
+        "ko": "이스라엘의 위로",
+        "en": "The consolation of Israel"
+      },
+      "meaning": {
+        "ko": "시므온이 기다리던 메시야를 가리키는 말입니다.",
+        "en": "A name for the Messiah, whom Simeon was waiting for."
+      }
+    },
+    {
+      "word": {
+        "ko": "유향과 몰약",
+        "en": "Frankincense and myrrh"
+      },
+      "meaning": {
+        "ko": "향기 나는 귀한 나무 수지. 고대 이스라엘의 성전 예배에도 쓰였습니다.",
+        "en": "Costly, fragrant tree resins that were also used in ancient Israel’s temple worship."
+      }
+    },
+    {
+      "word": {
+        "ko": "베들레헴",
+        "en": "Bethlehem"
+      },
+      "meaning": {
+        "ko": "히브리어로 ‘떡의 집’이라는 뜻입니다.",
+        "en": "A Hebrew name meaning “house of bread.”"
+      }
+    }
+  ],
+  "discussion": [
+    {
+      "ko": "천사는 왜 목자들에게 가장 먼저 소식을 전했을까요? (누가복음 2:8~14)",
+      "en": "Why might the angel have brought the news to shepherds first? (Luke 2:8–14)"
+    },
+    {
+      "ko": "대제사장과 서기관들은 그리스도가 태어날 곳을 알았지만 찾아갔다는 기록이 없습니다. 아는 것과 찾아 나서는 것은 어떻게 다를까요? (마태복음 2:4~6)",
+      "en": "The chief priests and scribes knew where Christ would be born, yet we are not told that they went. How does knowing differ from seeking? (Matthew 2:4–6)"
+    },
+    {
+      "ko": "마리아는 들은 말을 마음에 새기어 생각했습니다. 나는 영적인 경험을 어떻게 간직하나요? (누가복음 2:19, 51)",
+      "en": "Mary kept these things and pondered them. How do you hold on to spiritual experiences? (Luke 2:19, 51)"
+    },
+    {
+      "ko": "요셉은 이번 주에 읽은 말씀에서 꿈으로 몇 번 인도를 받았고, 그 인도는 언제 왔나요? (마태복음 2:13, 19, 22)",
+      "en": "How many times was Joseph guided by a dream in this week’s reading, and when did the direction come? (Matthew 2:13, 19, 22)"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "adult": {
+        "read": {
+          "ko": "누가복음 2:1~21",
+          "en": "Luke 2:1–21"
+        },
+        "core": {
+          "ko": "온 세상을 다스리던 황제의 명령 때문에 마리아와 요셉은 먼 길을 떠났고, 그 길 끝에서 예수님은 구유에 누이셨습니다. 세상은 황제의 이름을 기억했지만, 하늘은 들판의 목자들에게 구주의 탄생을 알렸습니다. 목자들은 듣고 나서 “빨리 가서” 확인했고, 본 것을 다른 사람에게 전했습니다.",
+          "en": "A decree from the emperor sent Mary and Joseph on a long journey, and at its end Jesus lay in a manger. The world was watching the emperor, but heaven told shepherds in a field that the Savior was born. They “came with haste,” saw for themselves, and told others what they had seen."
+        },
+        "practice": {
+          "ko": "목자들처럼 오늘 들은 좋은 소식 하나를 미루지 말고 한 사람에게 전해 보세요.",
+          "en": "Like the shepherds, share one piece of good news with someone today without putting it off."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "예수님이 태어나시기 아주 오래전에, 선지자들은 구주가 오실 거라고 알려 주었어요. 그 말씀은 모두 이루어졌어요.",
+          "en": "Long, long before Jesus was born, prophets said that the Savior would come. Everything they said came true."
+        },
+        "practice": {
+          "ko": "‘예수님이 태어나셔서 참 좋아요. 왜냐하면…’으로 시작하는 말을 한 사람씩 이어 보세요.",
+          "en": "Take turns finishing this sentence: “I am glad Jesus was born because…”"
+        }
+      }
+    },
+    {
+      "day": 2,
+      "adult": {
+        "read": {
+          "ko": "누가복음 2:22~39",
+          "en": "Luke 2:22–39"
+        },
+        "core": {
+          "ko": "시므온은 성령의 감동으로 그날 그 시간에 성전에 들어갔습니다. 안나는 결혼한 지 일곱 해 만에 남편을 잃었지만, 성전을 떠나지 않고 하나님을 섬겼습니다. 두 사람은 아기를 보고 하나님께 감사했고, 안나는 구원을 기다리던 사람들에게 그분에 대해 말했습니다.",
+          "en": "Led by the Spirit, Simeon came into the temple at just the right hour. Anna had lost her husband after only seven years of marriage, yet she stayed in the temple and served God. Both gave thanks to God when they saw the child, and Anna spoke of Him to all who were waiting for redemption."
+        },
+        "practice": {
+          "ko": "이번 주에 성전이나 조용한 곳에서 하나님 가까이에 머물 시간을 달력에 적어 두세요.",
+          "en": "Put a time on your calendar this week to be close to God, in the temple or in a quiet place."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "천사는 목자들에게 “무서워하지 말라”고 말했어요. 목자들은 달려가 아기 예수님을 만났어요.",
+          "en": "The angel told the shepherds, “Fear not.” They hurried and found the baby Jesus."
+        },
+        "practice": {
+          "ko": "목자가 되어 “구주가 태어나셨어요!” 하고 다른 방에 있는 가족에게 전해 보세요.",
+          "en": "Pretend to be a shepherd and tell someone in another room, “The Savior is born!”"
+        }
+      }
+    },
+    {
+      "day": 3,
+      "adult": {
+        "read": {
+          "ko": "마태복음 2:1~12",
+          "en": "Matthew 2:1–12"
+        },
+        "core": {
+          "ko": "동방박사들은 별을 보고 길을 나섰지만, 어디로 가야 하는지는 물어보며 찾아야 했습니다. 마침내 아기를 만났을 때 그들은 먼저 엎드려 경배하고, 그다음에 귀한 예물을 드렸습니다. 그리고 꿈에서 받은 지시대로 “다른 길로” 돌아갔습니다.",
+          "en": "The Wise Men set out because of a star, but they still had to ask where to go. When they found the child, they first fell down and worshipped, and then gave their treasures. Warned in a dream, they went home “another way.”"
+        },
+        "practice": {
+          "ko": "올해 주님께 드리고 싶은 예물 한 가지를 정해 보세요. 시간, 재능, 버리고 싶은 습관도 좋습니다.",
+          "en": "Choose one gift you would like to give the Lord this year: time, a talent, or a habit you want to give up."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "동방박사들은 별을 따라 먼 길을 왔어요. 예수님을 만나자 엎드려 경배하고 귀한 선물을 드렸어요.",
+          "en": "The Wise Men traveled a long way, following the star. When they found Jesus, they worshipped Him and gave Him precious gifts."
+        },
+        "practice": {
+          "ko": "종이 별을 만들어 ‘내가 예수님께 드리고 싶은 것’을 적고 잘 보이는 곳에 붙이세요.",
+          "en": "Make a paper star, write what you want to give Jesus, and hang it where you can see it."
+        }
+      }
+    },
+    {
+      "day": 4,
+      "adult": {
+        "read": {
+          "ko": "마태복음 2:13~23",
+          "en": "Matthew 2:13–23"
+        },
+        "core": {
+          "ko": "천사가 “일어나”라고 하자 요셉은 밤에 일어나 떠났습니다. 구주의 가족도 낯선 나라에서 피난살이를 했습니다. 베들레헴의 슬픔은 이 이야기에서 지워지지 않습니다. 그러나 하나님은 요셉에게 필요한 인도를 때마다 주셨고, 가족은 마침내 나사렛에 이르렀습니다.",
+          "en": "When the angel said, “Arise,” Joseph arose and left by night. The Savior’s own family lived as refugees in a strange land. The sorrow of Bethlehem is not hidden from this account. Yet God gave Joseph direction each time he needed it, and the family came at last to Nazareth."
+        },
+        "practice": {
+          "ko": "가족을 위해 지금 필요한 인도가 무엇인지 기도로 여쭙고, 떠오르는 생각을 적어 두세요.",
+          "en": "Ask in prayer what guidance your family needs now, and write down the thoughts that come."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "예수님도 우리처럼 아기였고 조금씩 자라셨어요. 몸도, 마음도, 지혜도 자라셨어요.",
+          "en": "Jesus was once a baby, just like us, and He grew little by little in body, heart, and wisdom."
+        },
+        "practice": {
+          "ko": "키를 재어 표시하고, 옆에 올해 더 자라고 싶은 마음 한 가지를 적으세요.",
+          "en": "Measure how tall you are, and next to the mark write one way you want your heart to grow this year."
+        }
+      }
+    },
+    {
+      "day": 5,
+      "adult": {
+        "read": {
+          "ko": "누가복음 2:40~51",
+          "en": "Luke 2:40–51"
+        },
+        "core": {
+          "ko": "마리아와 요셉은 사흘 만에 성전에서 예수님을 찾았습니다. 예수님은 자신이 누구의 아들이며 무엇을 해야 하는지 이미 알고 계셨습니다. 그러면서도 나사렛으로 내려가 부모에게 순종하셨습니다. 하나님의 일에 마음을 두는 것과 가족을 귀하게 여기는 것은 서로 맞서지 않습니다.",
+          "en": "After three days Mary and Joseph found Jesus in the temple. He already knew whose Son He was and what He was to do. Even so, He went down to Nazareth and was subject to them. Caring about God’s work and honoring family belong together."
+        },
+        "practice": {
+          "ko": "오늘 하는 일 가운데 하나를 골라, 그것이 어떻게 하나님 아버지의 일이 될 수 있는지 생각해 보세요.",
+          "en": "Pick one of today’s tasks and think about how it could be part of Heavenly Father’s work."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "예수님은 열두 살 때 성전에서 선생님들과 하나님에 대해 이야기하셨어요. 집에 돌아가서는 부모님 말씀을 잘 들으셨어요.",
+          "en": "When Jesus was twelve, He talked with the teachers in the temple about God. When He went home, He obeyed His parents."
+        },
+        "practice": {
+          "ko": "오늘 부모님이나 가족을 돕는 일 하나를 시키기 전에 먼저 해 보세요.",
+          "en": "Do one helpful thing for your family today before anyone asks."
+        }
+      }
+    },
+    {
+      "day": 6,
+      "adult": {
+        "read": {
+          "ko": "누가복음 2:52",
+          "en": "Luke 2:52"
+        },
+        "core": {
+          "ko": "이 한 절은 예수님의 열두 살 이후 약 십팔 년을 담고 있습니다. 기적도 군중도 나오지 않는 조용한 시간이지만, 그동안 예수님은 계속 자라 가셨습니다. 눈에 띄지 않는 하루하루도 하나님 앞에서 자라는 시간입니다.",
+          "en": "This one verse covers about eighteen years after Jesus was twelve. There are no crowds or miracles in it, only steady growth. Quiet, unnoticed days can also be days of growth before God."
+        },
+        "practice": {
+          "ko": "지혜, 몸, 하나님, 사람. 네 칸을 그리고 다음 주에 할 작은 일을 하나씩 적어 보세요.",
+          "en": "Draw four boxes: wisdom, body, God, others. Write one small thing in each to do next week."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "목자, 시므온, 안나, 동방박사. 이번 주에 만난 사람들은 모두 예수님을 만나고 기뻐했어요.",
+          "en": "The shepherds, Simeon, Anna, and the Wise Men were all filled with joy when they met Jesus."
+        },
+        "practice": {
+          "ko": "가장 좋아하는 인물을 골라 그 사람이 되어 가족에게 이야기를 들려주세요.",
+          "en": "Choose your favorite person from the story and tell your family what happened as if you were that person."
+        }
+      }
+    }
+  ],
+  "visual": {
+    "hub": {
+      "title": {
+        "ko": "아기 예수님께 나아온 사람들",
+        "en": "Those who came to the Christ child"
+      },
+      "center": {
+        "icon": "⭐",
+        "name": {
+          "ko": "예수 그리스도",
+          "en": "Jesus Christ"
+        },
+        "note": {
+          "ko": "다윗의 동네에 나신 구주",
+          "en": "The Savior, born in the city of David"
+        }
+      },
+      "around": [
+        {
+          "day": 1,
+          "icon": "💛",
+          "name": {
+            "ko": "마리아와 요셉",
+            "en": "Mary and Joseph"
+          },
+          "note": {
+            "ko": "먼 길을 와서 아기를 구유에 누인 부모",
+            "en": "They came a long way and laid Him in a manger"
+          }
+        },
+        {
+          "day": 1,
+          "icon": "🐑",
+          "name": {
+            "ko": "목자들",
+            "en": "The shepherds"
+          },
+          "note": {
+            "ko": "소식을 듣고 빨리 가서 전한 사람들",
+            "en": "They heard, hurried, and told others"
+          }
+        },
+        {
+          "day": 2,
+          "icon": "🕯️",
+          "name": {
+            "ko": "시므온",
+            "en": "Simeon"
+          },
+          "note": {
+            "ko": "성령을 따라 성전에 들어간 의로운 사람",
+            "en": "A just man led to the temple by the Spirit"
+          }
+        },
+        {
+          "day": 2,
+          "icon": "🙏",
+          "name": {
+            "ko": "안나",
+            "en": "Anna"
+          },
+          "note": {
+            "ko": "성전에서 금식하고 기도한 선지자",
+            "en": "A prophetess who served with fasting and prayer"
+          }
+        },
+        {
+          "day": 3,
+          "icon": "🐪",
+          "name": {
+            "ko": "동방박사들",
+            "en": "The Wise Men"
+          },
+          "note": {
+            "ko": "별을 따라와 경배하고 예물을 드린 사람들",
+            "en": "They followed the star, worshipped, and gave gifts"
+          }
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "day": 1,
+        "icon": "🐑",
+        "when": {
+          "ko": "탄생의 밤",
+          "en": "The night of His birth"
+        },
+        "title": {
+          "ko": "목자들이 구유에 누인 아기를 찾다",
+          "en": "Shepherds find the babe in a manger"
+        },
+        "ref": {
+          "ko": "누가복음 2:1~20",
+          "en": "Luke 2:1–20"
+        }
+      },
+      {
+        "day": 2,
+        "icon": "🕊️",
+        "when": {
+          "ko": "정결예식의 날",
+          "en": "The days of purification"
+        },
+        "title": {
+          "ko": "시므온과 안나가 성전에서 구주를 만나다",
+          "en": "Simeon and Anna meet the Savior in the temple"
+        },
+        "ref": {
+          "ko": "누가복음 2:22~38",
+          "en": "Luke 2:22–38"
+        }
+      },
+      {
+        "day": 3,
+        "icon": "🌟",
+        "when": {
+          "ko": "얼마 뒤",
+          "en": "Some time later"
+        },
+        "title": {
+          "ko": "동방박사들이 별을 따라오다",
+          "en": "The Wise Men follow the star"
+        },
+        "ref": {
+          "ko": "마태복음 2:1~12",
+          "en": "Matthew 2:1–12"
+        }
+      },
+      {
+        "day": 4,
+        "icon": "🌙",
+        "when": {
+          "ko": "그 밤",
+          "en": "By night"
+        },
+        "title": {
+          "ko": "요셉이 가족을 데리고 애굽으로 떠나다",
+          "en": "Joseph takes his family to Egypt"
+        },
+        "ref": {
+          "ko": "마태복음 2:13~15",
+          "en": "Matthew 2:13–15"
+        }
+      },
+      {
+        "day": 4,
+        "icon": "🏡",
+        "when": {
+          "ko": "헤롯이 죽은 뒤",
+          "en": "After Herod’s death"
+        },
+        "title": {
+          "ko": "나사렛에 자리 잡다",
+          "en": "The family settles in Nazareth"
+        },
+        "ref": {
+          "ko": "마태복음 2:19~23",
+          "en": "Matthew 2:19–23"
+        }
+      },
+      {
+        "day": 5,
+        "icon": "📜",
+        "when": {
+          "ko": "열두 살",
+          "en": "At twelve years old"
+        },
+        "title": {
+          "ko": "성전에서 선생들과 이야기하시다",
+          "en": "Jesus speaks with the teachers in the temple"
+        },
+        "ref": {
+          "ko": "누가복음 2:41~51",
+          "en": "Luke 2:41–51"
+        }
+      }
+    ],
+    "dayIcons": [
+      "🐑",
+      "🕯️",
+      "🌟",
+      "🌙",
+      "📜",
+      "🌱"
+    ]
+  }
+}

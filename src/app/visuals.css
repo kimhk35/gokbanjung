@@ -218,6 +218,49 @@
   border-color: var(--gold);
   font-size: 1.9rem;
 }
+.week-aid .hub-title {
+  margin: 0 0 14px;
+  text-align: center;
+  color: var(--gold);
+}
+.hub-center {
+  display: flex;
+  justify-content: center;
+}
+.hub {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px 10px;
+  margin: 0;
+  padding: 26px 0 0;
+  list-style: none;
+}
+.hub li {
+  position: relative;
+  flex: 1 1 128px;
+  max-width: 190px;
+}
+.hub li::before {
+  content: "";
+  position: absolute;
+  top: -18px;
+  left: calc(50% - 2px);
+  width: 4px;
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(var(--gold), var(--navy));
+}
+.hub a {
+  display: block;
+  padding: 10px 6px;
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+}
+.hub a:is(:hover, :focus-visible) {
+  background: var(--soft);
+}
 .stem {
   width: 4px;
   height: 30px;

@@ -33,10 +33,13 @@ def write_english(week, labels, retrieved):
         assert next(n for n in tree.root.walk() if n.tag == "html").attrs["lang"] == "en", sid
         main = next(n for n in tree.root.walk() if n.attrs.get("id") == "main")
         body = [row for row in document["units"] if not row["note"]]
-        body += [shared.media_unit(main, anchor) for anchor in source.get("mediaAnchors", [])]
+        # Players are numbered per edition, so differing pairs are declared.
+        paired = source.get("englishMedia", {})
+        body += [shared.media_unit(main, paired.get(a, a)) for a in source.get("mediaAnchors", [])]
         position = {anchor: i for i, anchor in enumerate(document["allIds"])}
         body.sort(key=lambda row: position[row["anchor"]])
         originals = {unit["anchor"]: unit for unit in source["units"]}
+        known = {paired.get(a, a) for a in originals}
         wanted = shared.verses(originals.values())
         if wanted:
             whole = "verses" not in source
@@ -57,11 +60,11 @@ def write_english(week, labels, retrieved):
             elif len(tasks[sid]) == 1:
                 chosen = body
             else:
-                ids = {row["anchor"] for row in rows}
+                ids = {paired.get(row["anchor"], row["anchor"]) for row in rows}
                 chosen = []
                 for row in body:
                     # A paragraph printed only in English stays with the text above it.
-                    extra = row["anchor"] not in originals and chosen and chosen[-1] is previous
+                    extra = row["anchor"] not in known and chosen and chosen[-1] is previous
                     if row["anchor"] in ids or extra:
                         chosen.append(row)
                     previous = row

@@ -88,7 +88,7 @@ export function WeekAid({ week }: { week: number }) {
       <DayPath week={week} />
       {aid.visual && (
         <>
-          <PeopleMap visual={aid.visual} />
+          <PeopleMap visual={aid.visual} week={week} />
           <StoryLine visual={aid.visual} week={week} />
         </>
       )}
