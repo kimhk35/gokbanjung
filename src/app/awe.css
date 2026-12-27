@@ -1,0 +1,621 @@
+/* Slow, quiet light: a sky that follows the hour, rays, stars, and light that
+   answers reading. Moving parts need data-effects="on"; the sky colours do not. */
+
+/* 1. Sky by the hour (Korea). Every stop stays light enough for dark text. */
+:root:not([data-theme="dark"]) .scene {
+  transition: background 1s;
+}
+:root[data-sky="day"]:not([data-theme="dark"]) .scene {
+  background: linear-gradient(#c9e4f6, #e4f1f5 45%, #f8f3e2 75%, #fdeccd);
+}
+:root[data-sky="dusk"]:not([data-theme="dark"]) .scene {
+  background: linear-gradient(#ddd6f3, #f3dcea 40%, #fddccb 70%, #fbd3a4);
+}
+:root[data-sky="night"]:not([data-theme="dark"]) .scene {
+  background: linear-gradient(#d3dcf4, #dfe0f4 45%, #ebe4f3 78%, #f5e8ea);
+}
+:root[data-sky="day"] .scene-sun {
+  bottom: 58%;
+  left: 74%;
+}
+:root[data-sky="dusk"] .scene-sun {
+  bottom: 8%;
+  left: 24%;
+  background: radial-gradient(
+    circle,
+    #fff3d6 0 6%,
+    #ffc98ea6 13%,
+    #ff9f8a40 34%,
+    transparent 66%
+  );
+}
+:root[data-sky="night"] .scene-sun {
+  bottom: 74%;
+  left: 82%;
+  background: radial-gradient(
+    circle,
+    #fff 0 4%,
+    #ffffffb3 4.4%,
+    #dfe6ff66 14%,
+    transparent 50%
+  );
+}
+
+/* 2. Layers that only exist while effects are on */
+:is(
+  .scene-milky,
+  .scene-aurora,
+  .scene-rays,
+  .scene-stars,
+  .scene-comet,
+  .scene-dust
+) {
+  display: none;
+}
+[data-effects="on"] :is(.scene-rays, .scene-dust, .scene-stars) {
+  display: block;
+}
+[data-effects="on"][data-theme="dark"]
+  :is(.scene-milky, .scene-aurora, .scene-comet) {
+  display: block;
+}
+
+/* Shafts of light turning slowly around the sun */
+.scene-rays {
+  left: 50%;
+  bottom: 12%;
+  width: 190vmax;
+  height: 190vmax;
+  margin: 0 0 -95vmax -95vmax;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 0deg,
+    transparent 0 5deg,
+    #fff8dc85 9deg,
+    transparent 14deg 22deg,
+    #ffefc266 27deg,
+    transparent 33deg 45deg
+  );
+  mask-image: radial-gradient(circle, #000 4%, #0006 26%, transparent 60%);
+  animation: awe-turn 240s linear infinite;
+}
+:root[data-sky="day"] .scene-rays {
+  bottom: 58%;
+  left: 74%;
+}
+:root[data-sky="dusk"] .scene-rays {
+  bottom: 8%;
+  left: 24%;
+}
+:root[data-sky="night"] .scene-rays {
+  bottom: 74%;
+  left: 82%;
+  opacity: 0.6;
+}
+:root[data-theme="dark"] .scene-rays {
+  opacity: 0.13;
+}
+@keyframes awe-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Golden dust climbing like incense */
+.scene-dust,
+.scene-stars {
+  inset: 0;
+}
+.scene-dust i {
+  position: absolute;
+  bottom: -20px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffdf0, #ffd98a 45%, transparent 72%);
+  animation: awe-climb 20s linear infinite;
+}
+@keyframes awe-climb {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  12% {
+    opacity: 0.95;
+  }
+  50% {
+    transform: translate(46px, -52vh) scale(1.25);
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-14px, -104vh) scale(0.6);
+  }
+}
+
+/* Night sky (dark screen): stars, the Milky Way, aurora and a rare comet */
+.scene-stars i {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 6px 1px #cfe0ff;
+  animation: fx-twinkle 5s ease-in-out infinite;
+}
+:root:not([data-theme="dark"]) .scene-stars {
+  opacity: 0;
+}
+:root[data-sky="night"]:not([data-theme="dark"]) .scene-stars {
+  opacity: 0.9;
+}
+:root[data-theme="dark"] .scene {
+  background: linear-gradient(#050b1c, #0c1a33 40%, #1d2747 72%, #3a3350);
+}
+.scene-milky {
+  inset: -30% -20%;
+  background:
+    radial-gradient(ellipse 60% 9% at 50% 50%, #cdd8ff47, transparent 70%),
+    radial-gradient(ellipse 34% 5% at 38% 49%, #ffd9b83d, transparent 70%),
+    radial-gradient(ellipse 28% 6% at 66% 51%, #b59cff3b, transparent 70%);
+  transform: rotate(-24deg);
+}
+.scene-aurora {
+  top: -6%;
+  left: -12%;
+  width: 124%;
+  height: 78%;
+  filter: blur(30px);
+  mask-image: linear-gradient(transparent, #000 35%, transparent 94%);
+  background: repeating-linear-gradient(
+    97deg,
+    transparent 0 5%,
+    #45f0c48c 11%,
+    #6cc0ff73 17%,
+    transparent 25% 31%,
+    #b48cff85 37%,
+    transparent 46%
+  );
+  animation: awe-aurora 26s ease-in-out infinite alternate;
+}
+.scene-aurora.a1 {
+  opacity: 0.65;
+  animation-duration: 39s;
+  animation-direction: alternate-reverse;
+}
+@keyframes awe-aurora {
+  from {
+    transform: translateX(-7%) skewX(-9deg) scaleY(0.88);
+  }
+  to {
+    transform: translateX(8%) skewX(11deg) scaleY(1.16);
+  }
+}
+.scene-comet,
+.hero-lights .comet {
+  position: absolute;
+  top: 9%;
+  left: 78%;
+  width: 190px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #fff, #bfd6ffb3 20%, transparent);
+  opacity: 0;
+  animation: awe-comet 17s 4s ease-in infinite;
+}
+.scene-comet.late {
+  top: 24%;
+  left: 46%;
+  animation-delay: 12s;
+}
+@keyframes awe-comet {
+  0% {
+    opacity: 0;
+    transform: rotate(-28deg) translateX(0);
+  }
+  1.5% {
+    opacity: 1;
+  }
+  7%,
+  100% {
+    opacity: 0;
+    transform: rotate(-28deg) translateX(-62vw);
+  }
+}
+
+:root[data-theme="dark"][data-effects="on"] .site-header {
+  background: color-mix(in srgb, #0a1a26 48%, transparent);
+}
+/* Phones: half the particles, one aurora */
+@media (max-width: 760px) {
+  .scene-dust i:nth-child(even),
+  .scene-stars i:nth-child(3n),
+  [data-effects="on"][data-theme="dark"] .scene-aurora.a1 {
+    display: none;
+  }
+}
+
+/* Slow devices (effects.tsx measures the frame rate) keep only light touches */
+[data-calm]
+  :is(.scene-rays, .scene-aurora, .scene-dust, .fx-lamp, .hero-lights b),
+[data-calm] main .page-title::after {
+  display: none !important;
+}
+
+/* 3. A lamp that follows the pointer */
+.fx-lamp {
+  position: absolute;
+  top: -230px;
+  left: -230px;
+  width: 460px;
+  height: 460px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #ffe7a838,
+    #ffd98a14 42%,
+    transparent 68%
+  );
+}
+:root[data-theme="dark"] .fx-lamp {
+  background: radial-gradient(
+    circle,
+    #ffdf9a30,
+    #9fc4ff12 45%,
+    transparent 68%
+  );
+}
+@media not all and (hover: hover) and (pointer: fine) {
+  .fx-lamp {
+    display: none;
+  }
+}
+
+/* 4. First visit of the day: light parts the dark, over any opening dialog */
+[data-effects="on"] .fx-layer:has(.fx-dawn) {
+  z-index: 10000;
+}
+.fx-dawn {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #060b1f;
+  animation: awe-dawn 3.6s ease-in-out forwards;
+}
+.fx-dawn i {
+  position: absolute;
+  width: 3px;
+  height: 130%;
+  background: #fffbe8;
+  box-shadow:
+    0 0 30px 8px #fff3c4,
+    0 0 120px 40px #ffd98aa6;
+  animation: awe-part 3.6s cubic-bezier(0.7, 0, 0.3, 1) forwards;
+}
+.fx-dawn b {
+  position: absolute;
+  width: 150vmax;
+  height: 150vmax;
+  background: repeating-conic-gradient(
+    transparent 0 6deg,
+    #ffe9b542 10deg,
+    transparent 15deg 24deg
+  );
+  mask-image: radial-gradient(circle, #000, transparent 62%);
+  animation: awe-burst 3.6s ease-out forwards;
+}
+.fx-dawn p {
+  position: relative;
+  margin: 0;
+  font-family: "Nanum Myeongjo", "Batang", Georgia, serif;
+  font-size: clamp(1.8rem, 5vw, 3.4rem);
+  letter-spacing: 0.24em;
+  color: #fffbe8;
+  text-shadow:
+    0 0 24px #ffdf9a,
+    0 2px 14px #000;
+  animation: awe-word 3.6s ease-out forwards;
+}
+@keyframes awe-dawn {
+  0% {
+    background: #060b1f00;
+  }
+  12%,
+  52% {
+    opacity: 1;
+    background: #060b1f;
+  }
+  78% {
+    background: #fff6dd;
+    opacity: 0.85;
+  }
+  100% {
+    background: #fff6dd;
+    opacity: 0;
+  }
+}
+@keyframes awe-part {
+  0%,
+  8% {
+    transform: scale(1, 0);
+  }
+  42% {
+    transform: scale(1, 1);
+  }
+  80%,
+  100% {
+    transform: scale(900, 1);
+  }
+}
+@keyframes awe-burst {
+  0%,
+  25% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  65% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.3) rotate(22deg);
+  }
+}
+@keyframes awe-word {
+  0%,
+  16% {
+    opacity: 0;
+    letter-spacing: 0.6em;
+    filter: blur(12px);
+  }
+  44%,
+  58% {
+    opacity: 1;
+    letter-spacing: 0.24em;
+    filter: none;
+  }
+  76%,
+  100% {
+    opacity: 0;
+    filter: blur(8px);
+  }
+}
+
+/* 5. A finished day: a pillar of light comes down */
+.fx-glory {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  overflow: hidden;
+  animation: awe-glory 4.2s ease-in-out forwards;
+}
+.fx-glory i {
+  position: absolute;
+  top: 0;
+  width: min(1100px, 160vw);
+  height: 100%;
+  background: conic-gradient(
+    from 158deg at 50% -22%,
+    transparent,
+    #ffd98a26 7deg,
+    #ffe7a880 15deg,
+    #fffbe6b3 22deg,
+    #ffe7a880 29deg,
+    #ffd98a26 37deg,
+    transparent 44deg
+  );
+  mask-image: linear-gradient(#000, #0009 55%, transparent);
+  filter: blur(12px);
+  transform-origin: top;
+  animation: awe-pillar 4.2s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+.fx-glory b {
+  width: 260px;
+  aspect-ratio: 1;
+  margin-bottom: 12vh;
+  border: 3px solid #fff0c4;
+  border-radius: 50%;
+  box-shadow:
+    0 0 40px #ffd98a,
+    inset 0 0 40px #ffd98a;
+  animation: awe-ring 2.6s 0.5s ease-out both;
+}
+@keyframes awe-glory {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  18%,
+  62% {
+    opacity: 1;
+  }
+}
+@keyframes awe-pillar {
+  from {
+    transform: scale(0.15, 0);
+  }
+  45%,
+  to {
+    transform: none;
+  }
+}
+@keyframes awe-ring {
+  from {
+    opacity: 1;
+    transform: scale(0.1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(5);
+  }
+}
+
+/* 6. Hero: a breathing halo, a comet, and depth that follows the pointer */
+.hero-lights .halo {
+  position: absolute;
+  top: -12%;
+  right: 0;
+  width: 46%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #fff2c44d,
+    #ffd98a24 38%,
+    transparent 66%
+  );
+  mix-blend-mode: screen;
+  animation: awe-halo 9s ease-in-out infinite;
+}
+.hero-lights .comet {
+  top: 12%;
+  left: 44%;
+  width: 150px;
+  animation-delay: 2.5s;
+  animation-duration: 13s;
+}
+[data-effects="on"] .hero-lights {
+  transform: translate(calc(var(--px, 0) * -22px), calc(var(--py, 0) * -16px));
+  transition: transform 0.5s ease-out;
+}
+@keyframes awe-halo {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+/* 7. Light inside the books, titles and pictures */
+[data-effects="on"] main .week-card {
+  position: relative;
+}
+[data-effects="on"] main .week-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 4% -14px;
+  height: 78%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 50% 100%,
+    #ffe08c,
+    #ffd98a80 40%,
+    transparent 70%
+  );
+  filter: blur(16px);
+  opacity: 0;
+  transform: scaleY(0.4);
+  transform-origin: bottom;
+  transition:
+    opacity 0.5s,
+    transform 0.6s;
+  pointer-events: none;
+}
+[data-effects="on"] main .week-card:is(:hover, .current)::after {
+  opacity: 1;
+  transform: scale(1.16, 1.3);
+}
+[data-effects="on"] main .page-title {
+  position: relative;
+  overflow: hidden;
+}
+[data-effects="on"] main .page-title::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -390px;
+  width: 780px;
+  aspect-ratio: 1;
+  translate: 0 -50%;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    transparent 0 7deg,
+    #ffd98a59 12deg,
+    transparent 18deg 30deg
+  );
+  mask-image: radial-gradient(circle, #000, transparent 68%);
+  filter: blur(5px);
+  animation: awe-turn 130s linear infinite;
+}
+:root[data-theme="dark"][data-effects="on"] main .page-title::after {
+  opacity: 0.55;
+}
+[data-effects="on"] main .page-title > * {
+  position: relative;
+  z-index: 1;
+}
+[data-effects="on"] main .page-title h1 {
+  animation: awe-title 2.2s ease-out backwards;
+}
+@keyframes awe-title {
+  from {
+    opacity: 0;
+    filter: blur(9px);
+    text-shadow: 0 0 40px #ffcf6b;
+  }
+  55% {
+    opacity: 1;
+    filter: none;
+    text-shadow: 0 0 26px #ffcf6b;
+  }
+}
+[data-effects="on"] main .person.child > span {
+  animation: awe-medal 5s ease-in-out infinite;
+}
+@keyframes awe-medal {
+  0%,
+  100% {
+    box-shadow:
+      0 5px 0 var(--edge),
+      0 0 0 0 #ffd98a99,
+      0 0 18px 4px #ffd98a66;
+  }
+  50% {
+    box-shadow:
+      0 5px 0 var(--edge),
+      0 0 0 13px #ffd98a24,
+      0 0 46px 16px #ffd98aa6;
+  }
+}
+[data-effects="on"] main .story-line li:not(:last-child)::before {
+  opacity: 0.85;
+  background:
+    linear-gradient(transparent, #fff3c4 45%, #ffc84f 55%, transparent)
+      no-repeat 0 -60% / 100% 45%,
+    linear-gradient(var(--navy), var(--gold));
+  animation: awe-flow 4.5s linear infinite;
+}
+@keyframes awe-flow {
+  to {
+    background-position:
+      0 160%,
+      0 0;
+  }
+}
+
+/* Sections arrive out of a soft haze */
+[data-effects="on"] [data-fx="wait"] {
+  filter: blur(7px);
+}
+[data-effects="on"] [data-fx="in"]:not([data-tilt]) {
+  transition:
+    opacity 0.9s var(--fx-delay, 0ms) ease-out,
+    filter 0.9s var(--fx-delay, 0ms) ease-out,
+    transform 0.9s var(--fx-delay, 0ms) cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.25s;
+}
+@media print {
+  [data-fx="wait"] {
+    filter: none !important;
+  }
+}
