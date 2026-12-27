@@ -3,11 +3,11 @@ import { z } from "zod";
 import { asActor, privileged, type DB } from "./db";
 import { ensure, AppError } from "./errors";
 import type { Actor } from "./types";
-import { curriculum, COURSE } from "./curriculum";
+import { curriculum, COURSE, LAST_WEEK } from "./curriculum";
 import { canManageRecords } from "./access";
 import { getStudyPointSummary, getStudyPointTotals } from "./study-points";
 import { studyTasks } from "./cfm-study-plan";
-export const weekSchema = z.coerce.number().int().min(1).max(52);
+export const weekSchema = z.coerce.number().int().min(1).max(LAST_WEEK);
 const text = z.string().trim().min(1).max(6000);
 export async function rateLimit(key: string, limit: number, seconds = 3600) {
   await privileged(async (db) => {

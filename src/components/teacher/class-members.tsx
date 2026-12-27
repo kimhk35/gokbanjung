@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useApp } from "../provider";
 import { api } from "@/lib/client";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekNo, WEEKS_PER_YEAR } from "@/lib/curriculum";
 import { loginStatus } from "@/lib/login-status";
 import type { Actor } from "@/lib/types";
 import { WeekPicker } from "../learning/learn";
@@ -229,10 +229,13 @@ export function ClassMembers() {
                             {t("주차별 현황", "Weekly progress")}
                           </summary>
                           <div className="member-week-progress">
-                            {Array.from({ length: 52 }, (_, i) => i + 1).map(
+                            {Array.from(
+                              { length: WEEKS_PER_YEAR },
+                              (_, i) => week - weekNo(week) + i + 1,
+                            ).map(
                               (w) => (
                                 <span key={w}>
-                                  {t("{w}주", "W{w}", { w })} ·{" "}
+                                  {t("{w}주", "W{w}", { w: weekNo(w) })} ·{" "}
                                   {m.progress.find((p) => p.week === w)?.days ||
                                     0}
                                   /7

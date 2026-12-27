@@ -2,6 +2,7 @@
 // sentences in it. A text is shown only after an editor confirms posting
 // rights and gives the source; edits of a published text become a new draft
 // version so readers keep seeing the published one until it is replaced.
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { privileged, type DB } from "./db";
 import { AppError, ensure } from "./errors";
@@ -52,7 +53,7 @@ const shape = (r: Row): LessonText => ({
   updated_at: new Date(r.updated_at as string).toISOString(),
 });
 const weekLang = z.object({
-  week: z.coerce.number().int().min(1).max(52),
+  week: z.coerce.number().int().min(1).max(LAST_WEEK),
   lang: z.enum(["ko", "en"]),
 });
 
@@ -90,7 +91,7 @@ export async function getLessonText(a: Actor | null, params: URLSearchParams) {
 }
 
 const textInput = z.object({
-  week: z.number().int().min(1).max(52),
+  week: z.number().int().min(1).max(LAST_WEEK),
   lang: z.enum(["ko", "en"]),
   title: z.string().trim().min(1).max(200),
   body_markdown: z.string().trim().min(1).max(204800),

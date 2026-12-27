@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useApp } from "../provider";
 import { recommendedQuestion } from "@/lib/recommendations";
-import { officialUrl } from "@/lib/curriculum";
+import { officialUrl, weekNo } from "@/lib/curriculum";
 import type { Week } from "@/lib/types";
 import { api } from "@/lib/client";
 export function RecommendedDiscussion({ week }: { week: Week }) {
@@ -14,7 +14,7 @@ export function RecommendedDiscussion({ week }: { week: Week }) {
   return (
     <section className="panel recommendation">
       <span className="overline">
-        {t("오늘의 추천 토론 · {number}주차", "TODAY’S DISCUSSION · WEEK {number}", { number: week.number })}
+        {t("오늘의 추천 토론 · {number}주차", "TODAY’S DISCUSSION · WEEK {number}", { number: weekNo(week.number) })}
       </span>
       <h2>{q.theme}</h2>
       <p className="recommended-question">{q.question}</p>

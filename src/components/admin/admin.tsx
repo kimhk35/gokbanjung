@@ -7,7 +7,7 @@ import { useApp } from "../provider";
 import { PageTitle, Empty } from "../learning/learn";
 import { LoginForm } from "../teacher/teacher";
 import { api } from "@/lib/client";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekLabel, newestYearFirst, curriculum } from "@/lib/curriculum";
 import { AnnouncementManager } from "../announcement-manager";
 import { AiResult } from "../teacher/ai-result";
 import { parseAiContent } from "@/lib/ai-content";
@@ -448,10 +448,12 @@ export function AdminPage() {
                     value={week}
                     onChange={(e) => setWeek(Number(e.target.value))}
                   >
-                    {Array.from({ length: 52 }, (_, index) => index + 1).map(
+                    {newestYearFirst(curriculum).map((w) => w.number).map(
                       (number) => (
                         <option key={number} value={number}>
-                          {t("{number}주차", "Week {number}", { number })}
+                          {t("{number}주차", "Week {number}", {
+                            number: weekLabel(number),
+                          })}
                         </option>
                       ),
                     )}
@@ -521,7 +523,7 @@ export function AdminPage() {
                 <article className="panel" key={item.id}>
                   <div className="section-heading">
                     <h3>
-                      {t("{week}주차 질문 초안", "Week {week} question draft", { week: item.week })}
+                      {t("{week}주차 질문 초안", "Week {week} question draft", { week: weekLabel(Number(item.week)) })}
                     </h3>
                     <span className="badge">
                       {

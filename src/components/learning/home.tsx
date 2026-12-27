@@ -9,7 +9,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { useApp } from "../provider";
-import { dayIndex } from "@/lib/curriculum";
+import { dayIndex, weekNo, weekYear } from "@/lib/curriculum";
 import { dailyStudyContent } from "@/lib/daily-study";
 import { Recommendation } from "./recommendation";
 import { ContinueLearning } from "./continue-learning";
@@ -81,7 +81,12 @@ export function HomePage() {
       </div>
       <div className="eyebrow">
         <span>{t("와서 나를 따르라", "COME, FOLLOW ME")}</span>
-        <span>2026 · {t("구약전서", "OLD TESTAMENT")}</span>
+        <span>
+          {weekYear(w.number)} ·{" "}
+          {weekYear(w.number) === 2026
+            ? t("구약전서", "OLD TESTAMENT")
+            : t("신약전서", "NEW TESTAMENT")}
+        </span>
       </div>
       <DailyInsightHome />
       <section className="hero">
@@ -127,7 +132,7 @@ export function HomePage() {
           <span>
             {t("와서 나를 따르라 · 이번 주 말씀", "COME, FOLLOW ME · READING")}
           </span>
-          <span>WEEK {String(w.number).padStart(2, "0")}</span>
+          <span>WEEK {String(weekNo(w.number)).padStart(2, "0")}</span>
         </div>
         <div className="feature-center">
           <BookOpen size={34} strokeWidth={1} />

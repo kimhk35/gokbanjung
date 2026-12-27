@@ -6,7 +6,7 @@ import { AppError, ensure } from "./errors";
 import type { Actor } from "./types";
 import { authorName } from "./prompts";
 import { scriptureBooks, parseScripture } from "./scriptures";
-import { curriculum, referenceChapters } from "./curriculum";
+import { curriculum, referenceChapters, LAST_WEEK } from "./curriculum";
 import {
   addComment,
   author,
@@ -67,7 +67,7 @@ export async function listVerseNotes(a: Actor | null, params: URLSearchParams) {
       .number()
       .int()
       .min(1)
-      .max(52)
+      .max(LAST_WEEK)
       .safeParse(params.get("week"));
     ensure(week.success, 400, "invalid_input");
     places = weekChapters(week.data);
@@ -113,7 +113,7 @@ const noteInput = z.object({
   quote: z.string().trim().max(200).default(""),
   body: z.string().trim().min(1).max(3000),
   author,
-  week: z.number().int().min(1).max(52).nullable().optional(),
+  week: z.number().int().min(1).max(LAST_WEEK).nullable().optional(),
 });
 export async function saveVerseNote(a: Actor, input: unknown) {
   const v = noteInput.parse(input);

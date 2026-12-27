@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { privileged, type DB } from "./db";
 import { ensure } from "./errors";
@@ -36,7 +37,7 @@ export type StudyFeedItem = {
   label: string;
   href: string;
 };
-const weekSchema = z.coerce.number().int().min(1).max(52);
+const weekSchema = z.coerce.number().int().min(1).max(LAST_WEEK);
 const pathSchema = z
   .string()
   .max(1000)
@@ -156,7 +157,7 @@ export async function saveStudyThought(a: Actor, input: unknown) {
   const v = z
     .object({
       id: z.uuid(),
-      week: z.number().int().min(1).max(52),
+      week: z.number().int().min(1).max(LAST_WEEK),
       day: z.number().int().min(1).max(7),
       track: z.enum(["adult", "family"]),
       path: pathSchema,

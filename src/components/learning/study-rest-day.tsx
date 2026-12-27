@@ -1,4 +1,5 @@
 "use client";
+import { weekNo } from "@/lib/curriculum";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
@@ -61,7 +62,7 @@ export function StudyRestDay({
         </Link>
         <header className="page-title">
           <p className="overline">
-            {t("{week}주차", "Week {week}", { week })}
+            {t("{week}주차", "Week {week}", { week: weekNo(week) })}
             {curriculumWeek && ` · ${tl(curriculumWeek.reference)}`}
           </p>
           <h1>{t("일요일은 쉬어 가세요", "Sunday is a day to rest")}</h1>

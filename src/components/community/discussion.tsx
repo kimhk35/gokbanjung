@@ -5,7 +5,7 @@ import { LockKeyhole, MessageCircle, ArrowRight } from "lucide-react";
 import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import type { Room, Post } from "@/lib/types";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekLabel } from "@/lib/curriculum";
 import { PageTitle, WeekPicker, Empty } from "../learning/learn";
 import { Translated } from "./wall";
 import {RecommendedDiscussion} from '../learning/recommended-discussion';
@@ -107,7 +107,7 @@ function DiscussionRoom({ room }: { room: Room }) {
   };
   return (
     <section className="discussion-room">
-      <span className="overline">WEEK {room.week}</span>
+      <span className="overline">WEEK {weekLabel(room.week)}</span>
       <h2>
         <Translated text={room.title} week={room.week} />
       </h2>

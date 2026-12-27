@@ -6,13 +6,7 @@ import { useEffect, useState } from "react";
 import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { canManageRecords } from "@/lib/access";
-import {
-  prompts,
-  reading,
-  currentWeek,
-  officialUrl,
-  dayIndex,
-} from "@/lib/curriculum";
+import { prompts, reading, currentWeek, officialUrl, dayIndex, weekLabel, weekNo, weekYear, newestYearFirst, LAST_WEEK } from "@/lib/curriculum";
 import { useDraft } from "../use-draft";
 import { Recommendation } from "./recommendation";
 import { ReadingLinks } from "./scriptures";
@@ -38,9 +32,9 @@ export function WeekPicker({
     <label className="week-picker">
       {t("주차 선택", "Choose a week")}
       <select value={week} onChange={(e) => onChange(Number(e.target.value))}>
-        {weeks.map((w) => (
+        {newestYearFirst(weeks).map((w) => (
           <option key={w.number} value={w.number}>
-            {String(w.number).padStart(2, "0")} · {tl(w.reference)}
+            {weekLabel(w.number)} · {tl(w.reference)}
           </option>
         ))}
       </select>
@@ -74,9 +68,14 @@ export function Empty({ title, body }: { title: string; body?: string }) {
   );
 }
 export function LearnPage() {
-  const { locale, tl, weeks, t } = useApp();
+  const { locale, tl, weeks: allWeeks, t } = useApp();
   const [query, setQuery] = useState("");
   const thisWeek = currentWeek();
+  const [year, setYear] = useState(() =>
+    weekYear(thisWeek?.number || LAST_WEEK),
+  );
+  const years = [...new Set(allWeeks.map((w) => weekYear(w.number)))].reverse();
+  const weeks = allWeeks.filter((w) => weekYear(w.number) === year);
   const monthOptions = Array.from(
     new Map(
       weeks.map((w) => [
@@ -96,12 +95,19 @@ export function LearnPage() {
     thisWeek?.number || weeks[0]?.number || 1,
   );
   const weeksInMonth = weeks.filter((w) => w.start.slice(0, 7) === month);
+  const chooseYear = (value: number) => {
+    setYear(value);
+    const first = allWeeks.find((w) => weekYear(w.number) === value);
+    const target =
+      thisWeek && weekYear(thisWeek.number) === value ? thisWeek : first;
+    if (target) setMonth(target.start.slice(0, 7));
+  };
   useEffect(() => {
     if (!weeksInMonth.some((w) => w.number === selectedWeek))
       setSelectedWeek(weeksInMonth[0]?.number || weeks[0]?.number || 1);
   }, [month, selectedWeek, weeksInMonth, weeks]);
   const searched = weeks.filter((w) =>
-    (tl(w.title) + tl(w.reference) + w.number)
+    (tl(w.title) + tl(w.reference) + weekNo(w.number) + " " + w.number)
       .toLowerCase()
       .includes(query.toLowerCase()),
   );
@@ -117,11 +123,38 @@ export function LearnPage() {
       <PageTitle
         eyebrow="READ · THINK · SHARE · LIVE"
         title={t("말씀을 따라, 한 주씩", "One week at a time")}
-        description={t(
-          "2026 구약전서 교재의 일정에 맞추어 함께 배웁니다.",
-          "Follow the 2026 Old Testament study schedule.",
-        )}
+        description={
+          year === 2026
+            ? t(
+                "2026 구약전서 교재의 일정에 맞추어 함께 배웁니다.",
+                "Follow the 2026 Old Testament study schedule.",
+              )
+            : t(
+                "2027 신약전서 교재의 일정에 맞추어 함께 배웁니다.",
+                "Follow the 2027 New Testament study schedule.",
+              )
+        }
       />
+      <div
+        className="study-view-tabs"
+        role="group"
+        aria-label={t("교재 연도 선택", "Choose a study year")}
+      >
+        {years.map((value) => (
+          <button
+            type="button"
+            key={value}
+            aria-pressed={value === year}
+            className={value === year ? "active" : ""}
+            onClick={() => chooseYear(value)}
+          >
+            {value} ·{" "}
+            {value === 2026
+              ? t("구약전서", "OLD TESTAMENT")
+              : t("신약전서", "NEW TESTAMENT")}
+          </button>
+        ))}
+      </div>
       <label className="search">
         <Search size={21} />
         <input
@@ -181,7 +214,7 @@ export function LearnPage() {
                 >
                   {weeksInMonth.map((w) => (
                     <option key={w.number} value={w.number}>
-                      {t("{number}주차 · {ko}", "Week {number} · {en}", { number: w.number, ko: w.title.ko, en: w.title.en })}
+                      {t("{number}주차 · {ko}", "Week {number} · {en}", { number: weekNo(w.number), ko: w.title.ko, en: w.title.en })}
                     </option>
                   ))}
                 </select>
@@ -215,7 +248,7 @@ export function LearnPage() {
           >
             <div>
               <span className="overline">
-                WEEK {String(w.number).padStart(2, "0")}
+                WEEK {String(weekNo(w.number)).padStart(2, "0")}
               </span>
               {w.number === thisWeek?.number && (
                 <span className="badge">{t("이번 주", "This week")}</span>
@@ -268,7 +301,7 @@ export function WeekPage({ number }: { number: number }) {
         ← {t("전체 주차", "All weeks")}
       </Link>
       <PageTitle
-        eyebrow={`WEEK ${number} · ${w.start} — ${w.end}`}
+        eyebrow={`WEEK ${weekNo(number)} · ${w.start} — ${w.end}`}
         title={tl(w.title)}
         description={tl(w.reference)}
       />
@@ -463,7 +496,7 @@ export function LessonPage({ number, day }: { number: number; day: number }) {
         ← {t("이번 주 학습", "This week")}
       </Link>
       <PageTitle
-        eyebrow={`WEEK ${number} / DAY ${day}`}
+        eyebrow={`${weekYear(number)} · WEEK ${weekNo(number)} / DAY ${day}`}
         title={
           day === 7
             ? t("이번 주를 돌아보며", "Looking back on this week")

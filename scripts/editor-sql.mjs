@@ -15,7 +15,8 @@ const out = `-- ================================================================
 -- 곡반정와드 통합 사이트(gokbanjung) 데이터 창고 업데이트
 -- 사용법: Neon → 연결한 프로젝트 → SQL Editor → New query
 --         → 이 파일 내용을 전부 붙여 넣기 → Run
--- 기존 표와 기록은 건드리지 않고, 새 표만 추가합니다. 두 번 실행해도 안전합니다.
+-- 기존 기록은 지우거나 고치지 않습니다. 새 표와 2027년 신약 52주를 더하고,
+-- 주차 번호 한도만 52에서 104로 늘립니다. 두 번 실행해도 안전합니다.
 -- 마지막 결과 칸에 "완료: ..." 가 나오면 성공입니다.
 -- ================================================================
 
@@ -32,10 +33,11 @@ select case
    and to_regclass('ggc.study_material_progress') is not null
    and to_regclass('ggc.study_day_completion') is not null
    and to_regclass('ggc.study_point_events') is not null
+   and (select count(*) from ggc.weeks where id between 53 and 104) = 52
    and to_regclass('ggc.stored_files') is not null
    and to_regclass('public.ggc_auth_user') is not null
    and to_regclass('public.ggc_auth_session') is not null
-  then '완료: 와드 일정·함께 생각하기·의견 달기·로그인·파일 저장 표가 준비되었습니다 (기존 기록 유지)'
+  then '완료: 와드 일정·함께 생각하기·의견 달기·로그인·파일 저장 표와 2027년 신약 52주가 준비되었습니다 (기존 기록 유지)'
   else '실패: 표를 만들지 못했습니다'
 end as result;
 `;

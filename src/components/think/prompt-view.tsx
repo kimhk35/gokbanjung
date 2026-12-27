@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel } from "@/lib/curriculum";
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -135,7 +136,7 @@ export function PromptView({
       <span className="overline">
         {prompt.reference_label ||
           (prompt.week
-            ? t("{week}주차", "Week {week}", { week: prompt.week })
+            ? t("{week}주차", "Week {week}", { week: weekLabel(prompt.week) })
             : "")}
       </span>
       <h2 className="prompt-title">{prompt.title}</h2>

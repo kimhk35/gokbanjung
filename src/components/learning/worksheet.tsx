@@ -5,7 +5,7 @@ import { Send, Download, Printer, LockKeyhole } from "lucide-react";
 import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { useDraft } from "../use-draft";
-import { fields, currentWeek } from "@/lib/curriculum";
+import { fields, currentWeek, weekLabel } from "@/lib/curriculum";
 import { PageTitle, WeekPicker, Empty } from "./learn";
 import { Modal } from "../ui/dialog";
 import type { Localized, Submission } from "@/lib/types";
@@ -174,7 +174,7 @@ function Worksheet({ week }: { week: number }) {
       )}
       <div className="worksheet-paper">
         <div className="paper-header">
-          <span>WEEK {week}</span>
+          <span>WEEK {weekLabel(week)}</span>
           <strong>{tl(w.title)}</strong>
         </div>
         {items.map((p, i) => (

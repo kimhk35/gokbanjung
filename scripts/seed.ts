@@ -29,4 +29,6 @@ const file = (await readdir("supabase/migrations")).find((x) =>
   x.endsWith("_gospel_learning.sql"),
 )!;
 await writeFile("supabase/migrations/" + file, schema);
-console.log("52 weeks / 364 daily reading plans / 52 bilingual worksheets");
+console.log(
+  `${curriculum.length} weeks / ${curriculum.length * 7} daily reading plans / ${curriculum.length} bilingual worksheets`,
+);

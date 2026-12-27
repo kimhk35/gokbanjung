@@ -201,7 +201,8 @@ export function studySourceUrl(
   task: StudyTask,
   uiLang: UiLang,
   end = false,
-  week = Number(task.path.match(/old-testament-2026\/(\d+)$/)?.[1]) ||
+  week = Number(task.id.match(/^w(\d+)-/)?.[1]) ||
+    Number(task.path.match(/old-testament-2026\/(\d+)$/)?.[1]) ||
     cfmPlan.week,
 ) {
   const lang = studySourceLanguage(task, uiLang);

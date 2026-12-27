@@ -7,8 +7,13 @@ import { readFile, readdir } from "node:fs/promises";
 // existing rows, and be safe to run a second time.
 test("SQL-editor update file installs the new tables, can run twice, and keeps existing rows", async () => {
   const sql = await readFile("DB업데이트_SQL편집기용.sql", "utf8");
+  // The only non-additive statements: seven week-number checks are replaced in
+  // place by a wider limit (52 -> 104). Every drop must have its own re-add.
+  const widened =
+    /alter table ggc\.(\w+) drop constraint if exists (\1_weeks?_check);\s*alter table ggc\.\1 add constraint \2 check \([^;]*104[^;]*\);/g;
+  assert.equal([...sql.matchAll(widened)].length, 7);
   assert.doesNotMatch(
-    sql,
+    sql.replace(widened, ""),
     /\b(drop|truncate|delete\s+from|alter\s+table\s+ggc\.(?!event|prompt|verse|lesson_text|text_note|daily_insight|study_|stored_files))/i,
     "additive only",
   );
@@ -33,7 +38,7 @@ test("SQL-editor update file installs the new tables, can run twice, and keeps e
     const last = results.at(-1)!.rows[0] as { result: string };
     assert.equal(
       last.result,
-      "완료: 와드 일정·함께 생각하기·의견 달기·로그인·파일 저장 표가 준비되었습니다 (기존 기록 유지)",
+      "완료: 와드 일정·함께 생각하기·의견 달기·로그인·파일 저장 표와 2027년 신약 52주가 준비되었습니다 (기존 기록 유지)",
     );
   }
   assert.equal(await count(), before);

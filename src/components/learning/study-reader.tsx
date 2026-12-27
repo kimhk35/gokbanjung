@@ -1,4 +1,5 @@
 "use client";
+import { weekNo } from "@/lib/curriculum";
 import {
   useCallback,
   useEffect,
@@ -538,7 +539,7 @@ function Reader({
         <Link
           href={`/week/${week}`}
           className="study-brand"
-          aria-label={t("{week}주차 학습으로", "Back to week {week}", { week })}
+          aria-label={t("{week}주차 학습으로", "Back to week {week}", { week: weekNo(week) })}
         >
           <BookOpen size={20} />
           <span>{t("곡반정와드", "Ward study")}</span>
@@ -568,7 +569,7 @@ function Reader({
               return (
                 <option key={dayNumber} value={dayNumber}>
                   {t("{week}주 · {day}일차", "Week {week} · Day {day}", {
-                    week,
+                    week: weekNo(week),
                     day: dayNumber,
                   })}{" "}
                   ·{" "}

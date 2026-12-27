@@ -1,4 +1,5 @@
 "use client";
+import { weekNo } from "@/lib/curriculum";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
@@ -279,7 +280,7 @@ export function LessonTextReader({ week }: { week: number }) {
   return (
     <div className="page lesson-text-page">
       <Link className="text-button back-link" href={`/week/${week}`}>
-        <ArrowLeft size={18} /> {t("{week}주차로", "Back to week {week}", { week })}
+        <ArrowLeft size={18} /> {t("{week}주차로", "Back to week {week}", { week: weekNo(week) })}
       </Link>
       {data.canEdit && (
         <div className="manager-bar">

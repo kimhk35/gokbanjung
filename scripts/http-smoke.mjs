@@ -70,8 +70,8 @@ try {
   results.push("Guest session created with HttpOnly cookie");
   const boot = await request("bootstrap");
   assert.equal(boot.status, 200);
-  assert.equal(boot.value.weeks.length, 52);
-  results.push("52 real source weeks returned");
+  assert.equal(boot.value.weeks.length, 104);
+  results.push("104 real source weeks returned");
   assert.equal((await request("complete", { week: 38, day: 1 })).status, 403);
   results.push("Empty completion rejected");
   assert.equal(

@@ -12,7 +12,7 @@ import { useApp } from "../provider";
 import { api } from "@/lib/client";
 import { PageTitle, WeekPicker, Empty } from "../learning/learn";
 import { Modal } from "../ui/dialog";
-import { currentWeek, fields } from "@/lib/curriculum";
+import { currentWeek, fields, weekLabel } from "@/lib/curriculum";
 import type { Submission, Localized } from "@/lib/types";
 import { WorksheetEditor } from "./worksheet-editor";
 import { Translated } from "../community/wall";
@@ -276,7 +276,7 @@ export function TeacherPage() {
                     >
                       <div>
                         <strong>
-                          {t("{week}주차 활동지", "Week {week} worksheet", { week: s.week })}
+                          {t("{week}주차 활동지", "Week {week} worksheet", { week: weekLabel(s.week) })}
                         </strong>
                         <p>
                           {new Date(s.created_at).toLocaleDateString(locale)}

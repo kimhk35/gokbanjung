@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useApp } from "../provider";
-import { officialUrl } from "@/lib/curriculum";
+import { officialUrl, weekNo } from "@/lib/curriculum";
 import { recommendedQuestion } from "@/lib/recommendations";
 import type { Week } from "@/lib/types";
 
@@ -38,7 +38,7 @@ export function Recommendation({
     >
       <span className="overline">
         {t("오늘의 추천 질문", "TODAY’S RECOMMENDED QUESTION")} ·{" "}
-        {t("{number}주차 {day}일차", "WEEK {number} / DAY {day}", { number: week.number, day })}
+        {t("{number}주차 {day}일차", "WEEK {number} / DAY {day}", { number: weekNo(week.number), day })}
       </span>
       <h2>{item.theme}</h2>
       <p className="recommended-question">{item.question}</p>

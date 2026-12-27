@@ -8,6 +8,7 @@ export function lessonDate(start: string, day: number) {
 export function studyProgress(
   weeks: Week[],
   progress: { week: number; day: number }[],
+  year = 2026,
 ) {
   const scheduled = new Map<string, { week: number; day: number }>();
   for (const week of weeks)
@@ -29,7 +30,7 @@ export function studyProgress(
     }
   }
   const months = Array.from({ length: 12 }, (_, i) => {
-    const month = `2026-${String(i + 1).padStart(2, "0")}`;
+    const month = `${year}-${String(i + 1).padStart(2, "0")}`;
     const dates = [...scheduled.keys()].filter((date) =>
       date.startsWith(month),
     );

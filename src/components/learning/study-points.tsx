@@ -1,5 +1,6 @@
 "use client";
 
+import { weekLabel } from "@/lib/curriculum";
 import { useApp } from "../provider";
 import type { StudyPointSummary } from "@/lib/study-points";
 
@@ -64,7 +65,7 @@ export function StudyPoints({ summary }: { summary: StudyPointSummary }) {
                   <time dateTime={entry.date}>{formatDate(entry.date)}</time>
                   {entry.week && entry.day
                     ? t("{week}주차 {day}일차", "Week {week}, day {day}", {
-                        week: entry.week,
+                        week: weekLabel(entry.week),
                         day: entry.day,
                       }) + " · "
                     : ""}

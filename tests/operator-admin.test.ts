@@ -20,7 +20,7 @@ test("operators can inspect administrators and replace a forgotten password", as
       query: async (query, params = []) => (await sql.query(query, params)).rows as never,
     };
     const empty = await adminOverview(db);
-    assert.equal(empty.weeks, 52);
+    assert.equal(empty.weeks, 104);
     assert.deepEqual(empty.admins, []);
 
     const admin = "a0000000-0000-4000-8000-000000000001";

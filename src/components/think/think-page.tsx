@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel, newestYearFirst } from "@/lib/curriculum";
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { Plus, MessageCircle } from "lucide-react";
@@ -59,9 +60,9 @@ export function ThinkPage() {
             }}
           >
             <option value="">{t("전체", "All")}</option>
-            {weeks.map((w) => (
+            {newestYearFirst(weeks).map((w) => (
               <option key={w.number} value={w.number}>
-                {w.number}. {tl(w.title)}
+                {weekLabel(w.number)}. {tl(w.title)}
               </option>
             ))}
           </select>
@@ -99,7 +100,7 @@ export function ThinkPage() {
               >
                 <span className="overline">
                   {p.reference_label ||
-                    (p.week ? t("{week}주차", "Week {week}", { week: p.week }) : "")}
+                    (p.week ? t("{week}주차", "Week {week}", { week: weekLabel(p.week) }) : "")}
                 </span>
                 <h3>{p.title}</h3>
                 <p>

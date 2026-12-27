@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight, Maximize, QrCode } from "lucide-react";
 import { useApp } from "../provider";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekNo } from "@/lib/curriculum";
 import { ThoughtWall } from "../community/wall";
 import { LoginForm } from "./teacher";
 import { Modal } from "../ui/dialog";
@@ -141,7 +141,7 @@ export function PresentationPage() {
         <Link href={`/lesson-builder?week=${week}`}>
           {t("수업 구성 · 장수 조절", "Lesson builder · slide count")}
         </Link>
-        <span>WEEK {week}</span>
+        <span>WEEK {weekNo(week)}</span>
         <button
           className="icon-button"
           aria-label={t("전체 화면", "Full screen")}

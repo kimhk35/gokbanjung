@@ -1,4 +1,5 @@
 "use client";
+import { weekLabel } from "@/lib/curriculum";
 import { useState } from "react";
 import * as Tabs from "@radix-ui/react-tabs";
 import { Modal } from "../ui/dialog";
@@ -183,8 +184,8 @@ export function MaterialUpload({
             </label>
             <p>
               {t(
-                "전체 52개 공과 중 하나 이상 선택해 주세요. 여러 공과에 연결할 수 있습니다.",
-                "Choose one or more lessons from the full 52-lesson course.",
+                "전체 공과 중 하나 이상 선택해 주세요. 여러 공과에 연결할 수 있습니다.",
+                "Choose one or more lessons from the full course.",
               )}
             </p>
             <div className="material-weeks">
@@ -202,7 +203,7 @@ export function MaterialUpload({
                     }
                   />
                   <span>
-                    {w.number}. {tl(w.title)}
+                    {weekLabel(w.number)}. {tl(w.title)}
                   </span>
                 </label>
               ))}

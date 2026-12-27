@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { api, RequestError } from "@/lib/client";
-import { currentWeek } from "@/lib/curriculum";
+import { currentWeek, weekLabel, newestYearFirst } from "@/lib/curriculum";
 import type { LessonConfig, LessonItem } from "@/lib/lesson-config";
 import { useApp } from "../provider";
 import { PageTitle } from "../learning/learn";
@@ -140,9 +140,9 @@ export function LessonBuilder() {
               disabled={busy}
               onChange={(e) => setWeek(Number(e.target.value))}
             >
-              {weeks.map((w) => (
+              {newestYearFirst(weeks).map((w) => (
                 <option value={w.number} key={w.number}>
-                  {w.number} · {tl(w.title)}
+                  {weekLabel(w.number)} · {tl(w.title)}
                 </option>
               ))}
             </select>

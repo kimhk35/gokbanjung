@@ -46,9 +46,9 @@ try {
   });
   if (!boot.ok) throw new Error("Bootstrap HTTP " + boot.status);
   const data = await boot.json();
-  if (data.weeks?.length !== 52)
-    throw new Error("Expected 52 curriculum weeks");
-  console.log("PASS guest session and 52 weeks");
+  if (data.weeks?.length !== 104)
+    throw new Error("Expected 104 curriculum weeks");
+  console.log("PASS guest session and 104 weeks");
   for (const name of ["teacher", "admin"]) {
     const response = await request("/api/" + name, {
       headers: { Cookie: cookies },

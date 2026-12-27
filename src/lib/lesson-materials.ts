@@ -1,3 +1,4 @@
+import { LAST_WEEK } from "./curriculum";
 import { z } from "zod";
 import { asActor, type DB } from "./db";
 import { ensure } from "./errors";
@@ -10,9 +11,9 @@ export const materialImageSchema = z
 export const materialInputSchema = z.object({
   title: z.string().trim().min(1).max(120),
   weeks: z
-    .array(z.number().int().min(1).max(52))
+    .array(z.number().int().min(1).max(LAST_WEEK))
     .min(1)
-    .max(52)
+    .max(LAST_WEEK)
     .transform((v) => [...new Set(v)].sort((a, b) => a - b)),
   slide_count: z.number().int().min(1).max(40),
 });
