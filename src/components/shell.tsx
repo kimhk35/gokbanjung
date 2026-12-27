@@ -19,6 +19,9 @@ import { useEffect, useState, type ReactNode } from "react";
 import { useApp } from "./provider";
 import { Modal } from "./ui/dialog";
 import { TranslateHelp } from "./translate-help";
+import { Effects } from "./effects";
+import { SceneBackground } from "./scene";
+import { EFFECTS_EVENT } from "@/lib/effects";
 import { DailyInsightPopup } from "./learning/daily-insight";
 import { UI_LANGS, type UiLang } from "@/lib/i18n";
 import { SITE_INFO } from "@/lib/site-info";
@@ -35,9 +38,11 @@ export function Shell({ children }: { children: ReactNode }) {
   const [dark, setDark] = useState(false);
   const [menu, setMenu] = useState(false);
   const [textSize, setTextSize] = useState("large");
+  const [effects, setEffects] = useState(true);
   useEffect(() => {
     const value = localStorage.getItem("ggc_theme") === "dark";
     setDark(value);
+    setEffects(localStorage.getItem("ggc_effects") !== "off");
     document.documentElement.dataset.theme = value ? "dark" : "light";
     const saved = localStorage.getItem("ggc_text_size");
     const size = saved === "small" || saved === "extra" ? saved : "large";
@@ -67,6 +72,8 @@ export function Shell({ children }: { children: ReactNode }) {
       : (groups[href] || [href]).some((p) => path.startsWith(p));
   return (
     <div className={studyReader ? "study-reader-shell" : undefined}>
+      <SceneBackground />
+      <Effects />
       <a className="skip" href="#main">
         {t("본문으로 건너뛰기", "Skip to content")}
       </a>
@@ -187,6 +194,20 @@ export function Shell({ children }: { children: ReactNode }) {
             {t("닉네임 수정", "Edit nickname")}
           </Link>
         )}
+        <button
+          type="button"
+          className="effects-toggle"
+          aria-pressed={effects}
+          onClick={() => {
+            setEffects(!effects);
+            localStorage.setItem("ggc_effects", effects ? "off" : "on");
+            dispatchEvent(new Event(EFFECTS_EVENT));
+          }}
+        >
+          {effects
+            ? t("✨ 효과 켜짐", "✨ Effects on")
+            : t("효과 꺼짐", "Effects off")}
+        </button>
         <label>
           {t("글자 크기", "Text size")}
           <select

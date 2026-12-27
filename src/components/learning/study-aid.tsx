@@ -8,6 +8,7 @@ import {
   getStudyAid,
   type AidText,
 } from "@/lib/study-aids";
+import { DayPath, PeopleMap, StoryLine } from "./week-visuals";
 import {
   dailyStudyHref,
   getStudyDay,
@@ -33,7 +34,9 @@ export function DayAid({
   const part = aid[track];
   return (
     <div className="day-aid">
-      {track === "adult" && <p className="day-aid-ref">{say(aid.adult.read)}</p>}
+      {track === "adult" && (
+        <p className="day-aid-ref">{say(aid.adult.read)}</p>
+      )}
       <h3>{t("오늘의 핵심", "Today’s main idea")}</h3>
       <p>{say(part.core)}</p>
       {uiLang === "ko" && (
@@ -82,22 +85,35 @@ export function WeekAid({ week }: { week: number }) {
           <li key={line.ko}>{say(line)}</li>
         ))}
       </ul>
+      <DayPath week={week} />
+      {aid.visual && (
+        <>
+          <PeopleMap visual={aid.visual} />
+          <StoryLine visual={aid.visual} week={week} />
+        </>
+      )}
       <details open>
         <summary>{t("핵심 원리", "Key principles")}</summary>
-        {aid.principles.map((item) => (
-          <article key={item.title.ko}>
-            <h3>{say(item.title)}</h3>
-            <p className="day-aid-ref">{say(item.ref)}</p>
-            <p>{say(item.body)}</p>
-          </article>
-        ))}
+        <div className="aid-principles">
+          {aid.principles.map((item) => (
+            <article key={item.title.ko}>
+              {item.icon && (
+                <span className="aid-icon" aria-hidden="true">
+                  {item.icon}
+                </span>
+              )}
+              <h3>{say(item.title)}</h3>
+              <p className="day-aid-ref">{say(item.ref)}</p>
+              <p>{say(item.body)}</p>
+            </article>
+          ))}
+        </div>
       </details>
       <details>
         <summary>{t("배경 알아보기", "Background")}</summary>
         {aid.background.map((item) => (
           <p key={item.ko}>
-            <span className="aid-origin">{origin(item.from)}</span>{" "}
-            {say(item)}
+            <span className="aid-origin">{origin(item.from)}</span> {say(item)}
           </p>
         ))}
       </details>

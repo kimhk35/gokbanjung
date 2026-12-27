@@ -1,54 +1,533 @@
 {
   "week": 53,
   "glance": [
-    { "ko": "나이 든 부부 사가랴와 엘리사벳, 약혼한 젊은 여인 마리아, 의로운 사람 요셉. 네 사람에게 하나님의 소식이 차례로 찾아옵니다.", "en": "An aging couple, Zacharias and Elisabeth; Mary, a young woman espoused to be married; and Joseph, a just man. News from God comes to each of them in turn." },
-    { "ko": "사람의 눈에는 불가능한 두 아이의 탄생이 약속됩니다. 길을 준비할 요한과, 온 세상을 구원하실 예수 그리스도입니다.", "en": "Two births that seem impossible are promised: John, who will prepare the way, and Jesus Christ, who will save the world." },
-    { "ko": "이번 주에는 ‘기다릴 때’와 ‘다 이해하지 못할 때’ 하나님을 신뢰하는 법을 배웁니다.", "en": "This week we learn to trust God while we wait and when we do not yet understand." }
+    {
+      "ko": "나이 든 부부 사가랴와 엘리사벳, 약혼한 젊은 여인 마리아, 의로운 사람 요셉. 네 사람에게 하나님의 소식이 차례로 찾아옵니다.",
+      "en": "An aging couple, Zacharias and Elisabeth; Mary, a young woman espoused to be married; and Joseph, a just man. News from God comes to each of them in turn."
+    },
+    {
+      "ko": "사람의 눈에는 불가능한 두 아이의 탄생이 약속됩니다. 길을 준비할 요한과, 온 세상을 구원하실 예수 그리스도입니다.",
+      "en": "Two births that seem impossible are promised: John, who will prepare the way, and Jesus Christ, who will save the world."
+    },
+    {
+      "ko": "이번 주에는 ‘기다릴 때’와 ‘다 이해하지 못할 때’ 하나님을 신뢰하는 법을 배웁니다.",
+      "en": "This week we learn to trust God while we wait and when we do not yet understand."
+    }
   ],
   "background": [
-    { "from": "scripture", "ko": "누가는 처음부터 지켜본 증인들이 전한 내용을 자세히 살펴 차례대로 적었다고 밝힙니다. 데오빌로가 이미 배운 것을 더 확실히 알게 하려는 것이었습니다. (누가복음 1:1~4)", "en": "Luke says he carefully examined what eyewitnesses had handed down and set it in order, so that Theophilus could be sure of what he had been taught. (Luke 1:1–4)" },
-    { "from": "helps", "ko": "제사장들은 스물네 반열로 나뉘어 돌아가며 성전에서 봉사했고, 분향할 사람은 제비로 뽑았습니다. 제사장이 많았기 때문에 사가랴에게 이날은 매우 드문 기회였습니다.", "en": "The priests were divided into twenty-four courses that served in the temple by turns, and the one to burn incense was chosen by lot. With so many priests, this day was a rare privilege for Zacharias." },
-    { "from": "helps", "ko": "당시 약혼은 법적인 효력이 있는 약속이었습니다. 그래서 마리아의 임신을 알게 된 요셉은 약혼을 어떻게 할지 무거운 결정을 내려야 했습니다.", "en": "Espousal was legally binding. When Joseph learned that Mary was with child, he faced a weighty decision about their espousal." },
-    { "from": "note", "ko": "두 복음서는 같은 사건을 다른 자리에서 들려줍니다. 누가복음 1장은 엘리사벳과 마리아의 이야기를 가까이에서 전하고, 마태복음 1장은 요셉의 고민을 따라갑니다. 함께 읽으면 한 가정이 어떻게 준비되었는지 보입니다.", "en": "The two Gospels tell the story from different places. Luke 1 stays close to Elisabeth and Mary; Matthew 1 follows Joseph’s struggle. Read together, they show how one family was prepared." }
+    {
+      "from": "scripture",
+      "ko": "누가는 처음부터 지켜본 증인들이 전한 내용을 자세히 살펴 차례대로 적었다고 밝힙니다. 데오빌로가 이미 배운 것을 더 확실히 알게 하려는 것이었습니다. (누가복음 1:1~4)",
+      "en": "Luke says he carefully examined what eyewitnesses had handed down and set it in order, so that Theophilus could be sure of what he had been taught. (Luke 1:1–4)"
+    },
+    {
+      "from": "helps",
+      "ko": "제사장들은 스물네 반열로 나뉘어 돌아가며 성전에서 봉사했고, 분향할 사람은 제비로 뽑았습니다. 제사장이 많았기 때문에 사가랴에게 이날은 매우 드문 기회였습니다.",
+      "en": "The priests were divided into twenty-four courses that served in the temple by turns, and the one to burn incense was chosen by lot. With so many priests, this day was a rare privilege for Zacharias."
+    },
+    {
+      "from": "helps",
+      "ko": "당시 약혼은 법적인 효력이 있는 약속이었습니다. 그래서 마리아의 임신을 알게 된 요셉은 약혼을 어떻게 할지 무거운 결정을 내려야 했습니다.",
+      "en": "Espousal was legally binding. When Joseph learned that Mary was with child, he faced a weighty decision about their espousal."
+    },
+    {
+      "from": "note",
+      "ko": "두 복음서는 같은 사건을 다른 자리에서 들려줍니다. 누가복음 1장은 엘리사벳과 마리아의 이야기를 가까이에서 전하고, 마태복음 1장은 요셉의 고민을 따라갑니다. 함께 읽으면 한 가정이 어떻게 준비되었는지 보입니다.",
+      "en": "The two Gospels tell the story from different places. Luke 1 stays close to Elisabeth and Mary; Matthew 1 follows Joseph’s struggle. Read together, they show how one family was prepared."
+    }
   ],
   "principles": [
-    { "title": { "ko": "기다림은 하나님이 잊으셨다는 뜻이 아닙니다", "en": "Waiting does not mean God has forgotten" }, "ref": { "ko": "누가복음 1:5~25", "en": "Luke 1:5–25" }, "body": { "ko": "누가는 두 사람에게 자녀가 없다고 말하기 전에 먼저 그들이 하나님 앞에 의로웠다고 적습니다. 이루어지지 않은 소망은 신앙이 부족하다는 증거가 아니었습니다. 사가랴는 응답을 받지 못한 채로도 맡은 자리에서 봉사했고, 바로 그 자리에서 “너의 간구함이 들린지라”라는 말을 들었습니다.", "en": "Before Luke tells us the couple had no child, he tells us they were righteous before God. An unfulfilled hope was not proof of weak faith. Zacharias kept serving without an answer, and it was in that very place that he heard, “Thy prayer is heard.”" } },
-    { "title": { "ko": "질문과 신앙은 함께 갈 수 있습니다", "en": "Questions and faith can go together" }, "ref": { "ko": "누가복음 1:26~38", "en": "Luke 1:26–38" }, "body": { "ko": "마리아는 놀랐고, 생각했고, “어찌 이 일이 있으리이까”라고 물었습니다. 천사의 설명을 들은 뒤에도 앞날을 모두 알지는 못했을 것입니다. 그래도 마리아는 “말씀대로 내게 이루어지이다”라고 대답했습니다. 이 대답은 모든 것을 이해했다는 말이 아니라 주님을 신뢰한다는 말입니다.", "en": "Mary was troubled, she pondered, and she asked, “How shall this be?” Even after the angel’s explanation she could hardly have known all that lay ahead. Still she answered, “Be it unto me according to thy word.” Her answer does not claim full understanding; it declares trust in the Lord." } },
-    { "title": { "ko": "축복은 찬양으로 이어집니다", "en": "Blessings lead to praise" }, "ref": { "ko": "누가복음 1:46~55, 64~79", "en": "Luke 1:46–55, 64–79" }, "body": { "ko": "마리아의 노래와 사가랴의 예언은 닮았습니다. 두 사람 모두 자신이 받은 축복에서 시작해, 아브라함에게 하신 약속과 온 백성을 향한 하나님의 긍휼로 눈을 돌립니다. 사가랴는 아홉 달 넘게 닫혔던 입이 열리자마자 하나님을 찬송했습니다.", "en": "Mary’s song and Zacharias’s prophecy are alike. Both begin with a personal blessing and turn to God’s promise to Abraham and His mercy to all His people. When Zacharias’s mouth was opened after many months, he praised God at once." } },
-    { "title": { "ko": "예수 그리스도는 우리와 함께 계시며 구원하시는 분입니다", "en": "Jesus Christ is with us, and He saves" }, "ref": { "ko": "마태복음 1:18~25; 누가복음 1:31~35", "en": "Matthew 1:18–25; Luke 1:31–35" }, "body": { "ko": "‘예수’라는 이름에는 여호와께서 구원하신다는 뜻이, ‘임마누엘’에는 하나님이 우리와 함께 계시다는 뜻이 담겨 있습니다. 하나님의 아들이시며 마리아의 아들이신 그분은 우리의 삶을 직접 겪으셨고, 죽음을 이기실 권능도 지니셨습니다.", "en": "The name Jesus means that Jehovah saves; Emmanuel means that God is with us. As the Son of God and the son of Mary, He experienced mortal life as we do and also had power to overcome death." } }
+    {
+      "title": {
+        "ko": "기다림은 하나님이 잊으셨다는 뜻이 아닙니다",
+        "en": "Waiting does not mean God has forgotten"
+      },
+      "ref": {
+        "ko": "누가복음 1:5~25",
+        "en": "Luke 1:5–25"
+      },
+      "body": {
+        "ko": "누가는 두 사람에게 자녀가 없다고 말하기 전에 먼저 그들이 하나님 앞에 의로웠다고 적습니다. 이루어지지 않은 소망은 신앙이 부족하다는 증거가 아니었습니다. 사가랴는 응답을 받지 못한 채로도 맡은 자리에서 봉사했고, 바로 그 자리에서 “너의 간구함이 들린지라”라는 말을 들었습니다.",
+        "en": "Before Luke tells us the couple had no child, he tells us they were righteous before God. An unfulfilled hope was not proof of weak faith. Zacharias kept serving without an answer, and it was in that very place that he heard, “Thy prayer is heard.”"
+      },
+      "icon": "⏳"
+    },
+    {
+      "title": {
+        "ko": "질문과 신앙은 함께 갈 수 있습니다",
+        "en": "Questions and faith can go together"
+      },
+      "ref": {
+        "ko": "누가복음 1:26~38",
+        "en": "Luke 1:26–38"
+      },
+      "body": {
+        "ko": "마리아는 놀랐고, 생각했고, “어찌 이 일이 있으리이까”라고 물었습니다. 천사의 설명을 들은 뒤에도 앞날을 모두 알지는 못했을 것입니다. 그래도 마리아는 “말씀대로 내게 이루어지이다”라고 대답했습니다. 이 대답은 모든 것을 이해했다는 말이 아니라 주님을 신뢰한다는 말입니다.",
+        "en": "Mary was troubled, she pondered, and she asked, “How shall this be?” Even after the angel’s explanation she could hardly have known all that lay ahead. Still she answered, “Be it unto me according to thy word.” Her answer does not claim full understanding; it declares trust in the Lord."
+      },
+      "icon": "💬"
+    },
+    {
+      "title": {
+        "ko": "축복은 찬양으로 이어집니다",
+        "en": "Blessings lead to praise"
+      },
+      "ref": {
+        "ko": "누가복음 1:46~55, 64~79",
+        "en": "Luke 1:46–55, 64–79"
+      },
+      "body": {
+        "ko": "마리아의 노래와 사가랴의 예언은 닮았습니다. 두 사람 모두 자신이 받은 축복에서 시작해, 아브라함에게 하신 약속과 온 백성을 향한 하나님의 긍휼로 눈을 돌립니다. 사가랴는 아홉 달 넘게 닫혔던 입이 열리자마자 하나님을 찬송했습니다.",
+        "en": "Mary’s song and Zacharias’s prophecy are alike. Both begin with a personal blessing and turn to God’s promise to Abraham and His mercy to all His people. When Zacharias’s mouth was opened after many months, he praised God at once."
+      },
+      "icon": "🎶"
+    },
+    {
+      "title": {
+        "ko": "예수 그리스도는 우리와 함께 계시며 구원하시는 분입니다",
+        "en": "Jesus Christ is with us, and He saves"
+      },
+      "ref": {
+        "ko": "마태복음 1:18~25; 누가복음 1:31~35",
+        "en": "Matthew 1:18–25; Luke 1:31–35"
+      },
+      "body": {
+        "ko": "‘예수’라는 이름에는 여호와께서 구원하신다는 뜻이, ‘임마누엘’에는 하나님이 우리와 함께 계시다는 뜻이 담겨 있습니다. 하나님의 아들이시며 마리아의 아들이신 그분은 우리의 삶을 직접 겪으셨고, 죽음을 이기실 권능도 지니셨습니다.",
+        "en": "The name Jesus means that Jehovah saves; Emmanuel means that God is with us. As the Son of God and the son of Mary, He experienced mortal life as we do and also had power to overcome death."
+      },
+      "icon": "👶"
+    }
   ],
   "words": [
-    { "word": { "ko": "반열", "en": "Course" }, "meaning": { "ko": "돌아가며 성전에서 봉사하던 제사장 가문의 조. 사가랴는 아비야 반열이었습니다.", "en": "A family group of priests that took its turn serving in the temple. Zacharias belonged to the course of Abia." } },
-    { "word": { "ko": "분향", "en": "Burning incense" }, "meaning": { "ko": "성전의 향단에서 향을 피우는 일. 그동안 백성은 밖에서 기도했습니다.", "en": "Offering incense at the altar in the temple while the people prayed outside." } },
-    { "word": { "ko": "메시야 · 그리스도", "en": "Messiah · Christ" }, "meaning": { "ko": "둘 다 ‘기름 부음 받은 자’라는 뜻입니다.", "en": "Both mean “the anointed one.”" } },
-    { "word": { "ko": "임마누엘", "en": "Emmanuel" }, "meaning": { "ko": "‘하나님이 우리와 함께 계시다’라는 뜻의 이름입니다.", "en": "A name meaning “God with us.”" } },
-    { "word": { "ko": "구원의 뿔", "en": "Horn of salvation" }, "meaning": { "ko": "뿔은 힘과 권능을 상징합니다. 사가랴는 이 말로 오실 구주를 가리켰습니다.", "en": "A horn stands for strength and power. Zacharias used these words for the coming Savior." } },
-    { "word": { "ko": "엘리야의 심령과 능력", "en": "The spirit and power of Elias" }, "meaning": { "ko": "주님보다 앞서 가서 사람들의 마음을 준비시키는 예비자의 역할을 말합니다.", "en": "The role of a forerunner who goes before the Lord to prepare the people." } }
+    {
+      "word": {
+        "ko": "반열",
+        "en": "Course"
+      },
+      "meaning": {
+        "ko": "돌아가며 성전에서 봉사하던 제사장 가문의 조. 사가랴는 아비야 반열이었습니다.",
+        "en": "A family group of priests that took its turn serving in the temple. Zacharias belonged to the course of Abia."
+      }
+    },
+    {
+      "word": {
+        "ko": "분향",
+        "en": "Burning incense"
+      },
+      "meaning": {
+        "ko": "성전의 향단에서 향을 피우는 일. 그동안 백성은 밖에서 기도했습니다.",
+        "en": "Offering incense at the altar in the temple while the people prayed outside."
+      }
+    },
+    {
+      "word": {
+        "ko": "메시야 · 그리스도",
+        "en": "Messiah · Christ"
+      },
+      "meaning": {
+        "ko": "둘 다 ‘기름 부음 받은 자’라는 뜻입니다.",
+        "en": "Both mean “the anointed one.”"
+      }
+    },
+    {
+      "word": {
+        "ko": "임마누엘",
+        "en": "Emmanuel"
+      },
+      "meaning": {
+        "ko": "‘하나님이 우리와 함께 계시다’라는 뜻의 이름입니다.",
+        "en": "A name meaning “God with us.”"
+      }
+    },
+    {
+      "word": {
+        "ko": "구원의 뿔",
+        "en": "Horn of salvation"
+      },
+      "meaning": {
+        "ko": "뿔은 힘과 권능을 상징합니다. 사가랴는 이 말로 오실 구주를 가리켰습니다.",
+        "en": "A horn stands for strength and power. Zacharias used these words for the coming Savior."
+      }
+    },
+    {
+      "word": {
+        "ko": "엘리야의 심령과 능력",
+        "en": "The spirit and power of Elias"
+      },
+      "meaning": {
+        "ko": "주님보다 앞서 가서 사람들의 마음을 준비시키는 예비자의 역할을 말합니다.",
+        "en": "The role of a forerunner who goes before the Lord to prepare the people."
+      }
+    }
   ],
   "discussion": [
-    { "ko": "누가는 왜 두 사람에게 자녀가 없었다는 말보다 의로웠다는 말을 먼저 적었을까요? (누가복음 1:6~7)", "en": "Why might Luke have written that the couple was righteous before writing that they had no child? (Luke 1:6–7)" },
-    { "ko": "사가랴의 질문과 마리아의 질문은 어떤 점이 비슷하고 어떤 점이 다른가요? (누가복음 1:18, 34)", "en": "How are Zacharias’s question and Mary’s question alike, and how are they different? (Luke 1:18, 34)" },
-    { "ko": "마리아에게 엘리사벳이 있었던 것처럼, 나의 신앙을 함께 기뻐해 주는 사람은 누구인가요? (누가복음 1:39~45)", "en": "Mary had Elisabeth. Who rejoices with you in your faith? (Luke 1:39–45)" },
-    { "ko": "요셉은 천사의 말을 듣기 전에도 마리아를 배려했습니다. 확실한 답이 없을 때 우리는 어떻게 다른 사람을 대할 수 있을까요? (마태복음 1:19)", "en": "Joseph was considerate of Mary even before the angel came. How can we treat others when we do not have all the answers? (Matthew 1:19)" }
+    {
+      "ko": "누가는 왜 두 사람에게 자녀가 없었다는 말보다 의로웠다는 말을 먼저 적었을까요? (누가복음 1:6~7)",
+      "en": "Why might Luke have written that the couple was righteous before writing that they had no child? (Luke 1:6–7)"
+    },
+    {
+      "ko": "사가랴의 질문과 마리아의 질문은 어떤 점이 비슷하고 어떤 점이 다른가요? (누가복음 1:18, 34)",
+      "en": "How are Zacharias’s question and Mary’s question alike, and how are they different? (Luke 1:18, 34)"
+    },
+    {
+      "ko": "마리아에게 엘리사벳이 있었던 것처럼, 나의 신앙을 함께 기뻐해 주는 사람은 누구인가요? (누가복음 1:39~45)",
+      "en": "Mary had Elisabeth. Who rejoices with you in your faith? (Luke 1:39–45)"
+    },
+    {
+      "ko": "요셉은 천사의 말을 듣기 전에도 마리아를 배려했습니다. 확실한 답이 없을 때 우리는 어떻게 다른 사람을 대할 수 있을까요? (마태복음 1:19)",
+      "en": "Joseph was considerate of Mary even before the angel came. How can we treat others when we do not have all the answers? (Matthew 1:19)"
+    }
   ],
   "days": [
-    { "day": 1,
-      "adult": { "read": { "ko": "누가복음 1:1~17", "en": "Luke 1:1–17" }, "core": { "ko": "사가랴가 천사를 만난 곳은 특별한 여행지가 아니라 맡은 일을 하던 성전이었습니다. 백성은 밖에서 기도하고 있었고, 그는 안에서 향을 피우고 있었습니다. 오래된 기도의 응답이 성실한 하루 한가운데로 들어왔습니다.", "en": "Zacharias did not meet the angel on some special journey but in the temple, doing the work assigned to him. The people were praying outside while he burned incense within. The answer to an old prayer entered the middle of a faithful day." }, "practice": { "ko": "오늘 맡은 일 하나를 시작하기 전에, 하나님께 그 일을 드리는 마음으로 짧게 기도해 보세요.", "en": "Before you begin one of today’s duties, say a short prayer offering that work to God." } },
-      "family": { "core": { "ko": "사가랴와 엘리사벳은 아기를 달라고 오래 기도했어요. 하나님은 두 사람의 기도를 다 듣고 계셨고, 하나님이 고르신 때에 응답해 주셨어요.", "en": "Zacharias and Elisabeth prayed a long time for a baby. God heard their prayers and answered at the time He chose." }, "practice": { "ko": "가족이 요즘 기도하는 것을 하나씩 말하고, 서로를 위해 함께 기도해요.", "en": "Take turns sharing something you are praying for, and pray for one another." } } },
-    { "day": 2,
-      "adult": { "read": { "ko": "누가복음 1:18~25", "en": "Luke 1:18–25" }, "core": { "ko": "천사의 약속에는 “때가 이르면”이라는 말이 들어 있습니다. 사가랴는 말을 하지 못하는 채로 맡은 기간을 끝까지 채우고 집으로 돌아갔습니다. 믿음이 흔들린 순간이 있었어도 주님은 약속을 거두지 않으셨습니다.", "en": "The angel’s promise would be fulfilled “in their season.” Unable to speak, Zacharias finished his days of service and went home. Though his faith had wavered for a moment, the Lord did not withdraw the promise." }, "practice": { "ko": "기다리고 있는 축복 하나를 적고, 그 옆에 ‘기다리는 동안 내가 계속할 일’을 한 가지 적어 보세요.", "en": "Write down one blessing you are waiting for. Beside it, write one thing you will keep doing while you wait." } },
-      "family": { "core": { "ko": "기도할 때는 고마운 일도, 걱정되는 일도 모두 말할 수 있어요. 하나님 아버지는 우리의 말을 듣고 싶어 하세요.", "en": "We can tell Heavenly Father what we are thankful for and what worries us. He wants to hear from us." }, "practice": { "ko": "오늘 밤 기도에서 감사한 일 두 가지를 먼저 말해 보세요.", "en": "In tonight’s prayer, begin with two things you are thankful for." } } },
-    { "day": 3,
-      "adult": { "read": { "ko": "누가복음 1:57~80", "en": "Luke 1:57–80" }, "core": { "ko": "사가랴는 서판에 천사가 일러 준 이름 ‘요한’을 썼고, 그때 입이 열렸습니다. 한때 믿기 어려워했던 말씀에 이번에는 순종으로 답한 것입니다. 그의 첫 말은 그동안의 어려움에 대한 하소연이 아니라 하나님을 향한 찬송이었습니다.", "en": "Zacharias wrote John, the name the angel had given, and his mouth was opened. This time he answered with obedience the word he had once found hard to believe. His first words were not about his hardship; they were praise to God." }, "practice": { "ko": "올해 받은 축복 하나를 떠올려, 그 이야기를 가족이나 친구 한 사람에게 들려주세요.", "en": "Recall one blessing from this year and tell a family member or friend about it." } },
-      "family": { "core": { "ko": "마리아는 “네”라고 대답했고, 엘리사벳은 마리아를 따뜻하게 맞아 주었어요. 두 사람은 저마다 할 수 있는 일로 하나님의 계획을 도왔어요.", "en": "Mary said yes, and Elisabeth welcomed her warmly. Each helped God’s plan in the way she could." }, "practice": { "ko": "오늘 누군가를 따뜻하게 맞아 주거나 도와주고, 그 모습을 그려 보세요.", "en": "Welcome or help someone today, then draw a picture of it." } } },
-    { "day": 4,
-      "adult": { "read": { "ko": "누가복음 1:26~38", "en": "Luke 1:26–38" }, "core": { "ko": "천사는 마리아에게 앞으로의 모든 과정을 알려 주지 않았습니다. 그 대신 성령이 임하실 것과 엘리사벳에게 일어난 일을 알려 주고, 하나님의 말씀은 능하지 못하심이 없다고 말했습니다. 마리아는 이 약속을 붙들고 “말씀대로 내게 이루어지이다”라고 대답했습니다.", "en": "The angel did not tell Mary every step ahead. He told her that the Holy Ghost would come upon her, told her what had happened to Elisabeth, and said that with God nothing shall be impossible. Holding to that promise, Mary answered, “Be it unto me according to thy word.”" }, "practice": { "ko": "주님의 뜻을 아직 다 이해하지 못하는 일 하나를 두고, 오늘 할 수 있는 작은 순종 한 가지를 정해 보세요.", "en": "Think of something about the Lord’s will that you do not yet fully understand, and choose one small act of obedience for today." } },
-      "family": { "core": { "ko": "사람에게는 할 수 없는 일이 있어요. 하지만 하나님은 약속하신 일을 꼭 이루실 수 있어요.", "en": "There are things people cannot do. But God can always do what He has promised." }, "practice": { "ko": "“하나님의 모든 말씀은 능하지 못하심이 없느니라”를 종이에 예쁘게 써서 집에 붙여 보세요.", "en": "Write “With God nothing shall be impossible” on a sheet of paper, decorate it, and put it up at home." } } },
-    { "day": 5,
-      "adult": { "read": { "ko": "누가복음 1:39~56", "en": "Luke 1:39–56" }, "core": { "ko": "마리아는 소식을 들은 뒤 서둘러 엘리사벳을 찾아갔습니다. 엘리사벳은 성령으로 충만해져 마리아의 신앙을 축복했고, 마리아는 노래로 하나님을 높였습니다. 함께 기뻐하는 사람이 있을 때 신앙은 찬양이 됩니다.", "en": "After hearing the news, Mary went in haste to Elisabeth. Filled with the Holy Ghost, Elisabeth blessed Mary’s faith, and Mary praised God in song. When someone rejoices with us, faith can become praise." }, "practice": { "ko": "“능하신 이가 큰 일을 내게 행하셨으니”로 시작하는 나만의 감사 글을 세 줄로 써 보세요.", "en": "Write three lines of thanks beginning with “He that is mighty hath done to me great things.”" } },
-      "family": { "core": { "ko": "예수님은 마리아의 아들이라서 우리처럼 배고프고 아픈 것을 아세요. 또 하나님 아버지의 아들이라서 죽음을 이기실 수 있었어요.", "en": "Because Jesus is Mary’s son, He knows what it is to be hungry and to hurt. Because He is Heavenly Father’s Son, He could overcome death." }, "practice": { "ko": "예수님께 감사한 점을 한 사람이 한 가지씩 말해 보세요.", "en": "Have each person name one thing about Jesus they are thankful for." } } },
-    { "day": 6,
-      "adult": { "read": { "ko": "마태복음 1:1~25", "en": "Matthew 1:1–25" }, "core": { "ko": "마태는 긴 이름의 목록으로 시작합니다. 그 안에는 왕도 있고, 이방에서 온 룻도 있고, 아픈 사연을 지닌 사람도 있습니다. 하나님은 그런 가족의 역사를 통해 구주를 보내셨고, 요셉은 잠에서 깨어 일러 주신 대로 행했습니다.", "en": "Matthew begins with a long list of names. Among them are kings, Ruth who came from another people, and others with painful histories. Through such a family God sent the Savior, and Joseph awoke and did as he had been told." }, "practice": { "ko": "이번 주에 배운 것 가운데 내일 교회에서 나눌 생각이나 질문을 한 가지 적어 두세요.", "en": "From what you learned this week, write one thought or question to share at church tomorrow." } },
-      "family": { "core": { "ko": "이번 주에 만난 사가랴, 엘리사벳, 마리아, 요셉은 모두 하나님을 믿고 따랐어요. 하나님은 저마다에게 할 일을 맡기셨어요.", "en": "Zacharias, Elisabeth, Mary, and Joseph all trusted and followed God. He gave each of them something to do." }, "practice": { "ko": "가장 기억에 남는 장면을 골라, 내일 다른 가족이나 친구에게 이야기해 주세요.", "en": "Choose the scene you remember best and tell a relative or friend about it tomorrow." } } }
-  ]
+    {
+      "day": 1,
+      "adult": {
+        "read": {
+          "ko": "누가복음 1:1~17",
+          "en": "Luke 1:1–17"
+        },
+        "core": {
+          "ko": "사가랴가 천사를 만난 곳은 특별한 여행지가 아니라 맡은 일을 하던 성전이었습니다. 백성은 밖에서 기도하고 있었고, 그는 안에서 향을 피우고 있었습니다. 오래된 기도의 응답이 성실한 하루 한가운데로 들어왔습니다.",
+          "en": "Zacharias did not meet the angel on some special journey but in the temple, doing the work assigned to him. The people were praying outside while he burned incense within. The answer to an old prayer entered the middle of a faithful day."
+        },
+        "practice": {
+          "ko": "오늘 맡은 일 하나를 시작하기 전에, 하나님께 그 일을 드리는 마음으로 짧게 기도해 보세요.",
+          "en": "Before you begin one of today’s duties, say a short prayer offering that work to God."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "사가랴와 엘리사벳은 아기를 달라고 오래 기도했어요. 하나님은 두 사람의 기도를 다 듣고 계셨고, 하나님이 고르신 때에 응답해 주셨어요.",
+          "en": "Zacharias and Elisabeth prayed a long time for a baby. God heard their prayers and answered at the time He chose."
+        },
+        "practice": {
+          "ko": "가족이 요즘 기도하는 것을 하나씩 말하고, 서로를 위해 함께 기도해요.",
+          "en": "Take turns sharing something you are praying for, and pray for one another."
+        }
+      }
+    },
+    {
+      "day": 2,
+      "adult": {
+        "read": {
+          "ko": "누가복음 1:18~25",
+          "en": "Luke 1:18–25"
+        },
+        "core": {
+          "ko": "천사의 약속에는 “때가 이르면”이라는 말이 들어 있습니다. 사가랴는 말을 하지 못하는 채로 맡은 기간을 끝까지 채우고 집으로 돌아갔습니다. 믿음이 흔들린 순간이 있었어도 주님은 약속을 거두지 않으셨습니다.",
+          "en": "The angel’s promise would be fulfilled “in their season.” Unable to speak, Zacharias finished his days of service and went home. Though his faith had wavered for a moment, the Lord did not withdraw the promise."
+        },
+        "practice": {
+          "ko": "기다리고 있는 축복 하나를 적고, 그 옆에 ‘기다리는 동안 내가 계속할 일’을 한 가지 적어 보세요.",
+          "en": "Write down one blessing you are waiting for. Beside it, write one thing you will keep doing while you wait."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "기도할 때는 고마운 일도, 걱정되는 일도 모두 말할 수 있어요. 하나님 아버지는 우리의 말을 듣고 싶어 하세요.",
+          "en": "We can tell Heavenly Father what we are thankful for and what worries us. He wants to hear from us."
+        },
+        "practice": {
+          "ko": "오늘 밤 기도에서 감사한 일 두 가지를 먼저 말해 보세요.",
+          "en": "In tonight’s prayer, begin with two things you are thankful for."
+        }
+      }
+    },
+    {
+      "day": 3,
+      "adult": {
+        "read": {
+          "ko": "누가복음 1:57~80",
+          "en": "Luke 1:57–80"
+        },
+        "core": {
+          "ko": "사가랴는 서판에 천사가 일러 준 이름 ‘요한’을 썼고, 그때 입이 열렸습니다. 한때 믿기 어려워했던 말씀에 이번에는 순종으로 답한 것입니다. 그의 첫 말은 그동안의 어려움에 대한 하소연이 아니라 하나님을 향한 찬송이었습니다.",
+          "en": "Zacharias wrote John, the name the angel had given, and his mouth was opened. This time he answered with obedience the word he had once found hard to believe. His first words were not about his hardship; they were praise to God."
+        },
+        "practice": {
+          "ko": "올해 받은 축복 하나를 떠올려, 그 이야기를 가족이나 친구 한 사람에게 들려주세요.",
+          "en": "Recall one blessing from this year and tell a family member or friend about it."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "마리아는 “네”라고 대답했고, 엘리사벳은 마리아를 따뜻하게 맞아 주었어요. 두 사람은 저마다 할 수 있는 일로 하나님의 계획을 도왔어요.",
+          "en": "Mary said yes, and Elisabeth welcomed her warmly. Each helped God’s plan in the way she could."
+        },
+        "practice": {
+          "ko": "오늘 누군가를 따뜻하게 맞아 주거나 도와주고, 그 모습을 그려 보세요.",
+          "en": "Welcome or help someone today, then draw a picture of it."
+        }
+      }
+    },
+    {
+      "day": 4,
+      "adult": {
+        "read": {
+          "ko": "누가복음 1:26~38",
+          "en": "Luke 1:26–38"
+        },
+        "core": {
+          "ko": "천사는 마리아에게 앞으로의 모든 과정을 알려 주지 않았습니다. 그 대신 성령이 임하실 것과 엘리사벳에게 일어난 일을 알려 주고, 하나님의 말씀은 능하지 못하심이 없다고 말했습니다. 마리아는 이 약속을 붙들고 “말씀대로 내게 이루어지이다”라고 대답했습니다.",
+          "en": "The angel did not tell Mary every step ahead. He told her that the Holy Ghost would come upon her, told her what had happened to Elisabeth, and said that with God nothing shall be impossible. Holding to that promise, Mary answered, “Be it unto me according to thy word.”"
+        },
+        "practice": {
+          "ko": "주님의 뜻을 아직 다 이해하지 못하는 일 하나를 두고, 오늘 할 수 있는 작은 순종 한 가지를 정해 보세요.",
+          "en": "Think of something about the Lord’s will that you do not yet fully understand, and choose one small act of obedience for today."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "사람에게는 할 수 없는 일이 있어요. 하지만 하나님은 약속하신 일을 꼭 이루실 수 있어요.",
+          "en": "There are things people cannot do. But God can always do what He has promised."
+        },
+        "practice": {
+          "ko": "“하나님의 모든 말씀은 능하지 못하심이 없느니라”를 종이에 예쁘게 써서 집에 붙여 보세요.",
+          "en": "Write “With God nothing shall be impossible” on a sheet of paper, decorate it, and put it up at home."
+        }
+      }
+    },
+    {
+      "day": 5,
+      "adult": {
+        "read": {
+          "ko": "누가복음 1:39~56",
+          "en": "Luke 1:39–56"
+        },
+        "core": {
+          "ko": "마리아는 소식을 들은 뒤 서둘러 엘리사벳을 찾아갔습니다. 엘리사벳은 성령으로 충만해져 마리아의 신앙을 축복했고, 마리아는 노래로 하나님을 높였습니다. 함께 기뻐하는 사람이 있을 때 신앙은 찬양이 됩니다.",
+          "en": "After hearing the news, Mary went in haste to Elisabeth. Filled with the Holy Ghost, Elisabeth blessed Mary’s faith, and Mary praised God in song. When someone rejoices with us, faith can become praise."
+        },
+        "practice": {
+          "ko": "“능하신 이가 큰 일을 내게 행하셨으니”로 시작하는 나만의 감사 글을 세 줄로 써 보세요.",
+          "en": "Write three lines of thanks beginning with “He that is mighty hath done to me great things.”"
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "예수님은 마리아의 아들이라서 우리처럼 배고프고 아픈 것을 아세요. 또 하나님 아버지의 아들이라서 죽음을 이기실 수 있었어요.",
+          "en": "Because Jesus is Mary’s son, He knows what it is to be hungry and to hurt. Because He is Heavenly Father’s Son, He could overcome death."
+        },
+        "practice": {
+          "ko": "예수님께 감사한 점을 한 사람이 한 가지씩 말해 보세요.",
+          "en": "Have each person name one thing about Jesus they are thankful for."
+        }
+      }
+    },
+    {
+      "day": 6,
+      "adult": {
+        "read": {
+          "ko": "마태복음 1:1~25",
+          "en": "Matthew 1:1–25"
+        },
+        "core": {
+          "ko": "마태는 긴 이름의 목록으로 시작합니다. 그 안에는 왕도 있고, 이방에서 온 룻도 있고, 아픈 사연을 지닌 사람도 있습니다. 하나님은 그런 가족의 역사를 통해 구주를 보내셨고, 요셉은 잠에서 깨어 일러 주신 대로 행했습니다.",
+          "en": "Matthew begins with a long list of names. Among them are kings, Ruth who came from another people, and others with painful histories. Through such a family God sent the Savior, and Joseph awoke and did as he had been told."
+        },
+        "practice": {
+          "ko": "이번 주에 배운 것 가운데 내일 교회에서 나눌 생각이나 질문을 한 가지 적어 두세요.",
+          "en": "From what you learned this week, write one thought or question to share at church tomorrow."
+        }
+      },
+      "family": {
+        "core": {
+          "ko": "이번 주에 만난 사가랴, 엘리사벳, 마리아, 요셉은 모두 하나님을 믿고 따랐어요. 하나님은 저마다에게 할 일을 맡기셨어요.",
+          "en": "Zacharias, Elisabeth, Mary, and Joseph all trusted and followed God. He gave each of them something to do."
+        },
+        "practice": {
+          "ko": "가장 기억에 남는 장면을 골라, 내일 다른 가족이나 친구에게 이야기해 주세요.",
+          "en": "Choose the scene you remember best and tell a relative or friend about it tomorrow."
+        }
+      }
+    }
+  ],
+  "visual": {
+    "families": [
+      {
+        "title": {
+          "ko": "사가랴의 집",
+          "en": "The house of Zacharias"
+        },
+        "people": [
+          {
+            "icon": "🕯️",
+            "name": {
+              "ko": "사가랴",
+              "en": "Zacharias"
+            },
+            "note": {
+              "ko": "성전에서 봉사한 제사장",
+              "en": "A priest who served in the temple"
+            }
+          },
+          {
+            "icon": "🌿",
+            "name": {
+              "ko": "엘리사벳",
+              "en": "Elisabeth"
+            },
+            "note": {
+              "ko": "오래 아이를 기다린 의로운 여인",
+              "en": "A righteous woman who had long been childless"
+            }
+          }
+        ],
+        "bond": {
+          "ko": "부부",
+          "en": "Married"
+        },
+        "child": {
+          "icon": "📣",
+          "name": {
+            "ko": "요한",
+            "en": "John"
+          },
+          "note": {
+            "ko": "주님의 길을 준비할 사람",
+            "en": "He will prepare the way of the Lord"
+          }
+        }
+      },
+      {
+        "title": {
+          "ko": "다윗의 자손의 집",
+          "en": "The house of David"
+        },
+        "people": [
+          {
+            "icon": "💧",
+            "name": {
+              "ko": "마리아",
+              "en": "Mary"
+            },
+            "note": {
+              "ko": "“주의 여종이오니”라고 답한 여인",
+              "en": "She answered, “Behold the handmaid of the Lord”"
+            }
+          },
+          {
+            "icon": "🔨",
+            "name": {
+              "ko": "요셉",
+              "en": "Joseph"
+            },
+            "note": {
+              "ko": "꿈에서 천사의 말을 듣고 따른 의로운 사람",
+              "en": "A just man who obeyed the angel in his dream"
+            }
+          }
+        ],
+        "bond": {
+          "ko": "약혼",
+          "en": "Espoused"
+        },
+        "child": {
+          "icon": "⭐",
+          "name": {
+            "ko": "예수 그리스도",
+            "en": "Jesus Christ"
+          },
+          "note": {
+            "ko": "하나님의 아들, 마리아에게서 나실 임마누엘",
+            "en": "The Son of God, Emmanuel, born of Mary"
+          }
+        }
+      }
+    ],
+    "kinship": {
+      "ko": "엘리사벳과 마리아는 친족입니다 (누가복음 1:36)",
+      "en": "Elisabeth and Mary are kin (Luke 1:36)"
+    },
+    "scenes": [
+      {
+        "day": 1,
+        "icon": "🕯️",
+        "when": {
+          "ko": "시작",
+          "en": "The beginning"
+        },
+        "title": {
+          "ko": "성전에서 천사를 만난 사가랴",
+          "en": "Zacharias meets the angel in the temple"
+        },
+        "ref": {
+          "ko": "누가복음 1:5~23",
+          "en": "Luke 1:5–23"
+        }
+      },
+      {
+        "day": 4,
+        "icon": "👼",
+        "when": {
+          "ko": "여섯째 달",
+          "en": "The sixth month"
+        },
+        "title": {
+          "ko": "마리아에게 전해진 소식",
+          "en": "The message comes to Mary"
+        },
+        "ref": {
+          "ko": "누가복음 1:26~38",
+          "en": "Luke 1:26–38"
+        }
+      },
+      {
+        "day": 5,
+        "icon": "🤝",
+        "when": {
+          "ko": "그 뒤 석 달쯤",
+          "en": "About three months"
+        },
+        "title": {
+          "ko": "마리아가 엘리사벳과 함께 지내다",
+          "en": "Mary stays with Elisabeth"
+        },
+        "ref": {
+          "ko": "누가복음 1:39~56",
+          "en": "Luke 1:39–56"
+        }
+      },
+      {
+        "day": 3,
+        "icon": "📣",
+        "when": {
+          "ko": "아이가 난 지 여드레",
+          "en": "The eighth day"
+        },
+        "title": {
+          "ko": "“그 이름은 요한이라”",
+          "en": "“His name is John”"
+        },
+        "ref": {
+          "ko": "누가복음 1:57~80",
+          "en": "Luke 1:57–80"
+        }
+      },
+      {
+        "day": 6,
+        "icon": "🌙",
+        "when": {
+          "ko": "요셉의 꿈",
+          "en": "Joseph’s dream"
+        },
+        "title": {
+          "ko": "요셉이 마리아를 데려오다",
+          "en": "Joseph takes Mary as his wife"
+        },
+        "ref": {
+          "ko": "마태복음 1:18~25",
+          "en": "Matthew 1:18–25"
+        }
+      }
+    ],
+    "dayIcons": [
+      "🕯️",
+      "⏳",
+      "🎶",
+      "👼",
+      "💛",
+      "⭐"
+    ]
+  }
 }

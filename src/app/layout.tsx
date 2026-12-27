@@ -4,6 +4,9 @@ import "./renewal.css";
 import "./community.css";
 import "./theme.css";
 import "./study-reader.css";
+import "./visuals.css";
+import "./effects.css";
+import "./scene.css";
 import { Provider } from "@/components/provider";
 import { Shell } from "@/components/shell";
 export const viewport: Viewport = {
@@ -37,7 +40,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko" suppressHydrationWarning>
-      <body>
+      <body className="scenic">
         <Provider>
           <Shell>{children}</Shell>
         </Provider>

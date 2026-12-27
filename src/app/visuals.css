@@ -1,0 +1,348 @@
+/* Study visuals: year map, day path, people map, story line */
+.year-map,
+.day-path,
+.people-map,
+.story-line {
+  margin: 22px 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.year-map h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.week-aid :is(.day-path, .people-map, .story-line) > h3 {
+  margin: 0 0 16px;
+}
+.year-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  margin-top: 14px;
+}
+.year-part h3 {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  color: var(--part);
+}
+.year-part > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.year-part a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--part) 17%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--part) 38%, var(--surface));
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  transition: transform 0.15s;
+}
+.year-part a:hover {
+  transform: translateY(-4px) scale(1.08);
+}
+.year-part a.past {
+  background: var(--part);
+  color: var(--surface);
+}
+.year-part a[aria-current] {
+  background: var(--part);
+  color: var(--surface);
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.year-note {
+  margin: 12px 0 0;
+}
+.gospels {
+  --part: #12706d;
+}
+.acts {
+  --part: #a8580c;
+}
+.epistles {
+  --part: #45619d;
+}
+.revelation {
+  --part: #87497f;
+}
+.christmas {
+  --part: #a93b3b;
+}
+:root[data-theme="dark"] {
+  .gospels {
+    --part: #4fb3ad;
+  }
+  .acts {
+    --part: #eda256;
+  }
+  .epistles {
+    --part: #93aee6;
+  }
+  .revelation {
+    --part: #d197c8;
+  }
+  .christmas {
+    --part: #ec8d8d;
+  }
+}
+
+.day-path ol,
+.story-line ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.day-path ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  position: relative;
+}
+.day-path ol::before {
+  content: "";
+  position: absolute;
+  top: 27px;
+  left: 7%;
+  right: 7%;
+  border-top: 4px dotted var(--gold);
+  opacity: 0.45;
+}
+.week-aid .day-path li,
+.week-aid .story-line li {
+  margin: 0;
+}
+.day-path a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 0 5px;
+  text-align: center;
+  color: var(--ink);
+}
+.day-path a > span {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--sage);
+  border: 3px solid var(--navy);
+  font-size: 1.3rem;
+  transition: transform 0.2s;
+}
+.day-path a:hover > span {
+  transform: scale(1.14) rotate(-6deg);
+}
+.day-path .rest a > span {
+  background: var(--soft);
+  border-color: var(--gold);
+}
+.day-path small {
+  font-size: 0.66rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.families {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.family {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 12px;
+  border-radius: 16px;
+  background: var(--soft);
+}
+.family:nth-child(2) {
+  background: var(--sage);
+}
+.family h4 {
+  margin: 0 0 12px;
+  font-size: 0.78rem;
+  color: var(--gold);
+}
+.couple {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+  width: 100%;
+}
+.couple > em {
+  margin-top: 18px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: var(--gold);
+  color: var(--on-gold);
+  font-size: 0.6rem;
+  font-style: normal;
+}
+.person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3px;
+}
+.person > span {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 3px solid var(--navy);
+  font-size: 1.5rem;
+}
+.person small {
+  font-size: 0.66rem;
+  line-height: 1.5;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.person.child > span {
+  width: 76px;
+  height: 76px;
+  border-color: var(--gold);
+  font-size: 1.9rem;
+}
+.stem {
+  width: 4px;
+  height: 30px;
+  margin: 8px 0;
+  border-radius: 4px;
+  background: linear-gradient(var(--navy), var(--gold));
+}
+.week-aid .kinship {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.76rem;
+}
+
+.story-line li {
+  position: relative;
+  padding-bottom: 14px;
+}
+.story-line li:last-child {
+  padding-bottom: 0;
+}
+.story-line li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  bottom: -26px;
+  left: 25px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(var(--navy), var(--gold));
+  opacity: 0.4;
+}
+.story-line a {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  color: var(--ink);
+}
+.story-line a > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: var(--soft);
+  border: 3px solid var(--gold);
+  font-size: 1.25rem;
+}
+.story-line a > div {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: var(--soft);
+  line-height: 1.6;
+}
+.story-line small {
+  display: block;
+  font-size: 0.66rem;
+  color: var(--gold);
+  font-weight: 700;
+}
+.story-line strong {
+  display: block;
+  font-size: 0.86rem;
+}
+.story-line em {
+  font-style: normal;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+.aid-principles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.week-aid .aid-principles article {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+.aid-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--sage);
+  font-size: 1.4rem;
+}
+@media (max-width: 720px) {
+  .year-map,
+  .day-path,
+  .people-map,
+  .story-line {
+    padding: 18px 14px;
+  }
+  .families,
+  .aid-principles {
+    grid-template-columns: 1fr;
+  }
+  .day-path ol {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .day-path ol::before {
+    top: 20px;
+    bottom: 20px;
+    left: 26px;
+    right: auto;
+    border-top: 0;
+    border-left: 4px dotted var(--gold);
+  }
+  .day-path a {
+    flex-direction: row;
+    text-align: left;
+    gap: 12px;
+  }
+  .day-path a > span {
+    flex-shrink: 0;
+  }
+  .day-path small {
+    font-size: 0.78rem;
+  }
+}
