@@ -20,6 +20,7 @@ import {
   Search,
 } from "lucide-react";
 import { WeekAid } from "./study-aid";
+import { YearMap } from "./week-visuals";
 import { WeekVoices } from "./week-voices";
 export function WeekPicker({
   week,
@@ -156,6 +157,7 @@ export function LearnPage() {
           </button>
         ))}
       </div>
+      {year === 2027 && <YearMap weeks={weeks} current={thisWeek?.number} />}
       <label className="search">
         <Search size={21} />
         <input

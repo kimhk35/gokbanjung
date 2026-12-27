@@ -19,6 +19,7 @@ import { Announcements } from "./announcements";
 import { HomeCommunity } from "./home-community";
 import { getStudyDay, dailyStudyHref, isStudyRestDay } from "@/lib/cfm-study-plan";
 import { DailyInsightHome } from "./daily-insight";
+import { HeroLights } from "../effects";
 export function HomePage() {
   const { tl, locale, t, uiLang, weeks, ready, boot, reload, error } = useApp();
   const date = useStudyDate();
@@ -90,6 +91,7 @@ export function HomePage() {
       </div>
       <DailyInsightHome />
       <section className="hero">
+        <HeroLights />
         <div className="hero-copy">
           <span className="overline">
             {t(

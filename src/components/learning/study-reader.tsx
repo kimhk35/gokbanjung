@@ -24,6 +24,7 @@ import {
   X,
 } from "lucide-react";
 import { useApp } from "../provider";
+import { celebrate } from "@/lib/effects";
 import { api } from "@/lib/client";
 import { canManageRecords } from "@/lib/access";
 import { UI_LANGS } from "@/lib/i18n";
@@ -508,6 +509,7 @@ function Reader({
       )
         setInvite(true);
       if (!complete) setInvite(false);
+      if (complete) celebrate(result.percent === 100);
       setPointsAwarded(saved.pointsAwarded);
       if (pointOwner && saved.pointsAwarded > 0)
         setPointsRefresh((current) => current + 1);
