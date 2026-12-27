@@ -83,11 +83,13 @@ function StudySourceFrame({
   title,
   points,
   onRetry,
+  companion,
 }: {
   url: string;
   title: string;
   points: ReactNode;
   onRetry: () => void;
+  companion?: ReactNode;
 }) {
   const { t } = useApp();
   const [waiting, setWaiting] = useState(true);
@@ -97,6 +99,27 @@ function StudySourceFrame({
     return () => window.clearTimeout(timer);
   }, []);
   const openLabel = t("새 창에서 원문 읽기 ↗", "Read source in a new tab ↗");
+  // The Church site refuses to be framed (CSP frame-ancestors), which leaves an
+  // empty box. Weeks with a study guide show it here beside the source link.
+  if (companion)
+    return (
+      <div className="study-companion">
+        <div className="study-companion-source">
+          <strong>{title}</strong>
+          {points}
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            {openLabel}
+          </a>
+          <p>
+            {t(
+              "공식 원문은 새 창에서 열립니다. 파란 선이 읽을 범위입니다. 읽고 돌아와 「읽었어요」를 눌러 주세요.",
+              "The official source opens in a new tab. Blue lines mark the range. Come back and choose Read when you finish.",
+            )}
+          </p>
+        </div>
+        {companion}
+      </div>
+    );
   return (
     <>
       <div className="study-source-tools">
@@ -836,6 +859,11 @@ function Reader({
               title={edition.label}
               points={pointDisplay}
               onRetry={() => setJump((n) => n + 1)}
+              companion={
+                getDayAid(week, selectedDay) && (
+                  <DayAid week={week} day={selectedDay} track={track} />
+                )
+              }
             />
           ) : (
             <div className="study-position-loading">
