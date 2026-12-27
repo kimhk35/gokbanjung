@@ -164,16 +164,16 @@
   top: -6%;
   left: -12%;
   width: 124%;
-  height: 58%;
-  filter: blur(34px);
+  height: 78%;
+  filter: blur(30px);
   mask-image: linear-gradient(transparent, #000 35%, transparent 94%);
   background: repeating-linear-gradient(
     97deg,
     transparent 0 5%,
-    #3fe0b84d 11%,
-    #63b8ff40 17%,
+    #45f0c48c 11%,
+    #6cc0ff73 17%,
     transparent 25% 31%,
-    #a884ff47 37%,
+    #b48cff85 37%,
     transparent 46%
   );
   animation: awe-aurora 26s ease-in-out infinite alternate;
@@ -223,6 +223,25 @@
   }
 }
 
+:root[data-theme="dark"][data-effects="on"] .site-header {
+  background: color-mix(in srgb, #0a1a26 48%, transparent);
+}
+/* Phones: half the particles, one aurora */
+@media (max-width: 760px) {
+  .scene-dust i:nth-child(even),
+  .scene-stars i:nth-child(3n),
+  [data-effects="on"][data-theme="dark"] .scene-aurora.a1 {
+    display: none;
+  }
+}
+
+/* Slow devices (effects.tsx measures the frame rate) keep only light touches */
+[data-calm]
+  :is(.scene-rays, .scene-aurora, .scene-dust, .fx-lamp, .hero-lights b),
+[data-calm] main .page-title::after {
+  display: none !important;
+}
+
 /* 3. A lamp that follows the pointer */
 .fx-lamp {
   position: absolute;
@@ -252,7 +271,10 @@
   }
 }
 
-/* 4. First visit of the day: light parts the dark */
+/* 4. First visit of the day: light parts the dark, over any opening dialog */
+[data-effects="on"] .fx-layer:has(.fx-dawn) {
+  z-index: 10000;
+}
 .fx-dawn {
   position: absolute;
   inset: 0;
@@ -378,8 +400,8 @@
   width: min(620px, 92vw);
   height: 100%;
   clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
-  background: linear-gradient(#fffbe6eb, #ffe7a89e 55%, #ffd98a2e);
-  filter: blur(14px);
+  background: linear-gradient(#fffbe6d9, #ffe7a880 50%, #ffd98a1a);
+  filter: blur(30px);
   transform-origin: top;
   animation: awe-pillar 4.2s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
@@ -501,18 +523,23 @@
 [data-effects="on"] main .page-title::after {
   content: "";
   position: absolute;
-  top: -150%;
-  right: -12%;
-  width: 62%;
+  top: 0;
+  right: -390px;
+  width: 780px;
   aspect-ratio: 1;
+  translate: 0 -50%;
   pointer-events: none;
   background: repeating-conic-gradient(
-    transparent 0 6deg,
-    #ffd98a45 10deg,
-    transparent 16deg 24deg
+    transparent 0 7deg,
+    #ffd98a59 12deg,
+    transparent 18deg 30deg
   );
-  mask-image: radial-gradient(circle, #000, transparent 64%);
+  mask-image: radial-gradient(circle, #000, transparent 68%);
+  filter: blur(5px);
   animation: awe-turn 130s linear infinite;
+}
+:root[data-theme="dark"][data-effects="on"] main .page-title::after {
+  opacity: 0.55;
 }
 [data-effects="on"] main .page-title > * {
   position: relative;

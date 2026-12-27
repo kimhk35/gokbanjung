@@ -45,6 +45,21 @@ export function Effects() {
           setOpening(true);
         }
       } catch {}
+      // Slow devices rest the heavy light layers for the rest of the visit.
+      let probe = 0;
+      const settle = setTimeout(() => {
+        let frames = 0;
+        const from = performance.now();
+        const count = () => {
+          const spent = performance.now() - from;
+          if (spent < 1500) {
+            frames++;
+            probe = requestAnimationFrame(count);
+          } else if (!document.hidden && frames / (spent / 1000) < 28)
+            root.dataset.calm = "";
+        };
+        if (!document.hidden) probe = requestAnimationFrame(count);
+      }, 5000);
       // Sections below the fold rise in once as they are reached.
       const seen = new IntersectionObserver(
         (entries) => {
@@ -235,6 +250,8 @@ export function Effects() {
       );
       return () => {
         off.abort();
+        clearTimeout(settle);
+        cancelAnimationFrame(probe);
         seen.disconnect();
         changes.disconnect();
         cancelAnimationFrame(queued);
