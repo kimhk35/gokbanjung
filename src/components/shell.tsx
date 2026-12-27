@@ -20,6 +20,7 @@ import { useApp } from "./provider";
 import { Modal } from "./ui/dialog";
 import { TranslateHelp } from "./translate-help";
 import { Effects } from "./effects";
+import { SceneBackground } from "./scene";
 import { EFFECTS_EVENT } from "@/lib/effects";
 import { DailyInsightPopup } from "./learning/daily-insight";
 import { UI_LANGS, type UiLang } from "@/lib/i18n";
@@ -71,6 +72,7 @@ export function Shell({ children }: { children: ReactNode }) {
       : (groups[href] || [href]).some((p) => path.startsWith(p));
   return (
     <div className={studyReader ? "study-reader-shell" : undefined}>
+      <SceneBackground />
       <Effects />
       <a className="skip" href="#main">
         {t("본문으로 건너뛰기", "Skip to content")}

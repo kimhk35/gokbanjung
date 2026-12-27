@@ -1,0 +1,145 @@
+/* Scenery behind every page, and the hero without a hard edge */
+html body.scenic {
+  background: none;
+}
+html {
+  background: var(--bg);
+}
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.scene > * {
+  position: absolute;
+}
+html .page::before,
+html .page::after {
+  display: none;
+}
+html .site-header {
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+}
+.scene {
+  background: linear-gradient(#cfe3ee, #f3ecdf 38%, #fde5c4 66%, #f9cfa6);
+}
+.scene-sun {
+  left: 50%;
+  bottom: 12%;
+  width: 70vmax;
+  height: 70vmax;
+  margin: 0 0 -35vmax -35vmax;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #fffbe6 0 7%,
+    #ffe9ad99 13%,
+    #ffdf9a40 34%,
+    transparent 66%
+  );
+}
+.scene-land {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 36vh;
+}
+.scene-cloud {
+  width: 260px;
+  fill: #fff;
+  opacity: 0.75;
+}
+.c0 {
+  top: 12%;
+  left: 4%;
+}
+.c1 {
+  top: 26%;
+  right: 3%;
+  width: 330px;
+}
+.c2 {
+  top: 47%;
+  left: -40px;
+  width: 210px;
+}
+.c3 {
+  top: 7%;
+  right: 30%;
+  width: 180px;
+}
+[data-effects="on"] .scene-cloud {
+  animation: scene-drift 60s ease-in-out infinite alternate;
+}
+[data-effects="on"] :is(.c1, .c2) {
+  animation-duration: 85s;
+  animation-direction: alternate-reverse;
+}
+@keyframes scene-drift {
+  to {
+    transform: translateX(220px);
+  }
+}
+@media print {
+  .scene {
+    display: none;
+  }
+}
+
+/* The picture is 1067x800 and right-aligned; fade exactly over its left edge. */
+@media (min-width: 761px) {
+  html .home .hero {
+    background-color: #07112d;
+    background-image:
+      linear-gradient(
+        90deg,
+        #07112d calc(100% - 728px),
+        #07112db8 calc(100% - 600px),
+        #07112d00 calc(100% - 400px)
+      ),
+      url("/christus-background.png");
+  }
+}
+@media (max-width: 760px) {
+  html .home .hero {
+    background-color: #07112d;
+    background-image:
+      linear-gradient(0deg, #07112d 0 46%, #07112d00 74%),
+      url("/christus-background.png");
+  }
+}
+
+:root[data-theme="dark"] body.scenic {
+  background: none;
+}
+html .home > .eyebrow {
+  background: none;
+  box-shadow: none;
+  border: 0;
+}
+/* Text also sits directly on the scenery, so it is a step darker here. */
+:root:not([data-theme="dark"]) {
+  --muted: #4d5955;
+  --gold: #84500c;
+}
+:root[data-theme="dark"] .scene {
+  background: linear-gradient(#0a1626, #14283a 45%, #2b3548 75%, #453f4e);
+}
+:root[data-theme="dark"] .scene-cloud {
+  fill: #2c4262;
+  opacity: 0.45;
+}
+:root[data-theme="dark"] .scene-land {
+  filter: brightness(0.24) sepia(1) hue-rotate(155deg) saturate(1.6);
+}
+:root[data-theme="dark"] .scene-sun {
+  opacity: 0.1;
+}
+html footer {
+  --band: color-mix(in srgb, var(--surface) 88%, transparent);
+  background: var(--band);
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax);
+}
